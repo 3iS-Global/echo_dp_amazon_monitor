@@ -1,0 +1,40 @@
+# Prueba de conexion manual para la GitHub App "Claude" (anthropics/claude-code-action)
+# instalada en este repositorio. NO se dispara sola (solo workflow_dispatch) y por ahora
+# es de SOLO LECTURA (no toca ningun archivo) -- paso 1 de la migracion de la tarea diaria
+# de Cowork a GitHub Actions, documentada en PROGRESOS.md.
+#
+# Requiere el secret ANTHROPIC_API_KEY (organizacion 3iS, Claude Console) en:
+# Settings -> Secrets and variables -> Actions -> New repository secret.
+# Mientras ese secret no exista, este workflow puede dispararse pero el paso de
+# Claude Code fallara con un error de autenticacion -- eso es esperado y no requiere accion.
+
+name: "Claude Code - prueba de conexion (manual, solo lectura)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompt:
+        description: "Prompt de prueba para Claude Code"
+        required: false
+        default: "Lee index.json (ya esta en el checkout) y enumera los 3 eventos mas recientes segun lastUpdated. No modifiques, crees ni borres ningun archivo -- este es un workflow de solo lectura. Termina con un resumen corto en texto plano confirmando que pudiste leer el archivo."
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+  id-token: write
+
+jobs:
+  smoke-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 1
+
+      - name: Run Claude Code
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: ${{ inputs.prompt }}
