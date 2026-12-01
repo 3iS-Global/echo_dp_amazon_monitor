@@ -657,3 +657,22 @@ Commits: `4762ca3` (origin) / `743d7b5` (3is).
 **Publicación:** commit de código en `origin` (hash `ba4d980`) y equivalente en `3is` vía cherry-pick (hash `c0b2dc0`, historias independientes); commit separado de documentación del panel "Acerca de" en `origin` (hash `137f33b`) y `3is` (hash `d2b38f8`) -- ambos remotos confirmados al día.
 
 **Documentación:** este archivo, y el panel "Acerca de"/"Sobre"/"About" del visor (nueva entrada de historial de versiones y notas de la sección "Capas externas y frescura", en los 3 idiomas).
+
+## 2026-11-30 — Alertas SENAMHI (Perú): avisos hidrológicos y meteorológicos recortados a la cuenca
+
+Réplica del modelo IDEAM (Progreso 6) para Perú, a partir de la plataforma de interoperabilidad del Observatorio Nacional del Tiempo, Agua y Clima del SENAMHI (observatorio.senamhi.gob.pe).
+
+1. **Nuevo pipeline determinista** `scripts/fetch_senamhi_alerts.py` + `.github/workflows/fetch-senamhi.yml`:
+   - **Avisos hidrológicos** (`/api/hydrology/warnings`): un punto por estación con aviso vigente (río, estación, nivel, plazo, vigencia, coordenadas). Se conservan solo las estaciones dentro de `amazon_basin_project.geojson`.
+   - **Avisos meteorológicos** (`/api/risks/weather-warnings` y `/{id}`): para cada aviso Vigente o Emitido se toma el mapa del día (hora de Lima) o, si el aviso aún no empieza, el primero. La geometría viene del WFS de IDESEP (URL que entrega la propia API en `maps[].downloads.geojson`); se descarta el "Nivel 1" (sin aviso), se une por nivel, se recorta a la cuenca y se simplifica (~500 m, 4 decimales).
+   - Salidas en `SENAMHI_Alerts/`: `hidrologia.geojson`, `avisos_meteorologicos.geojson`, `meta.json`. Instantánea sin historial; nunca escribe en `Events/` ni en `Impacts/`.
+   - Corre 3 veces al día (`15 11,17,23 * * *` UTC = 06:15, 12:15 y 18:15 Bogotá/Lima), con su script, y a mano. **Primer workflow con grupo de concurrencia propio** (`fetch-senamhi`) y bucle de reintento de `pull --rebase`/`push` (3 intentos), según la mejora propuesta en la guía técnica (5.6).
+   - Si la API falla o cambia de forma, el script termina con error antes de escribir: se conservan las capas anteriores.
+2. **Nueva pestaña "Alertas SENAMHI — Perú"** en el visor, visible **solo con el filtro de país en Perú** (misma regla que IDEAM con Colombia). Mapa propio con las dos capas, popups trilingües y leyenda con la escala común **Alto/Medio/Bajo = Extremo/Fuerte/Moderado** (mismos colores que IDEAM). Los avisos emitidos que aún no entran en vigencia se dibujan con borde punteado y relleno tenue.
+3. `SENAMHI_Alerts/meta.json` entra al cálculo de "Última actualización" del Monitor, junto con eventos, FIRMS e IDEAM.
+
+**Primera corrida (30-11-2026, 22:34 Lima):** 12 avisos hidrológicos vigentes en Perú, 7 en la cuenca (Loreto: Napo —Extremo—, Marañón y Nanay —Fuerte—, Amazonas ×2; San Martín: Biavo; Junín: Tulumayo); 8 avisos meteorológicos vigentes o emitidos, 5 con área en la cuenca. Salida total ~80 KB.
+
+**Verificación:** consulta en vivo de la API; script probado de punta a punta; visor probado en local con Playwright (1400 y 375 px, ES/PT/EN): la pestaña aparece solo con Perú, se oculta y regresa al Monitor al cambiar de país, popups y leyenda traducidos, sin errores de consola; `node --check` del script embebido.
+
+**Nota de acceso:** las consultas usadas responden sin clave. La API documentada del SENAMHI pide una cuenta gratuita aprobada; se recomienda registrarla con correo institucional de 3iS para tener la vía oficial si el acceso abierto cambia. Las capas WMS/WFS de IDESEP no requieren registro.

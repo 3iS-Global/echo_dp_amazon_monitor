@@ -1,0 +1,80 @@
+# .github/workflows/fetch-senamhi.yml
+#
+# Que hace: consulta los avisos oficiales del SENAMHI (Peru) -- avisos
+# hidrologicos por estacion y avisos meteorologicos por area -- desde la API
+# publica del Observatorio Nacional del Tiempo, Agua y Clima y el WFS de
+# IDESEP, los recorta a la cuenca amazonica y escribe SENAMHI_Alerts/*.
+# 100% determinista (scripts/fetch_senamhi_alerts.py): sin IA, sin tokens.
+#
+# Mismo modelo que IDEAM (Progreso 6): son avisos de amenaza, NO eventos
+# confirmados. Nunca escribe en Events/ ni en Impacts/. Se muestran en la
+# pestana "Alertas SENAMHI" del visor, visible solo al filtrar por Peru.
+#
+# Horario: 3 veces al dia, porque SENAMHI emite avisos hidrologicos de muy
+# corto plazo a cualquier hora. 11:15 UTC = 06:15 Bogota/Lima (antes de la
+# tarea diaria de IA de las 09:00), 17:15 UTC = 12:15 y 23:15 UTC = 18:15.
+#
+# Concurrencia: grupo PROPIO (no el compartido amazon-monitor-main-writes)
+# mas un bucle de reintento de pull --rebase/push. Es seguro porque este
+# workflow solo escribe en SENAMHI_Alerts/, que ningun otro proceso toca, y
+# evita las cancelaciones en cola del grupo compartido (guia tecnica 5.6).
+
+name: Alertas SENAMHI (hidrologicos y meteorologicos)
+
+on:
+  schedule:
+    - cron: "15 11,17,23 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/fetch_senamhi_alerts.py"
+      - ".github/workflows/fetch-senamhi.yml"
+      - "amazon_basin_project.geojson"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-senamhi
+  cancel-in-progress: false
+
+jobs:
+  fetch-senamhi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias (shapely para recortar a la cuenca)
+        run: pip install shapely
+
+      - name: Consultar SENAMHI y escribir SENAMHI_Alerts/*
+        run: python scripts/fetch_senamhi_alerts.py
+
+      - name: Hacer commit y push solo si algo cambio (con reintento)
+        run: |
+          git config user.name "amazon-basin-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add SENAMHI_Alerts/hidrologia.geojson SENAMHI_Alerts/avisos_meteorologicos.geojson SENAMHI_Alerts/meta.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios en los avisos SENAMHI."
+            exit 0
+          fi
+          git commit -m "Actualizacion automatica de avisos SENAMHI ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push rechazado (intento $i/3); reintentando en $((i*15)) s..."
+            sleep $((i*15))
+          done
+          echo "No se pudo hacer push tras 3 intentos." >&2
+          exit 1
