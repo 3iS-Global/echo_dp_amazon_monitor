@@ -1,8 +1,8 @@
 {
   "EVENT_ID": "AMZ-20261116-001",
   "FIRST_DETECTED_DATE": "2026-11-16",
-  "LAST_UPDATED_DATE": "2026-11-16",
-  "UPDATE_COUNT": "0",
+  "LAST_UPDATED_DATE": "2026-12-01",
+  "UPDATE_COUNT": "1",
   "COUNTRY": "Peru",
   "TERRITORY": "",
   "ADMINISTRATIVE_LEVEL_1": "Ucayali",
@@ -12,10 +12,10 @@
   "AMAZON_BASIN_STATUS": "INSIDE",
   "HAZARD_TYPE": "Landslide",
   "HAZARD_SUBTYPE": "Huaico / deslizamiento inducido por lluvias (corte de carretera)",
-  "EVENT_STATUS": "OBSERVED",
+  "EVENT_STATUS": "ENDED",
   "EVENT_DATE": "2026-11-01",
   "EVENT_START_DATE": "2026-11-01",
-  "EVENT_END_DATE": "NOT_REPORTED",
+  "EVENT_END_DATE": "2026-11-08",
   "LATITUDE": -9.0369,
   "LONGITUDE": -75.5075,
   "COORDINATE_ACCURACY": "APPROXIMATE",
@@ -46,7 +46,7 @@
   "SECONDARY_SOURCE_URL": "https://gestion.pe/peru/huaico-bloquea-tramo-de-carretera-federico-basadre-noticia/",
   "GDACS_URL": "UNAVAILABLE",
   "OTHER_SOURCE_URLS": "https://canaln.pe/actualidad/ucayali-mtc-despliega-nueve-maquinas-despejar-deslizamiento-carretera-jorge-basadre-n495999",
-  "NOTES_ES": "Coordenadas = centroide de Aguaytia (referencia administrativa/vial), APPROXIMATE/MEDIUM; la ubicacion exacta del huaico (caserio Santa Rosa, cerca del Puente Chino) no tiene coordenadas oficiales publicadas. Evento detectado 15 dias despues de ocurrido (1-nov) por busqueda retrospectiva; no se encontro cobertura posterior sobre reapertura completa de la via. Requiere re-verificacion en el proximo ciclo (umbral deslizamientos: 14 dias) para confirmar si el EVENT_STATUS debe pasar a ENDED.",
-  "NOTES_PT": "Coordenadas = centroide de Aguaytia (referencia administrativa/viaria), APPROXIMATE/MEDIUM; a localizacao exata do deslizamento (povoado Santa Rosa, perto da Ponte Chino) nao tem coordenadas oficiais publicadas. Evento detectado 15 dias depois de ocorrido (1-nov) por busca retrospectiva; nenhuma cobertura posterior sobre a reabertura completa da via foi encontrada. Requer nova verificacao no proximo ciclo (limiar deslizamentos: 14 dias) para confirmar se o EVENT_STATUS deve passar a ENDED.",
-  "NOTES_EN": "Coordinates = Aguaytia centroid (administrative/road reference), APPROXIMATE/MEDIUM; the exact landslide location (Santa Rosa hamlet, near Puente Chino bridge) has no published official coordinates. Event detected 15 days after it occurred (1-Nov) via retrospective search; no later coverage of full road reopening was found. Requires re-verification next cycle (landslide threshold: 14 days) to confirm whether EVENT_STATUS should move to ENDED."
+  "NOTES_ES": "Coordenadas = centroide de Aguaytia (referencia administrativa/vial), APPROXIMATE/MEDIUM; la ubicacion exacta del huaico (caserio Santa Rosa, cerca del Puente Chino) no tiene coordenadas oficiales publicadas. Evento detectado 15 dias despues de ocurrido (1-nov) por busqueda retrospectiva; no se encontro cobertura posterior sobre reapertura completa de la via. Requiere re-verificacion en el proximo ciclo (umbral deslizamientos: 14 dias) para confirmar si el EVENT_STATUS debe pasar a ENDED. | ACTUALIZACION 01/12: confirmado oficialmente (Gestion; MTC; Provias Nacional, Unidad Zonal Ucayali, via Diario Ahora) que el transito en la carretera Federico Basadre (sector Santa Rosa, Aguaytia, provincia Padre Abad, Ucayali) fue restablecido en la madrugada del domingo 8 de noviembre de 2026, tras aproximadamente una semana de cierre desde el huaico original del 1-nov-2026. El Ministro de Transportes y Comunicaciones, Jose Angello Tangherlini Casal, senalo que el deslizamiento del talud superior afecto aproximadamente 140 metros lineales de la via; un segundo desprendimiento habria afectado vehiculos estacionados (dato no confirmado con certeza por la fuente). Se cierra el evento: EVENT_STATUS pasa de OBSERVED a ENDED, EVENT_END_DATE=2026-11-08. Fuente: ahora.com.pe (Diario Ahora), citando Gestion/MTC/Provias Nacional.",
+  "NOTES_PT": "Coordenadas = centroide de Aguaytia (referencia administrativa/viaria), APPROXIMATE/MEDIUM; a localizacao exata do deslizamento (povoado Santa Rosa, perto da Ponte Chino) nao tem coordenadas oficiais publicadas. Evento detectado 15 dias depois de ocorrido (1-nov) por busca retrospectiva; nenhuma cobertura posterior sobre a reabertura completa da via foi encontrada. Requer nova verificacao no proximo ciclo (limiar deslizamentos: 14 dias) para confirmar se o EVENT_STATUS deve passar a ENDED. | ATUALIZACAO 01/12: confirmado oficialmente (Gestion; MTC; Provias Nacional, Unidade Zonal Ucayali, via Diario Ahora) que o transito na rodovia Federico Basadre (setor Santa Rosa, Aguaytia, provincia Padre Abad, Ucayali) foi restabelecido na madrugada de domingo, 8 de novembro de 2026, apos aproximadamente uma semana de fechamento desde o deslizamento original de 1-nov-2026. O Ministro dos Transportes e Comunicacoes, Jose Angello Tangherlini Casal, informou que o deslizamento do talude superior afetou aproximadamente 140 metros lineares da via; um segundo desprendimento teria atingido veiculos estacionados (dado nao confirmado com certeza pela fonte). O evento e encerrado: EVENT_STATUS muda de OBSERVED para ENDED, EVENT_END_DATE=2026-11-08. Fonte: ahora.com.pe (Diario Ahora), citando Gestion/MTC/Provias Nacional.",
+  "NOTES_EN": "Coordinates = Aguaytia centroid (administrative/road reference), APPROXIMATE/MEDIUM; the exact landslide location (Santa Rosa hamlet, near Puente Chino bridge) has no published official coordinates. Event detected 15 days after it occurred (1-Nov) via retrospective search; no later coverage of full road reopening was found. Requires re-verification next cycle (landslide threshold: 14 days) to confirm whether EVENT_STATUS should move to ENDED. | UPDATE 12/01: officially confirmed (Gestion; MTC; Provias Nacional, Ucayali Zonal Unit, via Diario Ahora) that traffic on the Federico Basadre highway (Santa Rosa sector, Aguaytia, Padre Abad province, Ucayali) was restored in the early hours of Sunday, November 8, 2026, after roughly a week of closure since the original landslide on Nov 1, 2026. Transport and Communications Minister Jose Angello Tangherlini Casal said the upper-slope landslide affected approximately 140 linear meters of road; a second detachment reportedly affected parked vehicles (not stated with certainty by the source). The event is closed: EVENT_STATUS changes from OBSERVED to ENDED, EVENT_END_DATE=2026-11-08. Source: ahora.com.pe (Diario Ahora), citing Gestion/MTC/Provias Nacional."
 }

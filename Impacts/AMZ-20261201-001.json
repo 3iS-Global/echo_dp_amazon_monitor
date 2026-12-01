@@ -1,0 +1,14 @@
+{
+  "EVENT_ID": "AMZ-20261201-001",
+  "AS_OF_DATE": "2026-11-26",
+  "DEATHS": null,
+  "INJURIES": null,
+  "AFFECTED_PERSONS": null,
+  "AFFECTED_FAMILIES": 500,
+  "DISPLACED_PERSONS": null,
+  "EVACUATED_PERSONS": null,
+  "SCOPE": "PARTIAL",
+  "SOURCE": "El Deber / Vision 360 (Unitel)",
+  "SOURCE_URL": "https://eldeber.com.bo/pais/caia-puente-yungas-vandiola-aisla-500-familias_1795698441",
+  "NOTES": "Cifra de 'mas de 500 familias aisladas' reportada de forma consistente por dos medios bolivianos independientes (El Deber y Vision 360/Unitel, 26-nov-2026); cubre solo el sector Sewenkas/Yungas de Vandiola (Totora, Carrasco, Cochabamba), no incluye el dano menor (1 edificacion) reportado por GDACS en Santa Cruz de la Sierra/La Guardia para la misma ventana, que permanece SINGLE_SOURCE y sin incorporar. Evaluacion oficial de danos de la Gobernacion de Cochabamba en curso al momento del reporte, sin cifra propia publicada aun."
+}
