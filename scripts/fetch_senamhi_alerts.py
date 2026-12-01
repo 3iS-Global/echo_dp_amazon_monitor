@@ -35,8 +35,12 @@ Salidas (SENAMHI_Alerts/, se sobrescriben completas cada corrida):
   - avisos_meteorologicos.geojson
   - meta.json  (hora de corrida, conteos, fuentes)
 
-Si la API cambia de forma o no responde, el script termina con error y el
-workflow NO hace commit: las capas del dia anterior quedan intactas.
+Si la API cambia de forma, el script termina con error y el workflow NO
+hace commit. Si el servidor no es alcanzable (30-11-2026: los runners de
+GitHub reciben timeout de conexion; desde Colombia responde de inmediato,
+lo que indica un filtro por IP de origen), el script emite un aviso
+(::warning::) y termina sin escribir nada: las capas anteriores quedan
+intactas y el visor muestra su antiguedad.
 """
 import json
 import os
@@ -69,7 +73,7 @@ def log(msg):
     print(msg, file=sys.stderr)
 
 
-def http_json(url, retries=3, timeout=60):
+def http_json(url, retries=2, timeout=25):
     last = None
     for attempt in range(1, retries + 1):
         try:
@@ -194,7 +198,7 @@ def fetch_meteorologicos(basin, today):
         # aun no empieza (Emitido), con el primero.
         elegido, gj_elegido, fecha_elegida = None, None, None
         for m in sorted(maps, key=lambda m: m.get("mapNumber") or 0):
-            gj = http_json(m["downloads"]["geojson"], timeout=120)
+            gj = http_json(m["downloads"]["geojson"], timeout=120, retries=3)
             fecha = map_date(gj)
             if elegido is None:
                 elegido, gj_elegido, fecha_elegida = m, gj, fecha
@@ -253,6 +257,12 @@ def write_json(path, obj):
 
 def main():
     os.makedirs(OUT_DIR, exist_ok=True)
+    try:
+        http_json(f"{API}/common/departments", retries=2, timeout=25)
+    except RuntimeError as e:
+        print(f"::warning title=SENAMHI no alcanzable::{e}. Se conservan las capas anteriores.")
+        log("Servidor del SENAMHI no alcanzable desde este entorno; no se escribe nada.")
+        return
     basin = load_basin()
     today = datetime.now(LIMA).date()
     log(f"Fecha de referencia (Lima): {today.isoformat()}")
