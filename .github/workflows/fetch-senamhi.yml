@@ -10,9 +10,12 @@
 # confirmados. Nunca escribe en Events/ ni en Impacts/. Se muestran en la
 # pestana "Alertas SENAMHI" del visor, visible solo al filtrar por Peru.
 #
-# Horario: 3 veces al dia, porque SENAMHI emite avisos hidrologicos de muy
-# corto plazo a cualquier hora. 11:15 UTC = 06:15 Bogota/Lima (antes de la
-# tarea diaria de IA de las 09:00), 17:15 UTC = 12:15 y 23:15 UTC = 18:15.
+# Progreso 16 (02-12-2026): la pestana del visor consulta al SENAMHI EN VIVO
+# desde el navegador (API + WMS). Este workflow queda como RESPALDO: genera
+# la instantanea que el visor usa solo si la consulta en vivo falla. Corre
+# una vez al dia (11:15 UTC = 06:15 Bogota/Lima). Nota: desde el 30-11-2026
+# los runners de GitHub no alcanzan al SENAMHI (filtro por IP); el script
+# lo detecta, emite ::warning:: y no escribe nada.
 #
 # Concurrencia: grupo PROPIO (no el compartido amazon-monitor-main-writes)
 # mas un bucle de reintento de pull --rebase/push. Es seguro porque este
@@ -23,7 +26,7 @@ name: Alertas SENAMHI (hidrologicos y meteorologicos)
 
 on:
   schedule:
-    - cron: "15 11,17,23 * * *"
+    - cron: "15 11 * * *"
   push:
     branches:
       - main

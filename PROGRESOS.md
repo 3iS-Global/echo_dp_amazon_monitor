@@ -678,3 +678,23 @@ Réplica del modelo IDEAM (Progreso 6) para Perú, a partir de la plataforma de 
 **Hallazgo en la primera corrida en GitHub Actions (30-11-2026):** los runners de GitHub reciben *timeout* de conexión contra `servicios.senamhi.gob.pe` (IPv4 190.119.131.16), mientras que desde Colombia la misma consulta responde en menos de un segundo: el SENAMHI filtra por IP de origen. Ajustes: (1) el script comprueba primero si el servidor es alcanzable y, si no, emite un aviso (`::warning::`) y termina sin escribir, conservando la última instantánea; (2) la pestaña muestra un aviso de antigüedad cuando la última actualización exitosa tiene más de 24 h, con enlace al Observatorio; (3) la instantánea publicada se generó desde un equipo en Colombia. **Pendiente:** acordar con el SENAMHI el acceso desde GitHub (cuenta institucional de la API y, si hace falta, habilitación de origen) o definir otro entorno de ejecución con salida permitida.
 
 **Nota de acceso:** las consultas usadas responden sin clave. La API documentada del SENAMHI pide una cuenta gratuita aprobada; se recomienda registrarla con correo institucional de 3iS para tener la vía oficial si el acceso abierto cambia. Las capas WMS/WFS de IDESEP no requieren registro.
+
+## 2026-12-02 — Alertas SENAMHI en vivo desde el navegador (API + WMS de IDESEP)
+
+Respuesta al hallazgo del 30-11 (los runners de GitHub no alcanzan al SENAMHI). Se verificó que el **navegador** sí puede consultarlo: la API del Observatorio (`servicios.senamhi.gob.pe/api`) responde con CORS abierto (`Access-Control-Allow-Origin: *`) y el GeoServer de IDESEP sirve imágenes WMS (no requieren CORS). La pestaña pasa a consultar en vivo:
+
+1. **Avisos meteorológicos — hoy:** la API da la lista y el detalle de cada aviso Vigente; se elige el mapa cuya fecha es hoy (hora de Lima) y se pide como WMS `g_aviso:view_aviso` con `viewparams=qry:<número>_<mapa>_<año>` y `cql_filter=cod_even<>13`, los mismos parámetros que usa la API en sus descargas. Todos los avisos van en una sola capa WMS (varios `layers`/`viewparams`), ordenados para que los niveles altos queden encima.
+2. **Avisos meteorológicos — próximos días** (apagada): primer mapa de los avisos Emitidos que aún no empiezan.
+3. **Avisos hidrológicos:** puntos por estación desde `/hydrology/warnings`, filtrados a la cuenca en el navegador (ray casting sobre `amazon_basin_project.geojson`), con el color oficial del nivel.
+4. **Activación de quebradas — hoy** (apagada): WMS `g_acti_quebrada:view_av_activ_qdra` (verificado: 13 240 polígonos con fecha del día).
+5. **Índice de peligro de incendios FWI** (apagada): WMS `g_09_03:09_03_999_03_001_513_0000_00_00` (verificado: fecha del día), con su leyenda oficial (`GetLegendGraphic`).
+6. **Popup por punto:** como el GeoServer no permite `GetFeatureInfo` desde otro origen (sin CORS, `X-Frame-Options: SAMEORIGIN`, sin JSONP), el clic en el mapa consulta `/risks/weather-warnings/by-location` y muestra los avisos vigentes en ese punto con la descripción del mapa del día.
+7. Las capas WMS se recortan a la cuenca con un `clip-path` propio del mapa de la pestaña (coordenadas de capa, recalculado en `zoomend`).
+8. **Respaldo:** si la API no responde (15 s), se usa la instantanea `SENAMHI_Alerts/*` y se muestra su antigüedad. `fetch-senamhi.yml` pasa a 1 corrida diaria.
+9. Colores de la pestaña alineados con los del SENAMHI (amarillo `#ffff00`, naranja `#ffa500`, rojo `#ff0000`), para que coincidan con las imágenes WMS.
+
+**Capas evaluadas y descartadas:** `g_04_08:*` (peligro de movimientos en masa por lluvias, 24–168 h): son 3 polígonos disueltos sin fecha, no se pudo verificar su vigencia. `g_100_02:AVISO_PRONOSTICO_FWI`, `g_aviso:view_aviso` sin `viewparams` y `view_aviso_24horas_5dias_ultimos`: vacías.
+
+**Verificación:** consultas en vivo desde Colombia (API, WFS de conteo y fechas, GetMap y GetLegendGraphic); modo de respaldo probado en local con Playwright; modo en vivo probado en el sitio publicado.
+
+**Limitación:** no se pudo comprobar el acceso desde fuera de Colombia y Perú; si el SENAMHI bloquea al usuario, la pestaña cae al respaldo.

@@ -308,7 +308,7 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script>
 const DICT = {
-  es: { tabSenamhi:"Alertas SENAMHI", senamhiTitle:"Alertas SENAMHI — Perú", senamhiNote:"Avisos oficiales del SENAMHI (Servicio Nacional de Meteorología e Hidrología del Perú): avisos hidrológicos por estación (crecida o descenso de ríos) y avisos meteorológicos por área (lluvia, temperatura, viento), recortados a la porción peruana de la cuenca. No son eventos confirmados de este monitor — se actualiza 3 veces al día, sin acumular historial.", senamhiEmpty:"Sin avisos del SENAMHI vigentes hoy en la porción peruana de la cuenca.", senamhiSourceNote:"Fuente: SENAMHI — Observatorio Nacional del Tiempo, Agua y Clima (observatorio.senamhi.gob.pe) e IDESEP, datos públicos. Borde punteado: aviso emitido que aún no entra en vigencia.", senamhiLayerHidro:"Avisos hidrológicos (estaciones)", senamhiLayerMeteo:"Avisos meteorológicos (áreas)", senamhiLegendTitle:"Nivel de aviso (mismo color en las 2 capas)", senamhiExtrema:"Extremo", senamhiFuerte:"Fuerte", senamhiModerada:"Moderado", senamhiPopupRiver:"Río", senamhiPopupStation:"Estación", senamhiPopupTerm:"Plazo", senamhiPopupValid:"Vigencia", senamhiPopupMapDate:"Mapa del", senamhiStatusVigente:"Vigente", senamhiStatusEmitido:"Emitido (próximo)", senamhiPopupLink:"Ver en el Observatorio", senamhiStale:"Atención: estos avisos corresponden a la última actualización exitosa y pueden haber vencido. Consulte la situación actual en el Observatorio del SENAMHI.", tabIdeam:"Alertas IDEAM", ideamTitle:"Alertas IDEAM — Colombia", ideamNote:"Capa de alerta temprana de IDEAM (Instituto de Hidrología, Meteorología y Estudios Ambientales de Colombia): índices de amenaza por hidrología, deslizamientos e incendios, filtrados a la porción colombiana de la cuenca (Amazonas, Caquetá, Putumayo). No son eventos confirmados de este monitor — se actualiza a diario, sin acumular historial.", ideamEmpty:"Sin alertas vigentes hoy en ninguna de las 3 capas, para la porción colombiana de la cuenca.", ideamSourceNote:"Fuente: IDEAM (bart.ideam.gov.co), datos públicos. Límites municipales: IGAC / Ministerio de Ambiente.", ideamLegendHidro:"Hidrología (subzonas)", ideamLegendMunicipio:"Deslizamientos / Incendios (municipios)", ideamAmarilla:"Amarilla", ideamNaranja:"Naranja", ideamRoja:"Roja", ideamAlta:"Alta", ideamModerada:"Moderada", ideamBaja:"Baja", ideamTierHigh:"Alto", ideamTierMedium:"Medio", ideamTierLow:"Bajo", ideamLegendTitle:"Nivel de alerta (mismo color en las 3 capas)", ideamTierHighMeaning:"Actuar — impacto probable", ideamTierMediumMeaning:"Prepararse — vigile de cerca", ideamTierLowMeaning:"Informativo — manténgase informado", ideamUpdatedPrefix:"Actualizado: ", ideamPopupDate:"Fecha", ideamPopupSource:"Fuente", ideamLayerHidro:"Hidrología", ideamLayerDesliz:"Deslizamientos", ideamLayerIncendios:"Incendios", tabClimate:"Análisis climático", climateTitle:"Monitoreo climático", climateOpen:"Abrir en pantalla completa ↗", climateNote:"Tablero de Power BI embebido (versión provisional). Se integrará de forma nativa en este visor en una próxima versión.", impactTitle:"Población afectada reportada", kpiPersons:"Personas afectadas", kpiFamilies:"Familias afectadas", kpiDeaths:"Fallecidos", kpiInjuries:"Heridos", kpiDisplaced:"Desplazados", kpiEvacuated:"Evacuados", kpiCoverage:"Eventos con cifras", impactNote:"Suma de la última cifra reportada por cada evento filtrado (fuentes oficiales o medios citados). No incluye proyecciones ni estimaciones; las familias no se convierten a personas; puede haber solapamiento entre eventos del mismo territorio. * = incluye cifras parciales.", impactDetail:"Detalle por evento", eventFilter:"Evento", allEvents:"Todos los eventos", impactLbl:"Afectados reportados", persons:"personas", families:"familias", deathsLbl:"fallecidos", injuredLbl:"heridos", displacedLbl:"desplazados", evacuatedLbl:"evacuados", partial:"parcial", noImpact:"Sin cifras reportadas en la selección actual.", eventsWithFig:"eventos con cifra", colEvent:"Evento", colPlace:"País · tipo", colAsOf:"Fecha cifra", colSource:"Fuente", progressTag:"KPI de población afectada reportada, filtrable por país, tipo de evento y evento.", title:"PRISMA Amazonía", subtitleFull:`<b style="color:var(--3is-aqua)">P</b>lataforma <b style="color:var(--3is-aqua)">R</b>egional de <b style="color:var(--3is-aqua)">I</b>nteligencia y <b style="color:var(--3is-aqua)">S</b>eguimiento <b style="color:var(--3is-aqua)">M</b>ultiamenaza <b style="color:var(--3is-aqua)">A</b>mazónica`,
+  es: { senamhiLayerMeteoToday:"Avisos meteorológicos — hoy", senamhiLayerMeteoUpcoming:"Avisos meteorológicos — próximos días", senamhiLayerQdra:"Activación de quebradas (huaicos) — hoy", senamhiLayerFwi:"Índice de peligro de incendios (FWI)", senamhiClickHint:"Haga clic en un área coloreada para ver el aviso del SENAMHI en ese punto.", senamhiLoading:"Consultando al SENAMHI…", senamhiNoAvisoHere:"Sin avisos meteorológicos vigentes en este punto.", senamhiLiveError:"No se pudo consultar al SENAMHI en este momento.", senamhiLiveStatus:"En vivo desde el SENAMHI · {t} · {n} avisos meteorológicos hoy · {h} estaciones con aviso en la cuenca", tabSenamhi:"Alertas SENAMHI", senamhiTitle:"Alertas SENAMHI — Perú", senamhiNote:"Avisos oficiales del SENAMHI (Servicio Nacional de Meteorología e Hidrología del Perú) consultados en vivo cada vez que se abre esta pestaña: avisos meteorológicos del día por área (lluvia, temperatura, viento), avisos hidrológicos por estación (crecida o descenso de ríos) y, como capas opcionales, activación de quebradas e índice de peligro de incendios (FWI). Todo se recorta a la porción peruana de la cuenca. Son avisos de amenaza, no eventos confirmados de este monitor.", senamhiEmpty:"Sin avisos del SENAMHI vigentes hoy en la porción peruana de la cuenca.", senamhiSourceNote:"Fuente: SENAMHI — API del Observatorio Nacional del Tiempo, Agua y Clima (observatorio.senamhi.gob.pe) y servicios WMS de IDESEP, datos públicos. Si el SENAMHI no responde, se muestra la última instantánea guardada en el repositorio.", senamhiLayerHidro:"Avisos hidrológicos (estaciones)", senamhiLayerMeteo:"Avisos meteorológicos (áreas)", senamhiLegendTitle:"Nivel de aviso (mismo color en las 2 capas)", senamhiExtrema:"Extremo", senamhiFuerte:"Fuerte", senamhiModerada:"Moderado", senamhiPopupRiver:"Río", senamhiPopupStation:"Estación", senamhiPopupTerm:"Plazo", senamhiPopupValid:"Vigencia", senamhiPopupMapDate:"Mapa del", senamhiStatusVigente:"Vigente", senamhiStatusEmitido:"Emitido (próximo)", senamhiPopupLink:"Ver en el Observatorio", senamhiStale:"Atención: estos avisos corresponden a la última actualización exitosa y pueden haber vencido. Consulte la situación actual en el Observatorio del SENAMHI.", tabIdeam:"Alertas IDEAM", ideamTitle:"Alertas IDEAM — Colombia", ideamNote:"Capa de alerta temprana de IDEAM (Instituto de Hidrología, Meteorología y Estudios Ambientales de Colombia): índices de amenaza por hidrología, deslizamientos e incendios, filtrados a la porción colombiana de la cuenca (Amazonas, Caquetá, Putumayo). No son eventos confirmados de este monitor — se actualiza a diario, sin acumular historial.", ideamEmpty:"Sin alertas vigentes hoy en ninguna de las 3 capas, para la porción colombiana de la cuenca.", ideamSourceNote:"Fuente: IDEAM (bart.ideam.gov.co), datos públicos. Límites municipales: IGAC / Ministerio de Ambiente.", ideamLegendHidro:"Hidrología (subzonas)", ideamLegendMunicipio:"Deslizamientos / Incendios (municipios)", ideamAmarilla:"Amarilla", ideamNaranja:"Naranja", ideamRoja:"Roja", ideamAlta:"Alta", ideamModerada:"Moderada", ideamBaja:"Baja", ideamTierHigh:"Alto", ideamTierMedium:"Medio", ideamTierLow:"Bajo", ideamLegendTitle:"Nivel de alerta (mismo color en las 3 capas)", ideamTierHighMeaning:"Actuar — impacto probable", ideamTierMediumMeaning:"Prepararse — vigile de cerca", ideamTierLowMeaning:"Informativo — manténgase informado", ideamUpdatedPrefix:"Actualizado: ", ideamPopupDate:"Fecha", ideamPopupSource:"Fuente", ideamLayerHidro:"Hidrología", ideamLayerDesliz:"Deslizamientos", ideamLayerIncendios:"Incendios", tabClimate:"Análisis climático", climateTitle:"Monitoreo climático", climateOpen:"Abrir en pantalla completa ↗", climateNote:"Tablero de Power BI embebido (versión provisional). Se integrará de forma nativa en este visor en una próxima versión.", impactTitle:"Población afectada reportada", kpiPersons:"Personas afectadas", kpiFamilies:"Familias afectadas", kpiDeaths:"Fallecidos", kpiInjuries:"Heridos", kpiDisplaced:"Desplazados", kpiEvacuated:"Evacuados", kpiCoverage:"Eventos con cifras", impactNote:"Suma de la última cifra reportada por cada evento filtrado (fuentes oficiales o medios citados). No incluye proyecciones ni estimaciones; las familias no se convierten a personas; puede haber solapamiento entre eventos del mismo territorio. * = incluye cifras parciales.", impactDetail:"Detalle por evento", eventFilter:"Evento", allEvents:"Todos los eventos", impactLbl:"Afectados reportados", persons:"personas", families:"familias", deathsLbl:"fallecidos", injuredLbl:"heridos", displacedLbl:"desplazados", evacuatedLbl:"evacuados", partial:"parcial", noImpact:"Sin cifras reportadas en la selección actual.", eventsWithFig:"eventos con cifra", colEvent:"Evento", colPlace:"País · tipo", colAsOf:"Fecha cifra", colSource:"Fuente", progressTag:"KPI de población afectada reportada, filtrable por país, tipo de evento y evento.", title:"PRISMA Amazonía", subtitleFull:`<b style="color:var(--3is-aqua)">P</b>lataforma <b style="color:var(--3is-aqua)">R</b>egional de <b style="color:var(--3is-aqua)">I</b>nteligencia y <b style="color:var(--3is-aqua)">S</b>eguimiento <b style="color:var(--3is-aqua)">M</b>ultiamenaza <b style="color:var(--3is-aqua)">A</b>mazónica`,
     footerHTML:`Producto desarrollado por <a href="https://www.3is.org" target="_blank" rel="noopener" style="color:var(--3is-teal-deep);font-weight:600;text-decoration:none">3iS</a>`, subtitleMonitor:"Eventos activos por amenaza y prioridad", subtitleForecast:"Precipitación, temperatura, radar y tormentas eléctricas", subtitleClimate:"Indicadores y tendencias climáticas estacionales", subtitleIdeam:"Alertas oficiales de IDEAM para la porción colombiana de la cuenca", mapNote:"Mapa base OpenStreetMap. Datos: base propia de eventos verificados (ver lista a la derecha).",
     total:"Eventos", red:"Alertas rojas", countries:"Países afectados",
     firms24hStat:"Focos FIRMS (24h)", frpMaxStat:"FRP máxima (24h)", alertBannerActive:"activas", alertBannerView:"Ver detalle ↓", alertBannerClear:"Ver todos ×", exportCsv:"Datos de eventos (CSV)", exportMenuBtn:"Descargar", monthlyReportBtn:"Informe mensual por país", firmsTimelineLive:"En vivo", reportBtn:"Informe trimestral", reportBtnPeriodPrefix:" (último: ",
@@ -340,7 +340,7 @@ const DICT = {
       <p style="margin:4px 0 0">Este monitor apoya "Strengthening Response Capacity in the Amazon Basin", financiado por la Comisión Europea (DG ECHO), implementado del 01/06/2026 al 31/05/2028 por un consorcio liderado por Diakonie Katastrophenhilfe (DKH) junto con World Vision, 3iS y PREDES. Cobertura: Bolivia, Brasil, Colombia, Ecuador, Perú y Venezuela.</p>
       <p style="margin:12px 0 0;padding-top:10px;border-top:1px solid #ffffff88;font-size:11px;font-weight:700;text-align:center">Desarrollado por:</p>
       <p style="margin:4px 0 0;font-size:11px;text-align:center;line-height:1.8">Jerson ACHICANOY<br>Information Management and GIS Expert<br>3iS<br><a href="mailto:jachicanoy@3is.org" style="color:var(--3is-cyan)">jachicanoy@3is.org</a></p>` },
-  pt: { tabSenamhi:"Alertas SENAMHI", senamhiTitle:"Alertas SENAMHI — Peru", senamhiNote:"Avisos oficiais do SENAMHI (Serviço Nacional de Meteorologia e Hidrologia do Peru): avisos hidrológicos por estação (subida ou descida de rios) e avisos meteorológicos por área (chuva, temperatura, vento), recortados à porção peruana da bacia. Não são eventos confirmados deste monitor — atualizado 3 vezes ao dia, sem acumular histórico.", senamhiEmpty:"Sem avisos do SENAMHI vigentes hoje na porção peruana da bacia.", senamhiSourceNote:"Fonte: SENAMHI — Observatório Nacional do Tempo, Água e Clima (observatorio.senamhi.gob.pe) e IDESEP, dados públicos. Borda tracejada: aviso emitido que ainda não entrou em vigor.", senamhiLayerHidro:"Avisos hidrológicos (estações)", senamhiLayerMeteo:"Avisos meteorológicos (áreas)", senamhiLegendTitle:"Nível de aviso (mesma cor nas 2 camadas)", senamhiExtrema:"Extremo", senamhiFuerte:"Forte", senamhiModerada:"Moderado", senamhiPopupRiver:"Rio", senamhiPopupStation:"Estação", senamhiPopupTerm:"Prazo", senamhiPopupValid:"Vigência", senamhiPopupMapDate:"Mapa de", senamhiStatusVigente:"Vigente", senamhiStatusEmitido:"Emitido (próximo)", senamhiPopupLink:"Ver no Observatório", senamhiStale:"Atenção: estes avisos correspondem à última atualização bem-sucedida e podem ter expirado. Consulte a situação atual no Observatório do SENAMHI.", tabIdeam:"Alertas IDEAM", ideamTitle:"Alertas IDEAM — Colômbia", ideamNote:"Camada de alerta precoce do IDEAM (Instituto de Hidrologia, Meteorologia e Estudos Ambientais da Colômbia): índices de ameaça por hidrologia, deslizamentos e incêndios, filtrados à porção colombiana da bacia (Amazonas, Caquetá, Putumayo). Não são eventos confirmados deste monitor — atualizado diariamente, sem acumular histórico.", ideamEmpty:"Sem alertas vigentes hoje em nenhuma das 3 camadas, para a porção colombiana da bacia.", ideamSourceNote:"Fonte: IDEAM (bart.ideam.gov.co), dados públicos. Limites municipais: IGAC / Ministério do Ambiente.", ideamLegendHidro:"Hidrologia (sub-bacias)", ideamLegendMunicipio:"Deslizamentos / Incêndios (municípios)", ideamAmarilla:"Amarela", ideamNaranja:"Laranja", ideamRoja:"Vermelha", ideamAlta:"Alta", ideamModerada:"Moderada", ideamBaja:"Baixa", ideamTierHigh:"Alto", ideamTierMedium:"Médio", ideamTierLow:"Baixo", ideamLegendTitle:"Nível de alerta (mesma cor nas 3 camadas)", ideamTierHighMeaning:"Agir — impacto provável", ideamTierMediumMeaning:"Preparar-se — acompanhe de perto", ideamTierLowMeaning:"Informativo — mantenha-se informado", ideamUpdatedPrefix:"Atualizado: ", ideamPopupDate:"Data", ideamPopupSource:"Fonte", ideamLayerHidro:"Hidrologia", ideamLayerDesliz:"Deslizamentos", ideamLayerIncendios:"Incêndios", tabClimate:"Análise climática", climateTitle:"Monitoramento climático", climateOpen:"Abrir em tela cheia ↗", climateNote:"Painel do Power BI incorporado (versão provisória). Será integrado de forma nativa a este visualizador em uma próxima versão.", impactTitle:"População afetada reportada", kpiPersons:"Pessoas afetadas", kpiFamilies:"Famílias afetadas", kpiDeaths:"Óbitos", kpiInjuries:"Feridos", kpiDisplaced:"Deslocados", kpiEvacuated:"Evacuados", kpiCoverage:"Eventos com números", impactNote:"Soma do último número reportado para cada evento filtrado (fontes oficiais ou veículos citados). Não inclui projeções nem estimativas; famílias não são convertidas em pessoas; pode haver sobreposição entre eventos do mesmo território. * = inclui números parciais.", impactDetail:"Detalhe por evento", eventFilter:"Evento", allEvents:"Todos os eventos", impactLbl:"Afetados reportados", persons:"pessoas", families:"famílias", deathsLbl:"óbitos", injuredLbl:"feridos", displacedLbl:"deslocados", evacuatedLbl:"evacuados", partial:"parcial", noImpact:"Sem números reportados na seleção atual.", eventsWithFig:"eventos com número", colEvent:"Evento", colPlace:"País · tipo", colAsOf:"Data do número", colSource:"Fonte", progressTag:"KPI de população afetada reportada, filtrável por país, tipo de evento e evento.", title:"PRISMA Amazonía", subtitleFull:`<b style="color:var(--3is-aqua)">P</b>lataforma <b style="color:var(--3is-aqua)">R</b>egional de <b style="color:var(--3is-aqua)">I</b>nteligência e <b style="color:var(--3is-aqua)">S</b>upervisão de <b style="color:var(--3is-aqua)">M</b>ultiameaças da <b style="color:var(--3is-aqua)">A</b>mazônia`,
+  pt: { senamhiLayerMeteoToday:"Avisos meteorológicos — hoje", senamhiLayerMeteoUpcoming:"Avisos meteorológicos — próximos dias", senamhiLayerQdra:"Ativação de quebradas (fluxos de detritos) — hoje", senamhiLayerFwi:"Índice de perigo de incêndio (FWI)", senamhiClickHint:"Clique numa área colorida para ver o aviso do SENAMHI nesse ponto.", senamhiLoading:"Consultando o SENAMHI…", senamhiNoAvisoHere:"Sem avisos meteorológicos vigentes neste ponto.", senamhiLiveError:"Não foi possível consultar o SENAMHI neste momento.", senamhiLiveStatus:"Ao vivo do SENAMHI · {t} · {n} avisos meteorológicos hoje · {h} estações com aviso na bacia", tabSenamhi:"Alertas SENAMHI", senamhiTitle:"Alertas SENAMHI — Peru", senamhiNote:"Avisos oficiais do SENAMHI (Serviço Nacional de Meteorologia e Hidrologia do Peru) consultados ao vivo cada vez que esta aba é aberta: avisos meteorológicos do dia por área (chuva, temperatura, vento), avisos hidrológicos por estação (subida ou descida de rios) e, como camadas opcionais, ativação de quebradas e índice de perigo de incêndio (FWI). Tudo é recortado à porção peruana da bacia. São avisos de ameaça, não eventos confirmados deste monitor.", senamhiEmpty:"Sem avisos do SENAMHI vigentes hoje na porção peruana da bacia.", senamhiSourceNote:"Fonte: SENAMHI — API do Observatório Nacional do Tempo, Água e Clima (observatorio.senamhi.gob.pe) e serviços WMS do IDESEP, dados públicos. Se o SENAMHI não responder, mostra-se o último instantâneo salvo no repositório.", senamhiLayerHidro:"Avisos hidrológicos (estações)", senamhiLayerMeteo:"Avisos meteorológicos (áreas)", senamhiLegendTitle:"Nível de aviso (mesma cor nas 2 camadas)", senamhiExtrema:"Extremo", senamhiFuerte:"Forte", senamhiModerada:"Moderado", senamhiPopupRiver:"Rio", senamhiPopupStation:"Estação", senamhiPopupTerm:"Prazo", senamhiPopupValid:"Vigência", senamhiPopupMapDate:"Mapa de", senamhiStatusVigente:"Vigente", senamhiStatusEmitido:"Emitido (próximo)", senamhiPopupLink:"Ver no Observatório", senamhiStale:"Atenção: estes avisos correspondem à última atualização bem-sucedida e podem ter expirado. Consulte a situação atual no Observatório do SENAMHI.", tabIdeam:"Alertas IDEAM", ideamTitle:"Alertas IDEAM — Colômbia", ideamNote:"Camada de alerta precoce do IDEAM (Instituto de Hidrologia, Meteorologia e Estudos Ambientais da Colômbia): índices de ameaça por hidrologia, deslizamentos e incêndios, filtrados à porção colombiana da bacia (Amazonas, Caquetá, Putumayo). Não são eventos confirmados deste monitor — atualizado diariamente, sem acumular histórico.", ideamEmpty:"Sem alertas vigentes hoje em nenhuma das 3 camadas, para a porção colombiana da bacia.", ideamSourceNote:"Fonte: IDEAM (bart.ideam.gov.co), dados públicos. Limites municipais: IGAC / Ministério do Ambiente.", ideamLegendHidro:"Hidrologia (sub-bacias)", ideamLegendMunicipio:"Deslizamentos / Incêndios (municípios)", ideamAmarilla:"Amarela", ideamNaranja:"Laranja", ideamRoja:"Vermelha", ideamAlta:"Alta", ideamModerada:"Moderada", ideamBaja:"Baixa", ideamTierHigh:"Alto", ideamTierMedium:"Médio", ideamTierLow:"Baixo", ideamLegendTitle:"Nível de alerta (mesma cor nas 3 camadas)", ideamTierHighMeaning:"Agir — impacto provável", ideamTierMediumMeaning:"Preparar-se — acompanhe de perto", ideamTierLowMeaning:"Informativo — mantenha-se informado", ideamUpdatedPrefix:"Atualizado: ", ideamPopupDate:"Data", ideamPopupSource:"Fonte", ideamLayerHidro:"Hidrologia", ideamLayerDesliz:"Deslizamentos", ideamLayerIncendios:"Incêndios", tabClimate:"Análise climática", climateTitle:"Monitoramento climático", climateOpen:"Abrir em tela cheia ↗", climateNote:"Painel do Power BI incorporado (versão provisória). Será integrado de forma nativa a este visualizador em uma próxima versão.", impactTitle:"População afetada reportada", kpiPersons:"Pessoas afetadas", kpiFamilies:"Famílias afetadas", kpiDeaths:"Óbitos", kpiInjuries:"Feridos", kpiDisplaced:"Deslocados", kpiEvacuated:"Evacuados", kpiCoverage:"Eventos com números", impactNote:"Soma do último número reportado para cada evento filtrado (fontes oficiais ou veículos citados). Não inclui projeções nem estimativas; famílias não são convertidas em pessoas; pode haver sobreposição entre eventos do mesmo território. * = inclui números parciais.", impactDetail:"Detalhe por evento", eventFilter:"Evento", allEvents:"Todos os eventos", impactLbl:"Afetados reportados", persons:"pessoas", families:"famílias", deathsLbl:"óbitos", injuredLbl:"feridos", displacedLbl:"deslocados", evacuatedLbl:"evacuados", partial:"parcial", noImpact:"Sem números reportados na seleção atual.", eventsWithFig:"eventos com número", colEvent:"Evento", colPlace:"País · tipo", colAsOf:"Data do número", colSource:"Fonte", progressTag:"KPI de população afetada reportada, filtrável por país, tipo de evento e evento.", title:"PRISMA Amazonía", subtitleFull:`<b style="color:var(--3is-aqua)">P</b>lataforma <b style="color:var(--3is-aqua)">R</b>egional de <b style="color:var(--3is-aqua)">I</b>nteligência e <b style="color:var(--3is-aqua)">S</b>upervisão de <b style="color:var(--3is-aqua)">M</b>ultiameaças da <b style="color:var(--3is-aqua)">A</b>mazônia`,
     footerHTML:`Produto desenvolvido pela <a href="https://www.3is.org" target="_blank" rel="noopener" style="color:var(--3is-teal-deep);font-weight:600;text-decoration:none">3iS</a>`, subtitleMonitor:"Eventos ativos por perigo e prioridade", subtitleForecast:"Precipitação, temperatura, radar e tempestades elétricas", subtitleClimate:"Indicadores e tendências climáticas sazonais", subtitleIdeam:"Alertas oficiais do IDEAM para a porção colombiana da bacia", mapNote:"Mapa base OpenStreetMap. Dados: base própria de eventos verificados (ver lista à direita).",
     total:"Eventos", red:"Alertas vermelhos", countries:"Países afetados",
     firms24hStat:"Focos FIRMS (24h)", frpMaxStat:"FRP máxima (24h)", alertBannerActive:"ativos", alertBannerView:"Ver detalhe ↓", alertBannerClear:"Ver todos ×", exportCsv:"Dados de eventos (CSV)", exportMenuBtn:"Baixar", monthlyReportBtn:"Relatório mensal por país", firmsTimelineLive:"Ao vivo", reportBtn:"Relatório trimestral", reportBtnPeriodPrefix:" (último: ",
@@ -372,7 +372,7 @@ const DICT = {
       <p style="margin:4px 0 0">Este monitor apoia o "Strengthening Response Capacity in the Amazon Basin", financiado pela Comissão Europeia (DG ECHO), implementado de 01/06/2026 a 31/05/2028 por um consórcio liderado pela Diakonie Katastrophenhilfe (DKH), junto com World Vision, 3iS e PREDES. Cobertura: Bolívia, Brasil, Colômbia, Equador, Peru e Venezuela.</p>
       <p style="margin:12px 0 0;padding-top:10px;border-top:1px solid #ffffff88;font-size:11px;font-weight:700;text-align:center">Desenvolvido por:</p>
       <p style="margin:4px 0 0;font-size:11px;text-align:center;line-height:1.8">Jerson ACHICANOY<br>Information Management and GIS Expert<br>3iS<br><a href="mailto:jachicanoy@3is.org" style="color:var(--3is-cyan)">jachicanoy@3is.org</a></p>` },
-  en: { tabSenamhi:"SENAMHI Alerts", senamhiTitle:"SENAMHI Alerts — Peru", senamhiNote:"Official warnings from SENAMHI, Peru\u2019s National Meteorology and Hydrology Service: hydrological warnings by gauging station (river rise or fall) and weather warnings by area (rain, temperature, wind), clipped to the Peruvian portion of the basin. These are not confirmed events in this monitor \u2014 refreshed 3 times a day, with no accumulated history.", senamhiEmpty:"No active SENAMHI warnings today in the Peruvian portion of the basin.", senamhiSourceNote:"Source: SENAMHI \u2014 National Weather, Water and Climate Observatory (observatorio.senamhi.gob.pe) and IDESEP, public data. Dashed outline: issued warning not yet in force.", senamhiLayerHidro:"Hydrological warnings (stations)", senamhiLayerMeteo:"Weather warnings (areas)", senamhiLegendTitle:"Warning level (same color in both layers)", senamhiExtrema:"Extreme", senamhiFuerte:"Strong", senamhiModerada:"Moderate", senamhiPopupRiver:"River", senamhiPopupStation:"Station", senamhiPopupTerm:"Term", senamhiPopupValid:"Valid", senamhiPopupMapDate:"Map for", senamhiStatusVigente:"In force", senamhiStatusEmitido:"Issued (upcoming)", senamhiPopupLink:"View on the Observatory", senamhiStale:"Note: these warnings come from the last successful update and may have expired. Check the current situation on the SENAMHI Observatory.", tabIdeam:"IDEAM Alerts", ideamTitle:"IDEAM Alerts — Colombia", ideamNote:"Early-warning layer from IDEAM, the Colombian Institute of Hydrology, Meteorology and Environmental Studies: hazard indices for hydrology, landslides and wildfires, filtered to the Colombian portion of the basin (Amazonas, Caquetá, Putumayo). These are not confirmed events in this monitor \u2014 refreshed daily, with no accumulated history.", ideamEmpty:"No active alerts today in any of the 3 layers, for the Colombian portion of the basin.", ideamSourceNote:"Source: IDEAM (bart.ideam.gov.co), public data. Municipal boundaries: IGAC / Ministry of Environment.", ideamLegendHidro:"Hydrology (sub-basins)", ideamLegendMunicipio:"Landslides / Wildfires (municipalities)", ideamAmarilla:"Yellow", ideamNaranja:"Orange", ideamRoja:"Red", ideamAlta:"High", ideamModerada:"Moderate", ideamBaja:"Low", ideamTierHigh:"High", ideamTierMedium:"Medium", ideamTierLow:"Low", ideamLegendTitle:"Alert level (same color across all 3 layers)", ideamTierHighMeaning:"Take action — impact likely", ideamTierMediumMeaning:"Be prepared — monitor closely", ideamTierLowMeaning:"Be aware — stay informed", ideamUpdatedPrefix:"Updated: ", ideamPopupDate:"Date", ideamPopupSource:"Source", ideamLayerHidro:"Hydrology", ideamLayerDesliz:"Landslides", ideamLayerIncendios:"Wildfires", tabClimate:"Climate analysis", climateTitle:"Climate monitoring", climateOpen:"Open full screen ↗", climateNote:"Embedded Power BI dashboard (interim version). It will be integrated natively into this viewer in a future release.", impactTitle:"Reported affected population", kpiPersons:"People affected", kpiFamilies:"Families affected", kpiDeaths:"Deaths", kpiInjuries:"Injured", kpiDisplaced:"Displaced", kpiEvacuated:"Evacuated", kpiCoverage:"Events with figures", impactNote:"Sum of the latest figure reported for each filtered event (official sources or cited media). Excludes projections and estimates; families are not converted to people; events in the same area may overlap. * = includes partial figures.", impactDetail:"Breakdown by event", eventFilter:"Event", allEvents:"All events", impactLbl:"Reported affected", persons:"people", families:"families", deathsLbl:"deaths", injuredLbl:"injured", displacedLbl:"displaced", evacuatedLbl:"evacuated", partial:"partial", noImpact:"No reported figures in the current selection.", eventsWithFig:"events with figures", colEvent:"Event", colPlace:"Country · type", colAsOf:"Figure date", colSource:"Source", progressTag:"Reported affected population KPI, filterable by country, event type and event.", title:"PRISMA Amazonía", subtitleFull:`<b style="color:var(--3is-aqua)">P</b>latform for <b style="color:var(--3is-aqua)">R</b>egional <b style="color:var(--3is-aqua)">I</b>ntelligence and <b style="color:var(--3is-aqua)">S</b>urveillance of <b style="color:var(--3is-aqua)">M</b>ulti-hazards in the <b style="color:var(--3is-aqua)">A</b>mazon`,
+  en: { senamhiLayerMeteoToday:"Weather warnings \u2014 today", senamhiLayerMeteoUpcoming:"Weather warnings \u2014 coming days", senamhiLayerQdra:"Debris-flow (quebrada) activation \u2014 today", senamhiLayerFwi:"Fire Weather Index (FWI)", senamhiClickHint:"Click a colored area to see the SENAMHI warning at that point.", senamhiLoading:"Querying SENAMHI\u2026", senamhiNoAvisoHere:"No weather warnings in force at this point.", senamhiLiveError:"SENAMHI could not be reached right now.", senamhiLiveStatus:"Live from SENAMHI \u00b7 {t} \u00b7 {n} weather warnings today \u00b7 {h} stations with warnings in the basin", tabSenamhi:"SENAMHI Alerts", senamhiTitle:"SENAMHI Alerts — Peru", senamhiNote:"Official SENAMHI warnings (Peru\u2019s National Meteorology and Hydrology Service), queried live each time this tab opens: today\u2019s weather warnings by area (rain, temperature, wind), hydrological warnings by gauging station (river rise or fall) and, as optional layers, debris-flow (quebrada) activation and the Fire Weather Index (FWI). Everything is clipped to the Peruvian portion of the basin. These are hazard warnings, not confirmed events in this monitor.", senamhiEmpty:"No active SENAMHI warnings today in the Peruvian portion of the basin.", senamhiSourceNote:"Source: SENAMHI \u2014 National Weather, Water and Climate Observatory API (observatorio.senamhi.gob.pe) and IDESEP WMS services, public data. If SENAMHI does not respond, the last snapshot stored in the repository is shown.", senamhiLayerHidro:"Hydrological warnings (stations)", senamhiLayerMeteo:"Weather warnings (areas)", senamhiLegendTitle:"Warning level (same color in both layers)", senamhiExtrema:"Extreme", senamhiFuerte:"Strong", senamhiModerada:"Moderate", senamhiPopupRiver:"River", senamhiPopupStation:"Station", senamhiPopupTerm:"Term", senamhiPopupValid:"Valid", senamhiPopupMapDate:"Map for", senamhiStatusVigente:"In force", senamhiStatusEmitido:"Issued (upcoming)", senamhiPopupLink:"View on the Observatory", senamhiStale:"Note: these warnings come from the last successful update and may have expired. Check the current situation on the SENAMHI Observatory.", tabIdeam:"IDEAM Alerts", ideamTitle:"IDEAM Alerts — Colombia", ideamNote:"Early-warning layer from IDEAM, the Colombian Institute of Hydrology, Meteorology and Environmental Studies: hazard indices for hydrology, landslides and wildfires, filtered to the Colombian portion of the basin (Amazonas, Caquetá, Putumayo). These are not confirmed events in this monitor \u2014 refreshed daily, with no accumulated history.", ideamEmpty:"No active alerts today in any of the 3 layers, for the Colombian portion of the basin.", ideamSourceNote:"Source: IDEAM (bart.ideam.gov.co), public data. Municipal boundaries: IGAC / Ministry of Environment.", ideamLegendHidro:"Hydrology (sub-basins)", ideamLegendMunicipio:"Landslides / Wildfires (municipalities)", ideamAmarilla:"Yellow", ideamNaranja:"Orange", ideamRoja:"Red", ideamAlta:"High", ideamModerada:"Moderate", ideamBaja:"Low", ideamTierHigh:"High", ideamTierMedium:"Medium", ideamTierLow:"Low", ideamLegendTitle:"Alert level (same color across all 3 layers)", ideamTierHighMeaning:"Take action — impact likely", ideamTierMediumMeaning:"Be prepared — monitor closely", ideamTierLowMeaning:"Be aware — stay informed", ideamUpdatedPrefix:"Updated: ", ideamPopupDate:"Date", ideamPopupSource:"Source", ideamLayerHidro:"Hydrology", ideamLayerDesliz:"Landslides", ideamLayerIncendios:"Wildfires", tabClimate:"Climate analysis", climateTitle:"Climate monitoring", climateOpen:"Open full screen ↗", climateNote:"Embedded Power BI dashboard (interim version). It will be integrated natively into this viewer in a future release.", impactTitle:"Reported affected population", kpiPersons:"People affected", kpiFamilies:"Families affected", kpiDeaths:"Deaths", kpiInjuries:"Injured", kpiDisplaced:"Displaced", kpiEvacuated:"Evacuated", kpiCoverage:"Events with figures", impactNote:"Sum of the latest figure reported for each filtered event (official sources or cited media). Excludes projections and estimates; families are not converted to people; events in the same area may overlap. * = includes partial figures.", impactDetail:"Breakdown by event", eventFilter:"Event", allEvents:"All events", impactLbl:"Reported affected", persons:"people", families:"families", deathsLbl:"deaths", injuredLbl:"injured", displacedLbl:"displaced", evacuatedLbl:"evacuated", partial:"partial", noImpact:"No reported figures in the current selection.", eventsWithFig:"events with figures", colEvent:"Event", colPlace:"Country · type", colAsOf:"Figure date", colSource:"Source", progressTag:"Reported affected population KPI, filterable by country, event type and event.", title:"PRISMA Amazonía", subtitleFull:`<b style="color:var(--3is-aqua)">P</b>latform for <b style="color:var(--3is-aqua)">R</b>egional <b style="color:var(--3is-aqua)">I</b>ntelligence and <b style="color:var(--3is-aqua)">S</b>urveillance of <b style="color:var(--3is-aqua)">M</b>ulti-hazards in the <b style="color:var(--3is-aqua)">A</b>mazon`,
     footerHTML:`Product developed by <a href="https://www.3is.org" target="_blank" rel="noopener" style="color:var(--3is-teal-deep);font-weight:600;text-decoration:none">3iS</a>`, subtitleMonitor:"Active events by hazard and priority", subtitleForecast:"Precipitation, temperature, radar and thunderstorms", subtitleClimate:"Seasonal climate indicators and trends", subtitleIdeam:"Official IDEAM alerts for the Colombian portion of the basin", mapNote:"Base map: OpenStreetMap. Data: our own base of verified events (see list on the right).",
     total:"Events", red:"Red alerts", countries:"Countries affected",
     firms24hStat:"FIRMS hotspots (24h)", frpMaxStat:"Max FRP (24h)", alertBannerActive:"active", alertBannerView:"View details ↓", alertBannerClear:"View all ×", exportCsv:"Event data (CSV)", exportMenuBtn:"Download", monthlyReportBtn:"Monthly report by country", firmsTimelineLive:"Live", reportBtn:"Quarterly report", reportBtnPeriodPrefix:" (latest: ",
@@ -1825,21 +1825,38 @@ function initIdeamTab(){
   }).catch(function(){});
 }
 
-// --- Progreso 15 (30-11-2026): Alertas SENAMHI (Peru). ---
-// Mismo patron que Alertas IDEAM: mapa Leaflet propio, inicializado la
-// primera vez que se abre la pestana, alimentado por SENAMHI_Alerts/*
-// (fetch-senamhi.yml). Avisos hidrologicos = puntos por estacion; avisos
-// meteorologicos = areas por nivel. Escala comun Alto/Medio/Bajo
-// (Extrema/Fuerte/Moderada en la nomenclatura del SENAMHI), mismos colores
-// que IDEAM. Nunca se mezcla con Events/ ni con el mapa del Monitor.
+// --- Progreso 15 (30-11-2026) y 16 (02-12-2026): Alertas SENAMHI (Peru). ---
+// Progreso 16: la pestana consulta al SENAMHI EN VIVO desde el navegador
+// del usuario. Motivo: el SENAMHI filtra por IP de origen y los runners de
+// GitHub Actions no lo alcanzan (Progreso 15), pero el navegador si.
+//  - API del Observatorio (servicios.senamhi.gob.pe/api, CORS abierto):
+//    avisos hidrologicos (puntos por estacion) y lista/detalle de avisos
+//    meteorologicos, y avisos por punto (by-location) para el popup.
+//  - WMS del GeoServer de IDESEP (imagenes; no necesita CORS):
+//    poligonos del aviso meteorologico del dia (g_aviso:view_aviso con
+//    viewparams=qry:<numero>_<mapa>_<anio>, el mismo parametro que usa la
+//    API en sus descargas), activacion de quebradas y FWI actual.
+//  - Las capas WMS se recortan a la cuenca con clip-path (igual que
+//    GLOFAS/GWIS/CIIFEN en el Monitor).
+// Si la API no responde, se usa la instantanea SENAMHI_Alerts/* que genera
+// fetch-senamhi.yml (respaldo) y se muestra su antiguedad.
 let senamhiMap = null;
 let senamhiLayersControl = null;
 let senamhiLegendControl = null;
 const senamhiGeoLayers = {};
 const senamhiRawFeatures = {};
 let senamhiLastRunUtc = null;
-const SENAMHI_TIER_COLORS = { ALTO: '#d62828', MEDIO: '#f08c00', BAJO: '#f1c40f' };
+let senamhiMode = null;          // 'live' | 'snapshot'
+let senamhiLiveAt = null;        // Date de la consulta en vivo
+let senamhiAvisoCounts = { today: 0, upcoming: 0 };
+const SENAMHI_TIER_COLORS = { ALTO: '#ff0000', MEDIO: '#ffa500', BAJO: '#ffff00' }; // colores del SENAMHI
 const SENAMHI_OBSERVATORIO_URL = 'https://observatorio.senamhi.gob.pe/';
+const SENAMHI_API = 'https://servicios.senamhi.gob.pe/api/';
+const SENAMHI_WMS = 'https://idesep.senamhi.gob.pe/geoserver/ows';
+const SENAMHI_FWI_LAYER = 'g_09_03:09_03_999_03_001_513_0000_00_00';
+const SENAMHI_QDRA_LAYER = 'g_acti_quebrada:view_av_activ_qdra';
+const SENAMHI_TIER_BY_CODE = { 4: 'ALTO', 3: 'MEDIO', 2: 'BAJO' };
+const SENAMHI_ES_MONTHS = { enero:1, febrero:2, marzo:3, abril:4, mayo:5, junio:6, julio:7, agosto:8, septiembre:9, setiembre:9, octubre:10, noviembre:11, diciembre:12 };
 
 function senamhiTierLabel(tier){
   if (tier === 'ALTO') return t('ideamTierHigh');
@@ -1855,7 +1872,9 @@ function senamhiNativeLabel(code){
 }
 function senamhiEsc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
 function senamhiBadge(props){
-  return '<span style="display:inline-block;margin-top:4px;padding:2px 6px;border-radius:4px;background:' + (SENAMHI_TIER_COLORS[props.NIVEL_COMUN] || '#999') + ';color:#fff;font-weight:600">' + senamhiTierLabel(props.NIVEL_COMUN) + '</span> ' +
+  var bg = props.COLOR || SENAMHI_TIER_COLORS[props.NIVEL_COMUN] || '#999';
+  var fg = (props.NIVEL_COD === 2) ? '#000' : '#fff';
+  return '<span style="display:inline-block;margin-top:4px;padding:2px 6px;border-radius:4px;background:' + bg + ';color:' + fg + ';font-weight:600">' + senamhiTierLabel(props.NIVEL_COMUN) + '</span> ' +
     '<span style="color:#6b7583;font-size:11px">(SENAMHI: ' + senamhiNativeLabel(props.NIVEL_COD) + ')</span><br>';
 }
 function senamhiStatusLabel(st){ return st === 'Emitido' ? t('senamhiStatusEmitido') : t('senamhiStatusVigente'); }
@@ -1888,31 +1907,181 @@ function senamhiMeteoStyle(feature){
   return { color: '#333', weight: upcoming ? 1.5 : 1, dashArray: upcoming ? '5 4' : null,
            fillColor: SENAMHI_TIER_COLORS[p.NIVEL_COMUN] || '#999', fillOpacity: upcoming ? 0.15 : 0.35 };
 }
+
+// ---- utilidades del modo en vivo ----
+function senamhiLimaToday(){ return new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10); }
+function senamhiParseEsDate(s){
+  var m = /(\d{1,2})\s+de\s+([a-záéíóú]+)\s+de\s+(\d{4})/i.exec(String(s || ''));
+  if (!m) return null;
+  var mo = SENAMHI_ES_MONTHS[m[2].toLowerCase()];
+  if (!mo) return null;
+  return m[3] + '-' + String(mo).padStart(2, '0') + '-' + String(m[1]).padStart(2, '0');
+}
+function senamhiInBasin(lon, lat){
+  // Ray casting con regla par-impar sobre todos los anillos (igual que el
+  // clip-path evenodd): los huecos quedan fuera.
+  if (!AMAZON_BASIN_GEOJSON) return true;
+  var inside = false;
+  (AMAZON_BASIN_GEOJSON.features || []).forEach(function(f){
+    var g = f.geometry; if (!g) return;
+    var polys = g.type === 'MultiPolygon' ? g.coordinates : (g.type === 'Polygon' ? [g.coordinates] : []);
+    polys.forEach(function(rings){ rings.forEach(function(ring){
+      for (var i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+        var xi = ring[i][0], yi = ring[i][1], xj = ring[j][0], yj = ring[j][1];
+        if (((yi > lat) !== (yj > lat)) && (lon < (xj - xi) * (lat - yi) / (yj - yi) + xi)) inside = !inside;
+      }
+    }); });
+  });
+  return inside;
+}
+function senamhiFetchJson(path){
+  var ctrl = (typeof AbortController !== 'undefined') ? new AbortController() : null;
+  var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 15000) : null;
+  return fetch(SENAMHI_API + path, ctrl ? { signal: ctrl.signal } : {})
+    .then(function(r){ if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(function(j){ if (!j || !('data' in j)) throw new Error('sin data'); return j.data; })
+    .finally(function(){ if (timer) clearTimeout(timer); });
+}
+function senamhiHidroFeature(w){
+  var lat = parseFloat(w.latitude), lon = parseFloat(w.longitude);
+  if (isNaN(lat) || isNaN(lon) || !senamhiInBasin(lon, lat)) return null;
+  var lvl = w.level || {}, code = parseInt(lvl.code, 10);
+  return { type: 'Feature', geometry: { type: 'Point', coordinates: [lon, lat] }, properties: {
+    ID: w.id, NUMERO: w.number, TITULO: (w.title || '').trim(), ESTADO: w.status || '',
+    RIO: (w.waterBody || '').trim(), ESTACION: (w.stationName || '').trim(), DEPARTAMENTO: (w.department || '').trim(),
+    PLAZO: w.term || '', INICIO: w.startDate || '', FIN: w.endDate || '', EMISION: w.emissionDate || '',
+    NIVEL_COD: code, NIVEL_SENAMHI: lvl.name || '', NIVEL_COMUN: SENAMHI_TIER_BY_CODE[code] || '', COLOR: lvl.colorBackground || ''
+  } };
+}
+function senamhiLoadLive(){
+  var today = senamhiLimaToday();
+  return Promise.all([senamhiFetchJson('hydrology/warnings'), senamhiFetchJson('risks/weather-warnings')]).then(function(res){
+    var hidro = (res[0] || []).map(senamhiHidroFeature).filter(Boolean);
+    var activos = (res[1] || []).filter(function(w){ return !w.cancelled && (w.status === 'Vigente' || w.status === 'Emitido'); });
+    return Promise.all(activos.map(function(w){
+      return senamhiFetchJson('risks/weather-warnings/' + w.id).then(function(d){ return d && d.weatherWarning; }).catch(function(){ return null; });
+    })).then(function(details){
+      var todayList = [], upcomingList = [];
+      details.forEach(function(ww){
+        if (!ww) return;
+        var maps = (ww.maps || []).filter(function(m){ return !m.cancelled; });
+        if (!maps.length) return;
+        var entry = function(m){ return { qry: ww.number + '_' + m.mapNumber + '_' + ww.year, code: (m.level || {}).code || 0 }; };
+        var hoy = maps.filter(function(m){ return senamhiParseEsDate(m.date) === today; })[0];
+        if (hoy) { todayList.push(entry(hoy)); return; }
+        var primero = maps.slice().sort(function(a, b){ return a.mapNumber - b.mapNumber; })[0];
+        var f1 = senamhiParseEsDate(primero.date);
+        if (f1 && f1 > today) upcomingList.push(entry(primero));
+      });
+      var byCode = function(a, b){ return a.code - b.code; }; // los niveles altos se dibujan encima
+      return { hidro: { type: 'FeatureCollection', features: hidro }, today: todayList.sort(byCode), upcoming: upcomingList.sort(byCode) };
+    });
+  });
+}
+function senamhiAvisoWms(list, opacity){
+  return L.tileLayer.wms(SENAMHI_WMS, {
+    layers: list.map(function(){ return 'g_aviso:view_aviso'; }).join(','),
+    viewparams: list.map(function(e){ return 'qry:' + e.qry; }).join(','),
+    cql_filter: list.map(function(){ return 'cod_even<>13'; }).join(';'),
+    styles: '', format: 'image/png', transparent: true, version: '1.1.1',
+    opacity: opacity, pane: 'senamhiWmsPane', attribution: 'SENAMHI / IDESEP'
+  });
+}
+function senamhiSimpleWms(layer, opacity){
+  return L.tileLayer.wms(SENAMHI_WMS, { layers: layer, styles: '', format: 'image/png', transparent: true, version: '1.1.1',
+    opacity: opacity, pane: 'senamhiWmsPane', attribution: 'SENAMHI / IDESEP' });
+}
+
+// ---- recorte de las capas WMS a la cuenca (mismo principio que el Monitor) ----
+function senamhiEnsureClipDefs(){
+  if (document.getElementById('senamhiClipMask')) return;
+  var svgNS = 'http://www.w3.org/2000/svg';
+  var svg = document.createElementNS(svgNS, 'svg');
+  svg.setAttribute('width', '0'); svg.setAttribute('height', '0');
+  svg.style.position = 'absolute'; svg.style.pointerEvents = 'none';
+  var cp = document.createElementNS(svgNS, 'clipPath');
+  cp.setAttribute('id', 'senamhiClipMask'); cp.setAttribute('clipPathUnits', 'userSpaceOnUse');
+  var path = document.createElementNS(svgNS, 'path');
+  path.setAttribute('id', 'senamhiClipMaskPath'); path.setAttribute('fill-rule', 'evenodd');
+  cp.appendChild(path); svg.appendChild(cp); document.body.appendChild(svg);
+}
+function senamhiUpdateClip(){
+  if (!senamhiMap || !AMAZON_BASIN_GEOJSON) return;
+  var pathEl = document.getElementById('senamhiClipMaskPath');
+  if (!pathEl) return;
+  var d = '';
+  (AMAZON_BASIN_GEOJSON.features || []).forEach(function(f){
+    var g = f.geometry; if (!g) return;
+    var polys = g.type === 'MultiPolygon' ? g.coordinates : (g.type === 'Polygon' ? [g.coordinates] : []);
+    polys.forEach(function(rings){ rings.forEach(function(ring){
+      ring.forEach(function(pt, i){
+        var p = senamhiMap.latLngToLayerPoint([pt[1], pt[0]]);
+        d += (i === 0 ? 'M' : 'L') + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ' ';
+      });
+      d += 'Z ';
+    }); });
+  });
+  pathEl.setAttribute('d', d);
+}
+
+// ---- popup al hacer clic en el mapa: avisos meteorologicos del punto ----
+function senamhiOnMapClick(e){
+  if (senamhiMode !== 'live') return;
+  if (!(senamhiGeoLayers.meteo && senamhiMap.hasLayer(senamhiGeoLayers.meteo)) &&
+      !(senamhiGeoLayers.upcoming && senamhiMap.hasLayer(senamhiGeoLayers.upcoming))) return;
+  if (!senamhiInBasin(e.latlng.lng, e.latlng.lat)) return;
+  var popup = L.popup({ maxWidth: 300 }).setLatLng(e.latlng).setContent('<div style="font-size:12px">' + t('senamhiLoading') + '</div>').openOn(senamhiMap);
+  senamhiFetchJson('risks/weather-warnings/by-location?latitude=' + e.latlng.lat.toFixed(4) + '&longitude=' + e.latlng.lng.toFixed(4)).then(function(d){
+    var ws = (d && d.weatherWarnings) || [];
+    if (!ws.length) { popup.setContent('<div style="font-size:12px">' + t('senamhiNoAvisoHere') + '</div>'); return; }
+    popup.setContent(ws.map(function(w){
+      var m = (w.maps || [])[0] || {};
+      var lvl = m.level || w.level || {}, code = parseInt(lvl.code, 10);
+      return senamhiMeteoPopup({ NUMERO: w.number, TITULO: w.title, ESTADO: w.status, NIVEL_COD: code, NIVEL_COMUN: SENAMHI_TIER_BY_CODE[code] || '',
+        COLOR: lvl.colorBackground || '', MAPA_FECHA: m.date || '', MAPA_DESCRIPCION: m.description || '', INICIO: w.startDate, FIN: w.endDate });
+    }).join('<hr style="border:0;border-top:1px solid #ddd;margin:6px 0">'));
+  }).catch(function(){ popup.setContent('<div style="font-size:12px">' + t('senamhiLiveError') + '</div>'); });
+}
+
 function renderSenamhiLegend(){
   if (!senamhiMap || !senamhiLegendControl) return;
   var el = senamhiLegendControl.getContainer();
   function row(color, tierKey, nativeKey, meaningKey){
     return '<div style="margin-top:6px">' +
-      '<span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:' + color + ';margin-right:5px;vertical-align:middle"></span>' +
+      '<span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:' + color + ';border:1px solid #999;margin-right:5px;vertical-align:middle"></span>' +
       '<b>' + t(tierKey) + '</b> <span style="color:#6b7583;font-size:10px">— ' + t(meaningKey) + '</span>' +
       '<div style="margin-left:15px;color:#6b7583;font-size:10.5px;line-height:1.35">SENAMHI: ' + t(nativeKey) + '</div></div>';
   }
-  el.innerHTML =
-    '<div style="font-weight:600;margin-bottom:2px;max-width:200px">' + t('senamhiLegendTitle') + '</div>' +
-    row('#d62828', 'ideamTierHigh', 'senamhiExtrema', 'ideamTierHighMeaning') +
-    row('#f08c00', 'ideamTierMedium', 'senamhiFuerte', 'ideamTierMediumMeaning') +
-    row('#f1c40f', 'ideamTierLow', 'senamhiModerada', 'ideamTierLowMeaning') +
+  var html =
+    '<div style="font-weight:600;margin-bottom:2px;max-width:210px">' + t('senamhiLegendTitle') + '</div>' +
+    row(SENAMHI_TIER_COLORS.ALTO, 'ideamTierHigh', 'senamhiExtrema', 'ideamTierHighMeaning') +
+    row(SENAMHI_TIER_COLORS.MEDIO, 'ideamTierMedium', 'senamhiFuerte', 'ideamTierMediumMeaning') +
+    row(SENAMHI_TIER_COLORS.BAJO, 'ideamTierLow', 'senamhiModerada', 'ideamTierLowMeaning') +
     '<div style="margin-top:6px;color:#6b7583;font-size:10.5px">' +
-      '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#f08c00;border:1.5px solid #333;margin-right:5px;vertical-align:middle"></span>' + t('senamhiLayerHidro') + '<br>' +
-      '<span style="display:inline-block;width:10px;height:8px;border:1.5px dashed #333;margin-right:5px;vertical-align:middle"></span>' + t('senamhiStatusEmitido') +
+      '<span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#ffa500;border:1.5px solid #333;margin-right:5px;vertical-align:middle"></span>' + t('senamhiLayerHidro') +
+      (senamhiMode === 'snapshot' ? '<br><span style="display:inline-block;width:10px;height:8px;border:1.5px dashed #333;margin-right:5px;vertical-align:middle"></span>' + t('senamhiStatusEmitido') : '') +
     '</div>';
+  if (senamhiGeoLayers.fwi && senamhiMap.hasLayer(senamhiGeoLayers.fwi)) {
+    html += '<div style="margin-top:8px;font-weight:600">' + t('senamhiLayerFwi') + '</div>' +
+      '<img alt="" style="display:block;margin-top:3px;max-width:150px" src="' + SENAMHI_WMS + '?service=WMS&version=1.1.1&request=GetLegendGraphic&format=image/png&layer=' + encodeURIComponent(SENAMHI_FWI_LAYER) + '">';
+  }
+  if (senamhiMode === 'live') html += '<div style="margin-top:6px;color:#6b7583;font-size:10.5px;max-width:210px">' + t('senamhiClickHint') + '</div>';
+  el.innerHTML = html;
+}
+function senamhiStatusText(){
+  if (senamhiMode === 'live' && senamhiLiveAt) {
+    var hh = String(senamhiLiveAt.getHours()).padStart(2, '0') + ':' + String(senamhiLiveAt.getMinutes()).padStart(2, '0');
+    return t('senamhiLiveStatus').replace('{t}', hh).replace('{n}', senamhiAvisoCounts.today).replace('{h}', (senamhiRawFeatures.hidro || []).length);
+  }
+  if (senamhiLastRunUtc) return t('ideamUpdatedPrefix') + senamhiLastRunUtc.replace('T', ' ').replace('Z', ' UTC');
+  return '';
 }
 function refreshSenamhiI18n(){
   if (!senamhiMap) return;
   renderSenamhiLegend();
-  ['meteo','hidro'].forEach(function(key){
+  ['meteoSnap', 'hidro'].forEach(function(key){
     var layer = senamhiGeoLayers[key];
-    if (!layer) return;
+    if (!layer || !layer.eachLayer) return;
     layer.eachLayer(function(l){
       var props = l.feature && l.feature.properties;
       if (!props) return;
@@ -1920,28 +2089,60 @@ function refreshSenamhiI18n(){
     });
   });
   var emptyEl = document.getElementById('senamhiEmptyMsg');
-  if (emptyEl) emptyEl.textContent = t('senamhiEmpty');
-  var total = ['meteo','hidro'].reduce(function(sum,k){ return sum + ((senamhiRawFeatures[k] && senamhiRawFeatures[k].length) || 0); }, 0);
-  var loaded = ['meteo','hidro'].every(function(k){ return senamhiRawFeatures.hasOwnProperty(k); });
-  if (emptyEl) emptyEl.style.display = (loaded && total === 0) ? 'block' : 'none';
+  if (emptyEl) {
+    emptyEl.textContent = t('senamhiEmpty');
+    var none = senamhiMode === 'live'
+      ? (senamhiAvisoCounts.today === 0 && (senamhiRawFeatures.hidro || []).length === 0)
+      : (senamhiMode === 'snapshot' && ((senamhiRawFeatures.meteoSnap || []).length + (senamhiRawFeatures.hidro || []).length) === 0);
+    emptyEl.style.display = none ? 'block' : 'none';
+  }
   var updEl = document.getElementById('senamhiUpdatedAt');
-  if (updEl && senamhiLastRunUtc) updEl.textContent = t('ideamUpdatedPrefix') + senamhiLastRunUtc.replace('T',' ').replace('Z',' UTC');
-  // Aviso de antiguedad: el pipeline corre 3 veces al dia; si la ultima
-  // corrida exitosa tiene mas de 24 h, los avisos pueden haber vencido.
+  if (updEl) updEl.textContent = senamhiStatusText();
   var staleEl = document.getElementById('senamhiStaleMsg');
   if (staleEl) {
     var ms = senamhiLastRunUtc ? Date.parse(senamhiLastRunUtc) : NaN;
-    var stale = !isNaN(ms) && (Date.now() - ms) > 24 * 3600 * 1000;
+    var stale = senamhiMode === 'snapshot' && !isNaN(ms) && (Date.now() - ms) > 24 * 3600 * 1000;
     staleEl.innerHTML = senamhiEsc(t('senamhiStale')) + ' <a href="' + SENAMHI_OBSERVATORIO_URL + '" target="_blank" rel="noopener">observatorio.senamhi.gob.pe</a>';
     staleEl.style.display = stale ? 'block' : 'none';
   }
   if (senamhiLayersControl) {
     senamhiLayersControl.remove();
     var overlays = {};
-    if (senamhiGeoLayers.meteo) overlays[t('senamhiLayerMeteo')] = senamhiGeoLayers.meteo;
+    if (senamhiGeoLayers.meteo) overlays[t('senamhiLayerMeteoToday')] = senamhiGeoLayers.meteo;
+    if (senamhiGeoLayers.upcoming) overlays[t('senamhiLayerMeteoUpcoming')] = senamhiGeoLayers.upcoming;
+    if (senamhiGeoLayers.meteoSnap) overlays[t('senamhiLayerMeteo')] = senamhiGeoLayers.meteoSnap;
     if (senamhiGeoLayers.hidro) overlays[t('senamhiLayerHidro')] = senamhiGeoLayers.hidro;
+    if (senamhiGeoLayers.qdra) overlays[t('senamhiLayerQdra')] = senamhiGeoLayers.qdra;
+    if (senamhiGeoLayers.fwi) overlays[t('senamhiLayerFwi')] = senamhiGeoLayers.fwi;
     senamhiLayersControl = L.control.layers(null, overlays, { position: 'topright', collapsed: true }).addTo(senamhiMap);
   }
+}
+function senamhiAddHidro(fc){
+  senamhiRawFeatures.hidro = fc.features || [];
+  var layer = L.geoJSON(fc, {
+    pointToLayer: function(f, latlng){
+      var p = f.properties || {};
+      return L.circleMarker(latlng, { pane: 'senamhiPoints', radius: 8, color: '#333', weight: 1.5,
+        fillColor: p.COLOR || SENAMHI_TIER_COLORS[p.NIVEL_COMUN] || '#999', fillOpacity: 0.95 });
+    },
+    onEachFeature: function(f, l){ l.bindPopup(senamhiHidroPopup(f.properties)); }
+  });
+  senamhiGeoLayers.hidro = layer;
+  layer.addTo(senamhiMap);
+}
+function senamhiLoadSnapshot(){
+  senamhiMode = 'snapshot';
+  return Promise.all([
+    fetch('SENAMHI_Alerts/avisos_meteorologicos.geojson').then(function(r){ return r.ok ? r.json() : { type:'FeatureCollection', features: [] }; }).catch(function(){ return { type:'FeatureCollection', features: [] }; }),
+    fetch('SENAMHI_Alerts/hidrologia.geojson').then(function(r){ return r.ok ? r.json() : { type:'FeatureCollection', features: [] }; }).catch(function(){ return { type:'FeatureCollection', features: [] }; }),
+    fetch('SENAMHI_Alerts/meta.json').then(function(r){ return r.ok ? r.json() : null; }).catch(function(){ return null; })
+  ]).then(function(res){
+    senamhiRawFeatures.meteoSnap = res[0].features || [];
+    var meteo = L.geoJSON(res[0], { style: senamhiMeteoStyle, onEachFeature: function(f, l){ l.bindPopup(senamhiMeteoPopup(f.properties)); } });
+    senamhiGeoLayers.meteoSnap = meteo; meteo.addTo(senamhiMap);
+    senamhiAddHidro(res[1]);
+    if (res[2] && res[2].last_run_utc) senamhiLastRunUtc = res[2].last_run_utc;
+  });
 }
 function initSenamhiTab(){
   if (senamhiMap) return;
@@ -1951,8 +2152,15 @@ function initSenamhiTab(){
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
     attribution: '&copy; OpenStreetMap contributors', maxZoom: 18
   }).addTo(senamhiMap);
+  senamhiEnsureClipDefs();
+  senamhiMap.createPane('senamhiWmsPane');
+  senamhiMap.getPane('senamhiWmsPane').style.zIndex = 240;
+  senamhiMap.getPane('senamhiWmsPane').style.clipPath = 'url(#senamhiClipMask)';
+  senamhiMap.getPane('senamhiWmsPane').style.webkitClipPath = 'url(#senamhiClipMask)';
   senamhiMap.createPane('senamhiPoints');
   senamhiMap.getPane('senamhiPoints').style.zIndex = 650;
+  senamhiMap.on('zoomend viewreset resize', senamhiUpdateClip);
+  senamhiUpdateClip();
   senamhiLegendControl = L.control({ position: 'bottomright' });
   senamhiLegendControl.onAdd = function(){
     var d = L.DomUtil.create('div', 'ideam-legend');
@@ -1960,36 +2168,22 @@ function initSenamhiTab(){
     return d;
   };
   senamhiLegendControl.addTo(senamhiMap);
-  renderSenamhiLegend();
   senamhiLayersControl = L.control.layers(null, {}, { position: 'topright', collapsed: true }).addTo(senamhiMap);
+  senamhiMap.on('overlayadd overlayremove', renderSenamhiLegend);
+  senamhiMap.on('click', senamhiOnMapClick);
 
-  function load(key, url, opts){
-    return fetch(url).then(function(r){ return r.ok ? r.json() : { type:'FeatureCollection', features: [] }; })
-      .then(function(data){
-        senamhiRawFeatures[key] = data.features || [];
-        var layer = L.geoJSON(data, opts);
-        senamhiGeoLayers[key] = layer;
-        layer.addTo(senamhiMap);
-      })
-      .catch(function(){ senamhiRawFeatures[key] = []; });
-  }
-  Promise.all([
-    load('meteo', 'SENAMHI_Alerts/avisos_meteorologicos.geojson', {
-      style: senamhiMeteoStyle,
-      onEachFeature: function(f, l){ l.bindPopup(senamhiMeteoPopup(f.properties)); }
-    }),
-    load('hidro', 'SENAMHI_Alerts/hidrologia.geojson', {
-      pointToLayer: function(f, latlng){
-        return L.circleMarker(latlng, { pane: 'senamhiPoints', radius: 8, color: '#333', weight: 1.5,
-          fillColor: SENAMHI_TIER_COLORS[(f.properties || {}).NIVEL_COMUN] || '#999', fillOpacity: 0.95 });
-      },
-      onEachFeature: function(f, l){ l.bindPopup(senamhiHidroPopup(f.properties)); }
-    })
-  ]).then(refreshSenamhiI18n);
-
-  fetch('SENAMHI_Alerts/meta.json').then(function(r){ return r.ok ? r.json() : null; }).then(function(meta){
-    if (meta && meta.last_run_utc) { senamhiLastRunUtc = meta.last_run_utc; refreshSenamhiI18n(); }
-  }).catch(function(){});
+  senamhiLoadLive().then(function(live){
+    senamhiMode = 'live';
+    senamhiLiveAt = new Date();
+    senamhiAvisoCounts = { today: live.today.length, upcoming: live.upcoming.length };
+    if (live.today.length) { senamhiGeoLayers.meteo = senamhiAvisoWms(live.today, 0.6); senamhiGeoLayers.meteo.addTo(senamhiMap); }
+    if (live.upcoming.length) senamhiGeoLayers.upcoming = senamhiAvisoWms(live.upcoming, 0.45);
+    senamhiGeoLayers.qdra = senamhiSimpleWms(SENAMHI_QDRA_LAYER, 0.7);
+    senamhiGeoLayers.fwi = senamhiSimpleWms(SENAMHI_FWI_LAYER, 0.6);
+    senamhiAddHidro(live.hidro);
+  }).catch(function(){
+    return senamhiLoadSnapshot();
+  }).then(refreshSenamhiI18n);
 }
 
 // Progreso 4: muestra el trimestre del ultimo informe publicado junto al
