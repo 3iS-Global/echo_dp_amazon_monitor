@@ -1392,7 +1392,10 @@ function ensureBasinClipDefs(){
 function ringToPathD(ring){
   var d = '';
   ring.forEach(function(pt, i){
-    var p = map.latLngToContainerPoint([pt[1], pt[0]]);
+    // 02-12-2026: coordenadas de CAPA, no de contenedor. El pane vive dentro
+    // de mapPane, que se traslada al arrastrar; con latLngToContainerPoint el
+    // recorte quedaba desplazado tantos pixeles como se hubiera arrastrado.
+    var p = map.latLngToLayerPoint([pt[1], pt[0]]);
     d += (i === 0 ? 'M' : 'L') + p.x.toFixed(1) + ',' + p.y.toFixed(1) + ' ';
   });
   return d + 'Z ';
@@ -2161,6 +2164,10 @@ function initSenamhiTab(){
   senamhiMap.getPane('senamhiPoints').style.zIndex = 650;
   senamhiMap.on('zoomend viewreset resize', senamhiUpdateClip);
   senamhiUpdateClip();
+  if (AMAZON_BASIN_GEOJSON) {
+    L.geoJSON(AMAZON_BASIN_GEOJSON, { interactive: false,
+      style: { color: '#0e7c86', weight: 1.5, opacity: 0.9, fill: false, dashArray: '4 3' } }).addTo(senamhiMap);
+  }
   senamhiLegendControl = L.control({ position: 'bottomright' });
   senamhiLegendControl.onAdd = function(){
     var d = L.DomUtil.create('div', 'ideam-legend');

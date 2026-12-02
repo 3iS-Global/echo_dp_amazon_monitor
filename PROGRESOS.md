@@ -698,3 +698,5 @@ Respuesta al hallazgo del 30-11 (los runners de GitHub no alcanzan al SENAMHI). 
 **Verificación:** consultas en vivo desde Colombia (API, WFS de conteo y fechas, GetMap y GetLegendGraphic); modo de respaldo probado en local con Playwright; modo en vivo probado en el sitio publicado.
 
 **Limitación:** no se pudo comprobar el acceso desde fuera de Colombia y Perú; si el SENAMHI bloquea al usuario, la pestaña cae al respaldo.
+
+**Corrección en el Monitor (mismo día):** el recorte de GLOFAS/GWIS/CIIFEN a la cuenca (Progreso 14) calculaba el `clip-path` en coordenadas de contenedor (`latLngToContainerPoint`), pero el pane vive dentro de `mapPane`, que se traslada al arrastrar: tras un arrastre, el recorte quedaba desplazado tantos píxeles como se hubiera movido el mapa (comprobado: traslado de 250×80 px = desfase de 250×80 px). Ahora usa coordenadas de capa (`latLngToLayerPoint`). La pestaña SENAMHI usa el mismo método y además dibuja el límite de la cuenca.
