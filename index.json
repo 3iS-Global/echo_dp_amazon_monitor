@@ -471,5 +471,27 @@
     "firstDetected": "2026-12-01",
     "lastUpdated": "2026-12-01",
     "descEnPreview": "In the early hours of Wednesday, November 25, 2026, at around 3:00 am local time, a provisional vehicle bridge in the Sewenkas sector, the main access"
+  },
+  {
+    "id": "AMZ-20261204-001",
+    "country": "Bolivia",
+    "hazard": "Flood",
+    "lat": -17.58,
+    "lon": -65.14,
+    "status": "ONGOING",
+    "firstDetected": "2026-12-04",
+    "lastUpdated": "2026-12-04",
+    "descEnPreview": "In the early hours of November 25, 2026 (around 3:00 am local time), a river surge in the Sewenkas sector, Yungas de Vandiola, Totora municipality (Ca"
+  },
+  {
+    "id": "AMZ-20261204-002",
+    "country": "Bolivia",
+    "hazard": "Flood",
+    "lat": -17.4,
+    "lon": -63.85,
+    "status": "ONGOING",
+    "firstDetected": "2026-12-04",
+    "lastUpdated": "2026-12-04",
+    "descEnPreview": "Since November 25, 2026, intense rainfall caused extraordinary rises on the Yapacaní (4.33 m) and Ichilo (10.70 m) rivers according to Searpi bulletin"
   }
 ]

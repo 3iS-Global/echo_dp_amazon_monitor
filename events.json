@@ -1995,5 +1995,108 @@
       "source": "El Deber / Vision 360 (Unitel)",
       "sourceUrl": "https://eldeber.com.bo/pais/caia-puente-yungas-vandiola-aisla-500-familias_1795698441"
     }
+  },
+  {
+    "id": "AMZ-20261204-001",
+    "country": "Bolivia",
+    "hazard": "Flood",
+    "priority": "ORANGE",
+    "status": "ONGOING",
+    "basinStatus": "INSIDE",
+    "verification": "MULTIPLE_SOURCES",
+    "lat": -17.58,
+    "lon": -65.14,
+    "coordAccuracy": "APPROXIMATE",
+    "firstDetected": "2026-12-04",
+    "lastUpdated": "2026-12-04",
+    "updateCount": 0,
+    "eventDate": "2026-11-25",
+    "adminLevel1": "Cochabamba",
+    "adminLevel2": "Carrasco",
+    "municipality": "Totora",
+    "locality": "Yungas de Vandiola, sector Sewenkas (cruce del puente provisional)",
+    "title": {
+      "es": "Colapso de puente provisional deja incomunicadas a comunidades de Yungas de Vandiola, Totora, Cochabamba",
+      "pt": "Colapso de ponte provisória isola comunidades de Yungas de Vandiola, Totora, Cochabamba",
+      "en": "Provisional bridge collapse cuts off Yungas de Vandiola communities, Totora, Cochabamba"
+    },
+    "desc": {
+      "es": "En la madrugada del 25 de noviembre de 2026 (alrededor de las 03:00 hora local), la crecida de un río en el sector Sewenkas, Yungas de Vandiola, municipio de Totora (provincia Carrasco, departamento de Cochabamba), arrasó un puente vehicular provisional que había reemplazado al puente principal colapsado en agosto de 2026. Según reportes preliminares de medios (The Rio Times, eju.tv), más de 500 familias quedarían incomunicadas por vía vehicular; la Unidad de Gestión de Riesgos de la Gobernación de Cochabamba (René Camacho) confirmó el colapso y el aislamiento, aunque sin cifra oficial consolidada. Al 26 de noviembre no se había anunciado una ruta alterna y la Evaluación de Daños y Necesidades (EDAN) seguía pendiente. El Senamhi mantenía una alerta hidrológica vigente hasta el 28 de noviembre para la zona. No se reportaron muertos ni heridos.",
+      "pt": "Na madrugada de 25 de novembro de 2026 (por volta das 03h00, horário local), a cheia de um rio no setor Sewenkas, Yungas de Vandiola, município de Totora (província Carrasco, departamento de Cochabamba), destruiu uma ponte veicular provisória que havia substituído a ponte principal, que colapsou em agosto de 2026. Segundo reportagens preliminares da mídia (The Rio Times, eju.tv), mais de 500 famílias teriam ficado isoladas por via veicular; a Unidade de Gestão de Riscos da Governação de Cochabamba (René Camacho) confirmou o colapso e o isolamento, mas sem número oficial consolidado. Até 26 de novembro nenhuma rota alternativa havia sido anunciada e a Avaliação de Danos e Necessidades (EDAN) seguia pendente. O Senamhi mantinha um alerta hidrológico vigente até 28 de novembro para a região. Não houve mortos ou feridos reportados.",
+      "en": "In the early hours of November 25, 2026 (around 3:00 am local time), a river surge in the Sewenkas sector, Yungas de Vandiola, Totora municipality (Carrasco province, Cochabamba department), swept away a provisional vehicle bridge that had replaced the main bridge, which collapsed in August 2026. According to preliminary media reports (The Rio Times, eju.tv), more than 500 families were left cut off from vehicle access; the Cochabamba Governorate's Risk Management Unit (René Camacho) confirmed the collapse and the isolation, though without an official consolidated figure. As of November 26 no alternate route had been announced and the Damage and Needs Assessment (EDAN) remained pending. Senamhi maintained a hydrological alert in effect through November 28 for the area. No deaths or injuries were reported."
+    },
+    "notes": {
+      "es": "Evento nuevo detectado via candidato GDACS (GDACS_Candidates/candidates.json, evento FL 1104303, episodio 2, geo_basin_match=LIKELY_INSIDE, impacto Sendai: 500 hogares aislados en Yungas de Vandiola), cruzado con busqueda web independiente (agente web-fetch leyo el texto completo de eju.tv x2 y The Rio Times, 26-nov-2026) que confirmo fecha, ubicacion y cifra preliminar. Chequeo de duplicados: no existe registro previo en index.json para Cochabamba/Carrasco/Totora; evento distinto de AMZ-20260912-002 (Trinidad/Beni y Cobija/Pando, cuenca del Mamore, otro departamento). Verificacion geografica: coordenadas de Totora (centro poblado, referencia administrativa; el sitio exacto del colapso 'Sewenkas' no esta geolocalizado) confirmadas INSIDE del poligono oficial del proyecto por interseccion punto-en-poligono. GEOGRAPHIC_CONFIDENCE=MEDIUM. Cifra de 500 familias es preliminar segun medios, no confirmada por la Gobernacion de Cochabamba (EDAN pendiente al 26-nov); ver Impacts/AMZ-20261204-001.json. Provincia Carrasco corresponde al reporte de GDACS para Totora. Requiere re-verificacion en proximo ciclo (umbral inundaciones: 14 dias) para EDAN oficial y estado de la conexion vehicular.",
+      "pt": "Evento novo detectado via candidato GDACS (GDACS_Candidates/candidates.json, evento FL 1104303, episodio 2, geo_basin_match=LIKELY_INSIDE, impacto Sendai: 500 lares isolados em Yungas de Vandiola), cruzado com busca web independente (agente web-fetch leu o texto completo de eju.tv x2 e The Rio Times, 26-nov-2026) que confirmou data, local e numero preliminar. Verificacao de duplicados: nao existe registro previo em index.json para Cochabamba/Carrasco/Totora; evento distinto do AMZ-20260912-002 (Trinidad/Beni e Cobija/Pando, bacia do Mamore, outro departamento). Verificacao geografica: coordenadas de Totora (centro povoado, referencia administrativa; o local exato do colapso 'Sewenkas' nao esta geolocalizado) confirmadas INSIDE do poligono oficial do projeto por intersecao ponto-poligono. GEOGRAPHIC_CONFIDENCE=MEDIUM. O numero de 500 familias e preliminar segundo a midia, nao confirmado pela Governacao de Cochabamba (EDAN pendente em 26-nov); ver Impacts/AMZ-20261204-001.json. A provincia Carrasco corresponde ao relatorio do GDACS para Totora. Requer reverificacao no proximo ciclo (limiar de inundacoes: 14 dias) para EDAN oficial e situacao da conexao veicular.",
+      "en": "New event detected via a GDACS candidate (GDACS_Candidates/candidates.json, flood event 1104303, episode 2, geo_basin_match=LIKELY_INSIDE, Sendai impact: 500 households isolated in Yungas de Vandiola), cross-checked with an independent web search (a web-fetch agent read the full text of eju.tv x2 and The Rio Times, Nov 26, 2026) confirming date, location and preliminary figure. Duplicate check: no prior index.json record exists for Cochabamba/Carrasco/Totora; distinct from AMZ-20260912-002 (Trinidad/Beni and Cobija/Pando, Mamore basin, a different department). Geographic verification: Totora's coordinates (town center, administrative reference; the exact collapse site 'Sewenkas' is not geolocated) confirmed INSIDE the project's official polygon via a point-in-polygon check. GEOGRAPHIC_CONFIDENCE=MEDIUM. The 500-family figure is preliminary per media reports, not confirmed by the Cochabamba Governorate (EDAN pending as of Nov 26); see Impacts/AMZ-20261204-001.json. Carrasco province matches GDACS's reporting for Totora. Requires re-verification next cycle (flood threshold: 14 days) for an official EDAN and the status of vehicle access."
+    },
+    "sources": [
+      {
+        "label": "eju.tv (Bolivia)",
+        "url": "https://eju.tv/2026/11/comunidades-de-yungas-de-vandiola-siguen-sin-conexion-vehicular-y-la-gobernacion-evalua-los-danos/"
+      },
+      {
+        "label": "The Rio Times",
+        "url": "https://www.riotimesonline.com/bolivia-bridge-falls-500-families-cut-off/"
+      }
+    ],
+    "impact": {
+      "asOf": "2026-11-26",
+      "deaths": null,
+      "injuries": null,
+      "affectedPersons": null,
+      "affectedFamilies": 500,
+      "displaced": null,
+      "evacuated": null,
+      "scope": "PARTIAL",
+      "source": "The Rio Times / eju.tv, citando reportes preliminares de medios y Gobernacion de Cochabamba",
+      "sourceUrl": "https://www.riotimesonline.com/bolivia-bridge-falls-500-families-cut-off/"
+    }
+  },
+  {
+    "id": "AMZ-20261204-002",
+    "country": "Bolivia",
+    "hazard": "Flood",
+    "priority": "YELLOW",
+    "status": "ONGOING",
+    "basinStatus": "INSIDE",
+    "verification": "MULTIPLE_SOURCES",
+    "lat": -17.4,
+    "lon": -63.85,
+    "coordAccuracy": "APPROXIMATE",
+    "firstDetected": "2026-12-04",
+    "lastUpdated": "2026-12-04",
+    "updateCount": 0,
+    "eventDate": "2026-11-25",
+    "adminLevel1": "Santa Cruz",
+    "adminLevel2": "Múltiples (Ichilo, Andrés Ibáñez, Florida)",
+    "municipality": "Múltiples (Yapacaní, El Torno, La Guardia, Porongo, Samaipata, Quirusillas)",
+    "locality": "Cuencas de los ríos Yapacaní, Ichilo, Surutú y Piraí; dique de Hardeman",
+    "title": {
+      "es": "Alerta roja por crecida extraordinaria de ríos en el norte y oeste de Santa Cruz (Yapacaní, Ichilo, Piraí)",
+      "pt": "Alerta vermelho por cheia extraordinária de rios no norte e oeste de Santa Cruz (Yapacaní, Ichilo, Piraí)",
+      "en": "Red alert for extraordinary river rises in northern/western Santa Cruz department (Yapacaní, Ichilo, Piraí)"
+    },
+    "desc": {
+      "es": "Desde el 25 de noviembre de 2026, lluvias intensas provocaron crecidas extraordinarias en los ríos Yapacaní (4.33 m) e Ichilo (10.70 m) según boletines de Searpi, además de crecidas en el río Surutú, afectando los municipios de Yapacaní, El Torno, La Guardia, Porongo, Samaipata y Quirusillas en el departamento de Santa Cruz. El municipio de Yapacaní declaró alerta roja por riesgo de desborde; Santa Cruz de la Sierra registró 88 mm de lluvia en un día. Searpi reforzó acciones de resguardo en el dique de Hardeman. GDACS reporta (sin cifra verificada) daños a edificaciones en Santa Cruz de la Sierra y en La Guardia (Andrés Ibáñez). No se han confirmado cifras oficiales de familias afectadas, heridos o fallecidos al momento del reporte; se pronosticaba lluvia adicional. Evento distinto del colapso de puente en Yungas de Vandiola/Totora (Cochabamba, AMZ-20261204-001), aunque asociado al mismo sistema de lluvias regional.",
+      "pt": "Desde 25 de novembro de 2026, chuvas intensas provocaram cheias extraordinárias nos rios Yapacaní (4,33 m) e Ichilo (10,70 m), segundo boletins da Searpi, além de cheias no rio Surutú, afetando os municípios de Yapacaní, El Torno, La Guardia, Porongo, Samaipata e Quirusillas no departamento de Santa Cruz. O município de Yapacaní declarou alerta vermelho por risco de transbordamento; Santa Cruz de la Sierra registrou 88 mm de chuva em um dia. A Searpi reforçou ações de proteção no dique de Hardeman. O GDACS reporta (sem número verificado) danos a edificações em Santa Cruz de la Sierra e em La Guardia (Andrés Ibáñez). Não há números oficiais confirmados de famílias afetadas, feridos ou mortos até o momento do relato; previa-se chuva adicional. Evento distinto do colapso da ponte em Yungas de Vandiola/Totora (Cochabamba, AMZ-20261204-001), embora associado ao mesmo sistema regional de chuvas.",
+      "en": "Since November 25, 2026, intense rainfall caused extraordinary rises on the Yapacaní (4.33 m) and Ichilo (10.70 m) rivers according to Searpi bulletins, plus rises on the Surutú river, affecting the municipalities of Yapacaní, El Torno, La Guardia, Porongo, Samaipata and Quirusillas in Santa Cruz department. Yapacaní municipality declared a red alert over overflow risk; Santa Cruz de la Sierra recorded 88 mm of rain in one day. Searpi reinforced protective works on the Hardeman levee. GDACS reports (unverified figures) building damage in Santa Cruz de la Sierra and in La Guardia (Andrés Ibáñez). No official figures for affected families, injuries or deaths had been confirmed at the time of reporting; further rain was forecast. Distinct from the Yungas de Vandiola/Totora bridge collapse (Cochabamba, AMZ-20261204-001), though linked to the same regional rain system."
+    },
+    "notes": {
+      "es": "Evento nuevo detectado via candidato GDACS (GDACS_Candidates/candidates.json, evento FL 1104303, episodio 2, geo_basin_match=LIKELY_INSIDE; registros de danos a edificaciones en Santa Cruz de la Sierra y La Guardia con valor 'unknown', no utilizados como cifra). Cruzado con busqueda web independiente (eju.tv, multiples articulos 25-27 nov 2026, boletines Searpi citados). Chequeo de duplicados: no existe registro previo en index.json para la cuenca Yapacani/Ichilo/Pirai; evento distinto de AMZ-20260912-002 (Beni/Pando, cuenca Mamore) y del colapso de puente AMZ-20261204-001 (Totora, Cochabamba), aunque ambos asociados al mismo sistema de lluvias de fines de noviembre. Verificacion geografica: punto representativo en Yapacani confirmado INSIDE del poligono oficial del proyecto; el evento abarca multiples municipios y cuencas, de ahi GEOGRAPHIC_CONFIDENCE=LOW. Sin cifras oficiales de afectados/danos verificables (el dato Sendai de GDACS para edificios danados tiene valor 'unknown', por lo que NO se usa, cumpliendo la regla de nunca inventar cifras). ALERT_PRIORITY=YELLOW por ausencia de impacto real confirmado pese a alerta roja vigente. Requiere re-verificacion en proximo ciclo (umbral inundaciones: 14 dias) para cifras oficiales de SENAMHI/Gobernacion de Santa Cruz.",
+      "pt": "Evento novo detectado via candidato GDACS (GDACS_Candidates/candidates.json, evento FL 1104303, episodio 2, geo_basin_match=LIKELY_INSIDE; registros de danos a edificacoes em Santa Cruz de la Sierra e La Guardia com valor 'unknown', nao utilizados como numero). Cruzado com busca web independente (eju.tv, varios artigos 25-27 nov 2026, boletins Searpi citados). Verificacao de duplicados: nao existe registro previo em index.json para a bacia Yapacani/Ichilo/Pirai; evento distinto do AMZ-20260912-002 (Beni/Pando, bacia Mamore) e do colapso de ponte AMZ-20261204-001 (Totora, Cochabamba), embora ambos associados ao mesmo sistema de chuvas de final de novembro. Verificacao geografica: ponto representativo em Yapacani confirmado INSIDE do poligono oficial do projeto; o evento abrange varios municipios e bacias, por isso GEOGRAPHIC_CONFIDENCE=LOW. Sem numeros oficiais de afetados/danos verificaveis (o dado Sendai do GDACS para edificios danificados tem valor 'unknown', por isso NAO e usado, cumprindo a regra de nunca inventar numeros). ALERT_PRIORITY=YELLOW pela ausencia de impacto real confirmado apesar do alerta vermelho vigente. Requer reverificacao no proximo ciclo (limiar de inundacoes: 14 dias) para numeros oficiais do SENAMHI/Governacao de Santa Cruz.",
+      "en": "New event detected via a GDACS candidate (GDACS_Candidates/candidates.json, flood event 1104303, episode 2, geo_basin_match=LIKELY_INSIDE; building-damage records for Santa Cruz de la Sierra and La Guardia carry value 'unknown' and are not used as a figure). Cross-checked with an independent web search (eju.tv, multiple articles Nov 25-27, 2026, citing Searpi bulletins). Duplicate check: no prior index.json record exists for the Yapacaní/Ichilo/Piraí basin; distinct from AMZ-20260912-002 (Beni/Pando, Mamore basin) and from the Totora/Cochabamba bridge collapse AMZ-20261204-001, though both are linked to the same late-November rain system. Geographic verification: a representative point in Yapacaní confirmed INSIDE the project's official polygon; the event spans multiple municipalities and basins, hence GEOGRAPHIC_CONFIDENCE=LOW. No verifiable official figures for affected population/damage exist (GDACS's Sendai building-damage figure carries value 'unknown' and so is NOT used, per the rule against inventing figures). ALERT_PRIORITY=YELLOW given the absence of confirmed real impact despite the active red alert. Requires re-verification next cycle (flood threshold: 14 days) for official SENAMHI/Santa Cruz Governorate figures."
+    },
+    "sources": [
+      {
+        "label": "eju.tv (Bolivia)",
+        "url": "https://eju.tv/2026/11/lluvias-alarman-a-santa-cruz-y-cochabamba-hay-desbordes-inundaciones-y-un-puente-colapsado/"
+      },
+      {
+        "label": "eju.tv (Bolivia)",
+        "url": "https://eju.tv/?p=5155441"
+      }
+    ],
+    "impact": null
   }
 ]
