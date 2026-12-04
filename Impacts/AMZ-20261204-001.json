@@ -1,0 +1,14 @@
+{
+  "EVENT_ID": "AMZ-20261204-001",
+  "AS_OF_DATE": "2026-11-26",
+  "DEATHS": null,
+  "INJURIES": null,
+  "AFFECTED_PERSONS": null,
+  "AFFECTED_FAMILIES": 500,
+  "DISPLACED_PERSONS": null,
+  "EVACUATED_PERSONS": null,
+  "SCOPE": "PARTIAL",
+  "SOURCE": "The Rio Times / eju.tv, citando reportes preliminares de medios y Gobernacion de Cochabamba",
+  "SOURCE_URL": "https://www.riotimesonline.com/bolivia-bridge-falls-500-families-cut-off/",
+  "NOTES": "Cifra preliminar de medios ('mas de 500 familias incomunicadas'); la Gobernacion de Cochabamba no habia confirmado un numero oficial consolidado al 26-nov-2026 (EDAN pendiente). Se trata de familias aisladas por perdida de acceso vehicular, no de familias evacuadas o desplazadas."
+}
