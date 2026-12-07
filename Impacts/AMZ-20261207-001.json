@@ -1,0 +1,14 @@
+{
+  "EVENT_ID": "AMZ-20261207-001",
+  "AS_OF_DATE": "2026-11-30",
+  "DEATHS": null,
+  "INJURIES": null,
+  "AFFECTED_PERSONS": 200,
+  "AFFECTED_FAMILIES": null,
+  "DISPLACED_PERSONS": null,
+  "EVACUATED_PERSONS": null,
+  "SCOPE": "PARTIAL",
+  "SOURCE": "GDACS (Sendai impact report, evento FL 1104259, episodio 15)",
+  "SOURCE_URL": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=15&eventtype=FL",
+  "NOTES": "Cifra reportada por GDACS/Sendai, sin confirmacion oficial peruana independiente (INDECI/COEN San Martin aun no publican EDAN). GDACS tambien reporta 30 edificaciones danadas, dato que no tiene campo propio en este esquema de 12 claves; ver Events/AMZ-20261207-001.json NOTES_ES."
+}
