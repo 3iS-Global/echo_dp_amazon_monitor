@@ -51,7 +51,7 @@
     "lon": -50.95,
     "status": "ONGOING",
     "firstDetected": "2026-09-09",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-07",
     "descEnPreview": "Amapá's state environment secretariat (Sema-AP), via the Painel do Fogo (using INPE and Ibama/ICMBio data), recorded 90 heat spots between August 1 an"
   },
   {
@@ -95,7 +95,7 @@
     "lon": -76.8869,
     "status": "ONGOING",
     "firstDetected": "2026-09-11",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-07",
     "descEnPreview": "Ecuador's National Institute of Meteorology and Hydrology (INAMHI) issued a medium-to-high intensity rain alert for the night of September 5 through t"
   },
   {
@@ -293,7 +293,7 @@
     "lon": -77.8129,
     "status": "ONGOING",
     "firstDetected": "2026-10-02",
-    "lastUpdated": "2026-11-20",
+    "lastUpdated": "2026-12-07",
     "descEnPreview": "INAMHI issued Meteorological Advisory No. 77, valid from Oct 1 (15:00) to Oct 5 (10:00), for rain, thunderstorms and possible river rises, driven by u"
   },
   {
@@ -445,9 +445,9 @@
     "hazard": "Landslide",
     "lat": -0.4667,
     "lon": -77.8833,
-    "status": "OBSERVED",
+    "status": "ENDED",
     "firstDetected": "2026-11-23",
-    "lastUpdated": "2026-11-23",
+    "lastUpdated": "2026-12-07",
     "descEnPreview": "On November 18, 2026, a landslide blocked the E45 Baeza-El Chaco road in the San Francisco de Borja-Cumandá sector (km 169), Quijos canton, Napo provi"
   },
   {
@@ -493,5 +493,16 @@
     "firstDetected": "2026-12-04",
     "lastUpdated": "2026-12-04",
     "descEnPreview": "Since November 25, 2026, intense rainfall caused extraordinary rises on the Yapacaní (4.33 m) and Ichilo (10.70 m) rivers according to Searpi bulletin"
+  },
+  {
+    "id": "AMZ-20261207-001",
+    "country": "Peru",
+    "hazard": "Flood",
+    "lat": -7.9074,
+    "lon": -76.6703,
+    "status": "OBSERVED",
+    "firstDetected": "2026-12-07",
+    "lastUpdated": "2026-12-07",
+    "descEnPreview": "Heavy rainfall from Sunday Nov 29 through Monday Nov 30, 2026 caused the Pacota creek to overflow in Pólvora district, Tocache province, San Martín re"
   }
 ]
