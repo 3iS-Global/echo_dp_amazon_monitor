@@ -7,7 +7,7 @@
     "lon": -64.9,
     "status": "ONGOING",
     "firstDetected": "2026-08-01",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-10",
     "descEnPreview": "Bolivia is experiencing a wildfire season that had already surpassed the 2025 peak by 21 July (2,835 heat spots, versus 2,536 for all of 2025). CEJIS "
   },
   {
@@ -504,5 +504,38 @@
     "firstDetected": "2026-12-07",
     "lastUpdated": "2026-12-07",
     "descEnPreview": "Heavy rainfall from Sunday Nov 29 through Monday Nov 30, 2026 caused the Pacota creek to overflow in Pólvora district, Tocache province, San Martín re"
+  },
+  {
+    "id": "AMZ-20261210-001",
+    "country": "Ecuador",
+    "hazard": "Earthquake",
+    "lat": -3.3682,
+    "lon": -77.5909,
+    "status": "OBSERVED",
+    "firstDetected": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "descEnPreview": "USGS recorded a magnitude 4.9 mb earthquake on December 10, 2026 at 13:16:31 UTC (08:16 local Ecuador time), epicenter 110 km east of Gualaquiza, Moro"
+  },
+  {
+    "id": "AMZ-20261210-002",
+    "country": "Peru",
+    "hazard": "Earthquake",
+    "lat": -8.0127,
+    "lon": -75.459,
+    "status": "ENDED",
+    "firstDetected": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "descEnPreview": "USGS recorded a magnitude 4.7 mb earthquake on December 5, 2026 at 21:55:39 UTC, epicenter 88 km northwest of Campo Verde, Ucayali region, Peru, an Am"
+  },
+  {
+    "id": "AMZ-20261210-003",
+    "country": "Ecuador",
+    "hazard": "Earthquake",
+    "lat": -1.7153,
+    "lon": -78.172,
+    "status": "ENDED",
+    "firstDetected": "2026-12-10",
+    "lastUpdated": "2026-12-10",
+    "descEnPreview": "USGS recorded a magnitude 4.5 mb earthquake on December 5, 2026 at 09:12:04 UTC, epicenter 23 km west of Palora, Morona Santiago province, Ecuador, in"
   }
 ]
