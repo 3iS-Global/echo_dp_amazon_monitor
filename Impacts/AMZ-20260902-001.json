@@ -1,14 +1,14 @@
 {
   "EVENT_ID": "AMZ-20260902-001",
-  "AS_OF_DATE": "2026-11-02",
+  "AS_OF_DATE": "2026-12-06",
   "DEATHS": null,
   "INJURIES": null,
   "AFFECTED_PERSONS": null,
-  "AFFECTED_FAMILIES": 146425,
+  "AFFECTED_FAMILIES": 170233,
   "DISPLACED_PERSONS": null,
   "EVACUATED_PERSONS": null,
   "SCOPE": "CONSOLIDATED",
-  "SOURCE": "Defesa Civil do Amazonas (boletim 2-nov), vía Rio Times Online",
-  "SOURCE_URL": "https://www.riotimesonline.com/brazil-amazonas-drought-146000-families-47-municipalities-2026/",
-  "NOTES": "Cifra estatal (Amazonas, boletín 2-nov-2026, citado por Rio Times Online 3-nov): 146.425 familias afectadas; 47 de 62 municipios en emergencia, el resto en alerta (incl. Manaus, capital). Sin cifra de personas ni de niveles de río en esta nota. Reemplaza la cifra anterior de 124.221 familias (boletín 28-oct)."
+  "SOURCE": "Defesa Civil do Amazonas (Operação Estiagem, boletim 4/6-dez), vía Agência Cenarium e NC News",
+  "SOURCE_URL": "https://agenciacenarium.com.br/seca-atinge-mais-de-170-mil-familias-e-mantem-todo-o-amazonas-em-emergencia-ou-alerta/",
+  "NOTES": "Cifra estatal (Amazonas, boletín Operação Estiagem 4/6-dic-2026, citado por Agência Cenarium 7-dic y NC News 9-dic): 170.233 familias afectadas; 55 de 62 municipios en emergencia, 7 en alerta (incl. Manaus). Reemplaza la cifra anterior de 146.425 familias (boletín 2-nov)."
 }
