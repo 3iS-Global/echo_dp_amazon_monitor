@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:46:50Z",
+  "generated_at": "2026-12-11T11:38:38Z",
   "source": "GDACS (gdacs.org), API publica",
   "lookback_days": 90,
   "event_types_queried": [
@@ -8,7 +8,7 @@
     "VO"
   ],
   "readme": "Lista de candidatos NO verificados generada automaticamente. Nunca se escribe directamente en Events/ ni en Impacts/ desde este archivo: cada entrada requiere revision humana antes de usarse (confirmar fuente, ubicacion real y evitar duplicados), tal como exige el monitor. match_type=POSSIBLE_UPDATE sugiere enriquecer un EVENT_ID existente; POSSIBLE_NEW_EVENT sugiere evaluar si amerita un AMZ-ID nuevo. geo_basin_match=UNCERTAIN significa que no se pudo confirmar la ubicacion por nombre de region -- verificar manualmente antes de usar.",
-  "count": 101,
+  "count": 104,
   "candidates": [
     {
       "gdacs_eventtype": "FL",
@@ -2240,6 +2240,122 @@
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
       "source_url": "https://www.gdacs.org/report.aspx?eventid=1104262&episodeid=1&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104303,
+      "gdacs_episodeid": 4,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Santa Cruz de la Sierra",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-11-25T01:00:00",
+      "gdacs_todate": "2026-12-04T01:00:00",
+      "coordinates": {
+        "lon": -64.4167,
+        "lat": -20.0
+      },
+      "impact_report": {
+        "sendaitype": "C",
+        "sendainame": "houses damaged",
+        "value": 1,
+        "description": "unknown [buildings] Buildings damaged in Santa Cruz de la Sierra, Bolivia",
+        "onset_date": "2026-11-25T01:00:00",
+        "expires_date": "2026-11-25T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261204-002",
+          "distance_km": 295.2,
+          "event_status": "ONGOING"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104303&episodeid=4&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104303,
+      "gdacs_episodeid": 4,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Bolivia",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-11-25T01:00:00",
+      "gdacs_todate": "2026-12-04T01:00:00",
+      "coordinates": {
+        "lon": -64.4167,
+        "lat": -20.0
+      },
+      "impact_report": {
+        "sendaitype": "C",
+        "sendainame": "houses damaged",
+        "value": 1,
+        "description": "unknown [buildings] Buildings damaged in La Guardia, Andrés Ibáñez Province, Santa Cruz Department, Bolivia",
+        "onset_date": "2026-11-25T01:00:00",
+        "expires_date": "2026-11-25T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261204-002",
+          "distance_km": 295.2,
+          "event_status": "ONGOING"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104303&episodeid=4&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104303,
+      "gdacs_episodeid": 4,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Bolivia",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-11-25T01:00:00",
+      "gdacs_todate": "2026-12-04T01:00:00",
+      "coordinates": {
+        "lon": -64.4167,
+        "lat": -20.0
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "affected",
+        "value": 500,
+        "description": "500 [households] Isolated in Yungas de Vandiola, Totora Municipality, Carrasco Province, Cochabamba Department, Bolivia",
+        "onset_date": "2026-11-25T01:00:00",
+        "expires_date": "2026-11-26T01:00:00",
+        "suggested_impacts_field": "AFFECTED_FAMILIES"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261201-001",
+          "distance_km": 298.5,
+          "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261204-001",
+          "distance_km": 279.7,
+          "event_status": "ONGOING"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104303&episodeid=4&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
