@@ -18,7 +18,7 @@
     "lon": -60.0224,
     "status": "ONGOING",
     "firstDetected": "2026-09-02",
-    "lastUpdated": "2026-11-11",
+    "lastUpdated": "2026-12-11",
     "descEnPreview": "SGB and INPA report the Rio Negro at Manaus has been falling without interruption since early August, with projections placing the 2026 minimum level "
   },
   {
@@ -282,7 +282,7 @@
     "lon": -54.0692,
     "status": "ONGOING",
     "firstDetected": "2026-10-01",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-11",
     "descEnPreview": "Two municipalities in western Pará (Brazil) declared emergencies due to wildfires: Monte Alegre (Decree 480/2026, Level II emergency) and Rurópolis (D"
   },
   {
@@ -511,9 +511,9 @@
     "hazard": "Earthquake",
     "lat": -3.3682,
     "lon": -77.5909,
-    "status": "OBSERVED",
+    "status": "ENDED",
     "firstDetected": "2026-12-10",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "descEnPreview": "USGS recorded a magnitude 4.9 mb earthquake on December 10, 2026 at 13:16:31 UTC (08:16 local Ecuador time), epicenter 110 km east of Gualaquiza, Moro"
   },
   {
@@ -537,5 +537,38 @@
     "firstDetected": "2026-12-10",
     "lastUpdated": "2026-12-10",
     "descEnPreview": "USGS recorded a magnitude 4.5 mb earthquake on December 5, 2026 at 09:12:04 UTC, epicenter 23 km west of Palora, Morona Santiago province, Ecuador, in"
+  },
+  {
+    "id": "AMZ-20261211-001",
+    "country": "Brazil",
+    "hazard": "Flood",
+    "lat": -3.1019,
+    "lon": -60.025,
+    "status": "OBSERVED",
+    "firstDetected": "2026-12-11",
+    "lastUpdated": "2026-12-11",
+    "descEnPreview": "A severe storm on December 5, 2026 caused a landslide in the Novo Aleixo neighborhood, erosion in Cidade Nova, cracks in homes in Coroado, and a large"
+  },
+  {
+    "id": "AMZ-20261211-002",
+    "country": "Peru",
+    "hazard": "Flood",
+    "lat": -4.53,
+    "lon": -77.94,
+    "status": "OBSERVED",
+    "firstDetected": "2026-12-11",
+    "lastUpdated": "2026-12-11",
+    "descEnPreview": "On December 2, 2026, around 5:00 a.m., intense rainfall hit Cachiacco, Nieva district, Condorcanqui province (Amazonas department), leaving 9 homes un"
+  },
+  {
+    "id": "AMZ-20261211-003",
+    "country": "Ecuador",
+    "hazard": "Flood",
+    "lat": -4.15,
+    "lon": -78.65,
+    "status": "ONGOING",
+    "firstDetected": "2026-12-11",
+    "lastUpdated": "2026-12-11",
+    "descEnPreview": "The Nangaritza river, in Zurmi parish, Nangaritza canton (the Amazonian province of Zamora Chinchipe), overflowed on December 2, 2026 due to intense r"
   }
 ]
