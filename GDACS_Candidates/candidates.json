@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T11:38:38Z",
+  "generated_at": "2026-12-12T11:38:38Z",
   "source": "GDACS (gdacs.org), API publica",
   "lookback_days": 90,
   "event_types_queried": [
@@ -8,70 +8,8 @@
     "VO"
   ],
   "readme": "Lista de candidatos NO verificados generada automaticamente. Nunca se escribe directamente en Events/ ni en Impacts/ desde este archivo: cada entrada requiere revision humana antes de usarse (confirmar fuente, ubicacion real y evitar duplicados), tal como exige el monitor. match_type=POSSIBLE_UPDATE sugiere enriquecer un EVENT_ID existente; POSSIBLE_NEW_EVENT sugiere evaluar si amerita un AMZ-ID nuevo. geo_basin_match=UNCERTAIN significa que no se pudo confirmar la ubicacion por nombre de region -- verificar manualmente antes de usar.",
-  "count": 104,
+  "count": 91,
   "candidates": [
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104148,
-      "gdacs_episodeid": 3,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Rio Negro",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-02T01:00:00",
-      "gdacs_todate": "2026-09-12T01:00:00",
-      "coordinates": {
-        "lon": -47.3122,
-        "lat": -22.945
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 51,
-        "description": "51 [buildings] Buildings damaged in Rio Negro, Paraná, Brazil",
-        "onset_date": "2026-09-02T01:00:00",
-        "expires_date": "2026-09-04T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104148&episodeid=3&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104148,
-      "gdacs_episodeid": 3,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Rio Negro",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-02T01:00:00",
-      "gdacs_todate": "2026-09-12T01:00:00",
-      "coordinates": {
-        "lon": -47.3122,
-        "lat": -22.945
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "displaced",
-        "value": 122,
-        "description": "122 [people] Evacuated in Rio Negro, Paraná, Brazil",
-        "onset_date": "2026-09-02T01:00:00",
-        "expires_date": "2026-09-04T01:00:00",
-        "suggested_impacts_field": "EVACUATED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104148&episodeid=3&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104187,
@@ -540,7 +478,7 @@
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -551,8 +489,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "B",
@@ -565,13 +503,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -582,8 +520,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "C",
@@ -596,13 +534,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -613,8 +551,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "C",
@@ -627,13 +565,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -644,8 +582,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "A",
@@ -658,13 +596,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -675,8 +613,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "B",
@@ -689,13 +627,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -706,8 +644,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "B",
@@ -720,13 +658,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -737,8 +675,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "B",
@@ -751,13 +689,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -768,8 +706,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "C",
@@ -782,13 +720,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
+      "gdacs_episodeid": 14,
       "country": "Brazil",
       "iso3": "BRA",
       "hazard_type_guess": "Flood",
@@ -799,8 +737,8 @@
       "gdacs_fromdate": "2026-10-01T01:00:00",
       "gdacs_todate": "2026-11-30T01:00:00",
       "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
+        "lon": -43.8245,
+        "lat": -19.8876
       },
       "impact_report": {
         "sendaitype": "C",
@@ -813,348 +751,7 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Aguaçu",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "displaced",
-        "value": 40,
-        "description": "40 [households] Evacuated in Aguaçu, Cuiabá, Mato Grosso, Brazil.",
-        "onset_date": "2026-11-18T01:00:00",
-        "expires_date": "2026-11-18T01:00:00",
-        "suggested_impacts_field": "EVACUATED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Mato Grosso",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "rescued",
-        "value": 2,
-        "description": "2 [people] Rescued in Barra Grande, Aguaçu, Cuiabá, Mato Grosso, Brazil",
-        "onset_date": "2026-11-18T01:00:00",
-        "expires_date": "2026-11-18T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Aguaçu",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 1,
-        "description": "unknown [buildings] Buildings damaged in Aguaçu, Cuiabá, Mato Grosso, Brazil.",
-        "onset_date": "2026-11-18T01:00:00",
-        "expires_date": "2026-11-18T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Campo Grande",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 1,
-        "description": "1 [buildings] Buildings destroyed in Campo Grande, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-17T01:00:00",
-        "expires_date": "2026-11-18T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Campo Grande",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "rescued",
-        "value": 2,
-        "description": "2 [people] Rescued in Campo Grande, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-17T01:00:00",
-        "expires_date": "2026-11-18T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Porto Murtinho",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 60,
-        "description": "60 [people] Affected in Porto Murtinho, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-19T01:00:00",
-        "expires_date": "2026-11-21T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Porto Murtinho",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "displaced",
-        "value": 6,
-        "description": "6 [households] Evacuated in Porto Murtinho, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-19T01:00:00",
-        "expires_date": "2026-11-21T01:00:00",
-        "suggested_impacts_field": "EVACUATED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Brazil",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 30,
-        "description": "30 [buildings] Buildings damaged in Cohab, Porto Murtinho, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-19T01:00:00",
-        "expires_date": "2026-11-21T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Porto Murtinho",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "displaced",
-        "value": 171,
-        "description": "171 [people] Evacuated in Porto Murtinho, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-19T01:00:00",
-        "expires_date": "2026-11-23T01:00:00",
-        "suggested_impacts_field": "EVACUATED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Brazil",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 50,
-        "description": "50 [buildings] Buildings damaged in Cohab, Porto Murtinho, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-19T01:00:00",
-        "expires_date": "2026-11-21T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104216,
-      "gdacs_episodeid": 18,
-      "country": "Brazil",
-      "iso3": "BRA",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Porto Murtinho",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Brazil",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-01T01:00:00",
-      "gdacs_todate": "2026-11-30T01:00:00",
-      "coordinates": {
-        "lon": -48.4334,
-        "lat": -22.0703
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 850,
-        "description": "850 [people] Affected in Porto Murtinho, Mato Grosso do Sul, Brazil",
-        "onset_date": "2026-11-19T01:00:00",
-        "expires_date": "2026-11-24T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=18&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104216&episodeid=14&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
@@ -1908,68 +1505,6 @@
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
-      "region_reported": "Ecuador",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 340,
-        "description": "340 [buildings] Buildings damaged in Puerto Ayora, Santa Cruz Canton, Galápagos Province, Ecuador",
-        "onset_date": "2026-10-30T01:00:00",
-        "expires_date": "2026-10-31T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 18,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Las Orquideas Oeste",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "displaced",
-        "value": 65,
-        "description": "65 [people] Evacuated in Las Orquideas Oeste, Guayaquil, Ecuador",
-        "onset_date": "2026-11-01T01:00:00",
-        "expires_date": "2026-11-02T01:00:00",
-        "suggested_impacts_field": "EVACUATED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=18&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 18,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
       "region_reported": "Flor de bastión",
       "geo_basin_match": "UNCERTAIN",
       "event_name": "Flood in Ecuador",
@@ -2360,6 +1895,80 @@
     },
     {
       "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 18,
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Ecuador",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-07T01:00:00",
+      "coordinates": {
+        "lon": -79.5542,
+        "lat": -1.4941
+      },
+      "impact_report": {
+        "sendaitype": "C",
+        "sendainame": "houses damaged",
+        "value": 340,
+        "description": "340 [buildings] Buildings damaged in Puerto Ayora, Santa Cruz Canton, Galápagos Province, Ecuador",
+        "onset_date": "2026-10-30T01:00:00",
+        "expires_date": "2026-10-31T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261211-003",
+          "distance_km": 311.9,
+          "event_status": "ONGOING"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=18&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 18,
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Las Orquideas Oeste",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-07T01:00:00",
+      "coordinates": {
+        "lon": -79.5542,
+        "lat": -1.4941
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "displaced",
+        "value": 65,
+        "description": "65 [people] Evacuated in Las Orquideas Oeste, Guayaquil, Ecuador",
+        "onset_date": "2026-11-01T01:00:00",
+        "expires_date": "2026-11-02T01:00:00",
+        "suggested_impacts_field": "EVACUATED_PERSONS"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261211-003",
+          "distance_km": 311.9,
+          "event_status": "ONGOING"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=18&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104315,
       "gdacs_episodeid": 3,
       "country": "Ecuador",
@@ -2389,6 +1998,11 @@
           "event_id": "AMZ-20261016-001",
           "distance_km": 128.8,
           "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-003",
+          "distance_km": 90.8,
+          "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
@@ -2426,6 +2040,11 @@
           "event_id": "AMZ-20261016-001",
           "distance_km": 128.8,
           "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-003",
+          "distance_km": 90.8,
+          "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
@@ -2463,6 +2082,11 @@
           "event_id": "AMZ-20261016-001",
           "distance_km": 128.8,
           "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-003",
+          "distance_km": 90.8,
+          "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
@@ -2935,6 +2559,11 @@
           "event_id": "AMZ-20261207-001",
           "distance_km": 102.5,
           "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-002",
+          "distance_km": 300.7,
+          "event_status": "OBSERVED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
@@ -2977,6 +2606,11 @@
           "event_id": "AMZ-20261207-001",
           "distance_km": 102.5,
           "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-002",
+          "distance_km": 300.7,
+          "event_status": "OBSERVED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
@@ -3018,6 +2652,11 @@
         {
           "event_id": "AMZ-20261207-001",
           "distance_km": 102.5,
+          "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-002",
+          "distance_km": 300.7,
           "event_status": "OBSERVED"
         }
       ],
@@ -3481,6 +3120,11 @@
           "event_id": "AMZ-20261207-001",
           "distance_km": 102.5,
           "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-002",
+          "distance_km": 300.7,
+          "event_status": "OBSERVED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
@@ -3523,6 +3167,11 @@
           "event_id": "AMZ-20261207-001",
           "distance_km": 102.5,
           "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-002",
+          "distance_km": 300.7,
+          "event_status": "OBSERVED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
@@ -3564,6 +3213,11 @@
         {
           "event_id": "AMZ-20261207-001",
           "distance_km": 102.5,
+          "event_status": "OBSERVED"
+        },
+        {
+          "event_id": "AMZ-20261211-002",
+          "distance_km": 300.7,
           "event_status": "OBSERVED"
         }
       ],
