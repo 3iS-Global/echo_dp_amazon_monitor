@@ -106,7 +106,7 @@
     "lon": -60.6758,
     "status": "ONGOING",
     "firstDetected": "2026-09-11",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-13",
     "descEnPreview": "The government of Roraima state (Brazil) decreed a state of emergency (Level II) on September 2 for 180 days amid severe drought worsened by El Niño. "
   },
   {
@@ -172,7 +172,7 @@
     "lon": -52.21,
     "status": "OBSERVED",
     "firstDetected": "2026-09-14",
-    "lastUpdated": "2026-11-11",
+    "lastUpdated": "2026-12-13",
     "descEnPreview": "Data from the DETER/INPE system, released on September 14, 2026, show deforestation alerts in Pará rose from 74 km² to 155 km² between August 2025 and"
   },
   {
@@ -436,7 +436,7 @@
     "lon": -51.9947,
     "status": "ONGOING",
     "firstDetected": "2026-11-23",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-13",
     "descEnPreview": "On November 12, 2026, the Pará state government decreed a 120-day environmental and climate emergency, restricting the use of fire to clear pasturelan"
   },
   {
@@ -570,5 +570,27 @@
     "firstDetected": "2026-12-11",
     "lastUpdated": "2026-12-11",
     "descEnPreview": "The Nangaritza river, in Zurmi parish, Nangaritza canton (the Amazonian province of Zamora Chinchipe), overflowed on December 2, 2026 due to intense r"
+  },
+  {
+    "id": "AMZ-20261213-001",
+    "country": "Colombia",
+    "hazard": "Flood",
+    "lat": 0.5133,
+    "lon": -76.5008,
+    "status": "WARNING",
+    "firstDetected": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "descEnPreview": "Colombia's IDEAM active hydrological alerts layer, checked on December 13, 2026, records seven active alerts in hydrographic sub-zones that IDEAM itse"
+  },
+  {
+    "id": "AMZ-20261213-002",
+    "country": "Colombia",
+    "hazard": "Landslide",
+    "lat": 1.15284,
+    "lon": -76.65208,
+    "status": "FORECAST",
+    "firstDetected": "2026-12-13",
+    "lastUpdated": "2026-12-13",
+    "descEnPreview": "Colombia's IDEAM landslide-threat model, with a run date of December 12, 2026, classifies six municipalities within the Amazon basin at HIGH level: Mo"
   }
 ]
