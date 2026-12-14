@@ -53,6 +53,13 @@ jobs:
       - name: Mostrar el resultado del dry-run (si aplica)
         if: ${{ inputs.dry_run != 'false' }}
         run: |
+          echo "=== Reporte completo de la corrida (incluye turn_log y texto de respaldo) ==="
+          if [ -f _dry_run_output/_last_run_report.json ]; then
+            cat _dry_run_output/_last_run_report.json
+          else
+            echo "(no se genero _dry_run_output/_last_run_report.json)"
+          fi
+          echo
           echo "=== Eventos que se HABRIAN escrito (dry-run, nada se toco en Events/Impacts reales) ==="
           find _dry_run_output -type f -name "*.json" | sort
           echo

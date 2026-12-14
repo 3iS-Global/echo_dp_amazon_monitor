@@ -22,7 +22,8 @@ Modo de uso:
 En --dry-run (o variable de entorno DRY_RUN=true): no escribe nada dentro de
 Events/ ni Impacts/; en su lugar escribe los mismos archivos bajo
 _dry_run_output/Events/ y _dry_run_output/Impacts/, e imprime un resumen
-JSON en stdout, para revision humana antes de dejarlo correr en produccion.
+JSON en stdout (y lo guarda en _last_run_report.json), para revision humana
+antes de dejarlo correr en produccion.
 """
 
 import argparse
@@ -45,7 +46,8 @@ BASIN_GEOJSON = REPO_ROOT / "amazon_basin_project.geojson"
 DRY_OUT = REPO_ROOT / "_dry_run_output"
 
 MODEL = os.environ.get("MONITOR_MODEL", "claude-sonnet-5")
-MAX_TURNS = int(os.environ.get("MONITOR_MAX_TURNS", "14"))
+MAX_TURNS = int(os.environ.get("MONITOR_MAX_TURNS", "20"))
+MAX_TOKENS = int(os.environ.get("MONITOR_MAX_TOKENS", "16000"))
 
 EVENT_KEYS = [
     "EVENT_ID", "FIRST_DETECTED_DATE", "LAST_UPDATED_DATE", "UPDATE_COUNT",
@@ -290,11 +292,13 @@ def run_agent(client):
     collected_events = []
     collected_impacts = []
     final_summary = None
+    final_text_fallback = None
+    turn_log = []
 
     for turn in range(MAX_TURNS):
         response = client.messages.create(
             model=MODEL,
-            max_tokens=8000,
+            max_tokens=MAX_TOKENS,
             system=SYSTEM_PROMPT,
             tools=TOOLS,
             messages=messages,
@@ -304,10 +308,25 @@ def run_agent(client):
         tool_results = []
         saw_client_tool_use = False
         saw_finish = False
+        turn_tool_names = []
+        turn_text_snippets = []
 
         for block in response.content:
-            if getattr(block, "type", None) != "tool_use":
+            btype = getattr(block, "type", None)
+            if btype == "text":
+                snippet = block.text[:500]
+                turn_text_snippets.append(snippet)
+                final_text_fallback = block.text
                 continue
+            if btype == "server_tool_use":
+                turn_tool_names.append(f"server:{block.name}")
+                continue
+            if btype == "web_search_tool_result":
+                turn_tool_names.append("web_search_result")
+                continue
+            if btype != "tool_use":
+                continue
+            turn_tool_names.append(block.name)
             if block.name == "write_event":
                 collected_events.append(block.input)
                 tool_results.append({
@@ -331,6 +350,20 @@ def run_agent(client):
                 saw_client_tool_use = True
                 saw_finish = True
 
+        turn_info = {
+            "turn": turn,
+            "stop_reason": response.stop_reason,
+            "tools_used": turn_tool_names,
+            "text_snippets": turn_text_snippets,
+            "usage": {
+                "input_tokens": getattr(response.usage, "input_tokens", None),
+                "output_tokens": getattr(response.usage, "output_tokens", None),
+            },
+        }
+        turn_log.append(turn_info)
+        print(f"[turn {turn}] stop_reason={response.stop_reason} tools={turn_tool_names} "
+              f"text_len={sum(len(t) for t in turn_text_snippets)}", file=sys.stderr)
+
         if saw_finish:
             break
 
@@ -339,12 +372,27 @@ def run_agent(client):
             continue
 
         if response.stop_reason == "pause_turn":
-            messages.append({"role": "assistant", "content": response.content})
+            # El modelo sigue en medio de una cadena de tools de servidor
+            # (p.ej. varias busquedas web seguidas); se le deja continuar.
             continue
 
+        # end_turn / max_tokens / stop_sequence sin finish_run: se corta igual,
+        # mejor capturar el texto final como respaldo que perderlo.
+        if response.stop_reason in ("end_turn", "stop_sequence"):
+            # Dale una oportunidad mas, pidiendole explicitamente que llame a
+            # finish_run, en vez de descartar la corrida sin resumen.
+            if not any(t["stop_reason"] == "end_turn" and "_nudged" in t for t in turn_log[:-1]):
+                turn_log[-1]["_nudged"] = True
+                messages.append({"role": "user", "content": [{
+                    "type": "text",
+                    "text": "Si ya terminaste el analisis de hoy (incluso si no hubo eventos "
+                            "nuevos ni actualizaciones), llama a finish_run ahora con el resumen "
+                            "estructurado -- es obligatorio antes de terminar.",
+                }]})
+                continue
         break
 
-    return collected_events, collected_impacts, final_summary
+    return collected_events, collected_impacts, final_summary, final_text_fallback, turn_log
 
 
 def validate_event(ev):
@@ -368,7 +416,7 @@ def main():
     args = parser.parse_args()
 
     client = anthropic.Anthropic()
-    events, impacts, summary = run_agent(client)
+    events, impacts, summary, text_fallback, turn_log = run_agent(client)
 
     events_dir = EVENTS_DIR
     impacts_dir = IMPACTS_DIR
@@ -406,11 +454,14 @@ def main():
         "events_written": written_events,
         "impacts_written": written_impacts,
         "finish_run_summary": summary,
+        "final_text_fallback": text_fallback,
+        "turn_log": turn_log,
     }
-    if args.dry_run:
-        (DRY_OUT / "_run_report.json").write_text(
-            json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
-        )
+    (DRY_OUT if args.dry_run else REPO_ROOT).mkdir(parents=True, exist_ok=True)
+    report_path = (DRY_OUT if args.dry_run else REPO_ROOT) / "_last_run_report.json"
+    report_path.write_text(
+        json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
     print("=== RESUMEN DE LA CORRIDA ===")
     print(json.dumps(report, ensure_ascii=False, indent=2))
 
