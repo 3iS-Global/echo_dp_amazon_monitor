@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
 Construye el insumo de DATOS (100% determinista, sin LLM ni API externa)
+
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
 para el Informe Situacional Regional trimestral del Monitor de la Cuenca
 Amazonica.
 

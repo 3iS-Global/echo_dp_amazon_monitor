@@ -2,6 +2,9 @@
 """
 Ciclo diario del Monitor de Desastres de la Cuenca Amazonica (PRISMA Amazonia).
 
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
+
 Reemplaza el flujo anterior basado en Claude Code / Cowork + device_bash por
 una llamada directa a la API de Mensajes de Anthropic (paquete `anthropic`),
 usando:

@@ -2,6 +2,9 @@
 """
 setup_enso_sst_climatology.py
 
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
+
 Script de UNA SOLA EJECUCION (no corre en GitHub Actions, no corre a diario).
 Corre esto tu, una vez, desde tu maquina o desde Colab -- con tu login
 interactivo normal de Earth Engine (ee.Authenticate()), igual que en tu

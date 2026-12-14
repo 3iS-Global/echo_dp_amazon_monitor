@@ -2,6 +2,9 @@
 """
 scripts/fetch_gdacs_candidates.py
 
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
+
 Candidatos de GDACS para el monitor de desastres de la cuenca amazonica.
 100% determinista, sin costo de tokens: corre en GitHub Actions (ver
 .github/workflows/fetch-gdacs.yml), consulta la API publica y gratuita de

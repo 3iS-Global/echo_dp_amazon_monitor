@@ -419,13 +419,13 @@ manualmente en sesiones puntuales. El texto corregido del prompt (paso 6,
 con el mismo patrón de rama temporal desde `FETCH_HEAD` + PAT que se usa en
 este repositorio) queda documentado en el Project de Cowork
 (`claude/contexto-migracion-github-2026-10.md`, sección 7). **Pendiente**:
-esta cuenta (`jersoncatalyst@gmail.com`) no tiene acceso a esa tarea
+esta cuenta personal no tiene acceso a esa tarea
 programada — debe aplicarse desde la cuenta `jachicanoy@3is.org`.
 
 ## 2026-11-01 (noche) — Decisión: dos tareas diarias activas en paralelo
 
 A raíz del hallazgo anterior (origin y 3iS-Global desincronizados), Jerson
-creó la misma tarea diaria también en la cuenta `jersoncatalyst@gmail.com`
+creó la misma tarea diaria también en su otra cuenta personal
 (08:43 Bogotá, trigger `trig_0136rVLAjj2UwZoUYX4RqDHL`), con el paso 6 ya
 corregido para hacer push a los dos remotos. Al preguntársele si debía
 desactivarse la tarea original de `jachicanoy@3is.org` (09:00 Bogotá, sigue
@@ -619,7 +619,7 @@ Commits: `4762ca3` (origin) / `743d7b5` (3is).
 
 **Contexto:** lista de 13 pedidos de Jerson en una sola instrucción. Resumen de lo resuelto en esta tarea (lo no resuelto queda anotado al final).
 
-1. **Arquitectura de automatización confirmada sobre una sola cuenta/tarea:** se verificó que la tarea programada "Monitor diario Cuenca Amazónica" en la cuenta de Jerson (jersoncatalyst@gmail.com) es la única activa -- no existe ya una tarea paralela en otra cuenta/área. Se limpió la nota de memoria del Project que describía dos tareas en paralelo.
+1. **Arquitectura de automatización confirmada sobre una sola cuenta/tarea:** se verificó que la tarea programada "Monitor diario Cuenca Amazónica" en la cuenta personal de Jerson es la única activa -- no existe ya una tarea paralela en otra cuenta/área. Se limpió la nota de memoria del Project que describía dos tareas en paralelo.
 2. **Colores de alerta (WMO-1150) y silencio prolongado:** se confirmó que la tarea diaria ya implementaba correctamente el esquema de 4 colores (RED/ORANGE/YELLOW/GREEN) y la regla de SILENCIO PROLONGADO. Se reforzó explícitamente en el prompt de la tarea que esa regla es 100% automática, sin ningún paso de validación humana.
 3. **GDACS como fuente adicional (nuevo):** `scripts/fetch_gdacs_candidates.py` + `.github/workflows/fetch-gdacs.yml` -- workflow diario (11:30 UTC, ~2h antes de la tarea diaria) que consulta la API pública y gratuita de GDACS (inundación, sequía, volcán; sismos e incendios excluidos a propósito -- sismos sin indicadores Sendai útiles vía esta API, incendios ya cubiertos por FIRMS), geo-verifica cada candidato contra `amazon_basin_project.geojson` con shapely, y escribe `GDACS_Candidates/candidates.json`. Es 100% determinista (sin costo de tokens) y de solo lectura para la tarea diaria: nunca crea ni actualiza un Event_ID por sí solo, solo aporta candidatos y cifras de afectación tipo Sendai que la tarea diaria debe seguir verificando con el mismo cruce de fuentes de siempre. El prompt de la tarea diaria se actualizó para leerlo como fuente Tier 1 adicional.
 4. **Indicador visual de frescura (nuevo):** cada evento muestra ahora un punto de frescura junto a su fecha de actualización (tarjetas y popups), en escala de grises independiente del color de `ALERT_PRIORITY`: negro = confirmado hace ≤7 días, gris medio = 8-21 días, gris claro = más de 21 días. Calculado en días UTC completos desde `lastUpdated`.

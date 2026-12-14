@@ -2,6 +2,9 @@
 """
 PRISMA Amazonia -- Alertas tempranas de SENAMHI (Peru)
 
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
+
 Consulta la API publica del Observatorio Nacional del Tiempo, Agua y Clima
 del SENAMHI (servicios.senamhi.gob.pe/api) y los servicios OGC de IDESEP
 (idesep.senamhi.gob.pe/geoserver), recorta todo a la cuenca amazonica

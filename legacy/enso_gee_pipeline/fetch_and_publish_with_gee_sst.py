@@ -2,6 +2,9 @@
 """
 fetch_and_publish.py
 
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
+
 Corre DENTRO de GitHub Actions (no en Cowork/Claude). Este script es el unico
 punto del sistema que escribe en el repositorio de GitHub, y por eso nunca
 pasa por la restriccion de acceso a la API de GitHub desde Cowork.

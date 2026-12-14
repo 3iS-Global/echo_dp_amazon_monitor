@@ -2,6 +2,9 @@
 """
 Monitor de la Cuenca Amazonica -- Alertas tempranas de IDEAM (Colombia)
 
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
+
 Descarga 3 capas publicas y gratuitas de IDEAM (bart.ideam.gov.co), filtra
 cada una a la porcion colombiana de la Cuenca Amazonica, y escribe GeoJSON
 listos para el visor. Es 100% determinista -- no llama a ningun modelo de
@@ -50,7 +53,7 @@ MUNICIPIOS_REF = f"{OUT_DIR}/municipios_cuenca_amazonica.geojson"
 
 DEPARTAMENTOS_CUENCA = {"AMAZONAS", "CAQUETÁ", "CAQUETA", "PUTUMAYO"}
 
-HEADERS = {"User-Agent": "amazon-basin-monitor/1.0 (+https://github.com/jachicanoy/amazon-basin-monitor)"}
+HEADERS = {"User-Agent": "prisma-amazonia-monitor/1.0 (+https://github.com/3iS-Global/echo_dp_amazon_monitor)"}
 
 
 def http_get(url, retries=3, timeout=30):

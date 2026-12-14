@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """
 Reconstruye index.json, events.json, meta.json y los CSV trimestrales-reporte
+
+Autor original: Jerson -- Information Management and GIS Specialist
+Portafolio: https://jachicanoy.github.io/
 a partir de los archivos individuales en Events/<EVENT_ID>.json (fuente de
 verdad del monitor de desastres de la cuenca amazonica).
 
