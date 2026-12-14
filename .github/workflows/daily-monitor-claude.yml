@@ -1,0 +1,84 @@
+# Ciclo diario del monitor via API directa de Anthropic (sin Claude Code),
+# reemplazo propuesto del flujo anterior (device_bash + Cowork en el
+# computador de Jerson). Ver scripts/daily_monitor_claude.py para la logica.
+#
+# PRIMERA VERSION: solo manual (workflow_dispatch), con dry_run=true por
+# defecto -- no escribe en Events/ ni Impacts/ reales hasta que alguien
+# revise la calidad de la salida y lo corra explicitamente con
+# dry_run=false. Una vez validado, se puede agregar un `schedule:` para que
+# corra solo, igual que fetch-gdacs.yml / fetch-ideam.yml / fetch-senamhi.yml.
+#
+# Requiere el secret ANTHROPIC_API_KEY (ya configurado, API directa
+# confirmada funcional el 14-12-2026 -- ver PROGRESOS.md).
+
+name: "Monitor diario (API directa, sin Claude Code)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = no escribe en Events/Impacts reales, solo _dry_run_output/ (recomendado para probar)"
+        required: false
+        default: "true"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: amazon-monitor-main-writes
+  cancel-in-progress: false
+
+jobs:
+  daily-monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar dependencias
+        run: pip install anthropic
+
+      - name: Correr el monitor diario
+        id: run_monitor
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: python scripts/daily_monitor_claude.py
+
+      - name: Mostrar el resultado del dry-run (si aplica)
+        if: ${{ inputs.dry_run != 'false' }}
+        run: |
+          echo "=== Eventos que se HABRIAN escrito (dry-run, nada se toco en Events/Impacts reales) ==="
+          find _dry_run_output -type f -name "*.json" | sort
+          echo
+          for f in _dry_run_output/Events/*.json; do
+            [ -f "$f" ] || continue
+            echo "--- $f ---"
+            cat "$f"
+            echo
+          done
+          for f in _dry_run_output/Impacts/*.json; do
+            [ -f "$f" ] || continue
+            echo "--- $f ---"
+            cat "$f"
+            echo
+          done
+
+      - name: Hacer commit y push solo si NO es dry-run y algo cambio
+        if: ${{ inputs.dry_run == 'false' }}
+        run: |
+          git config user.name "amazon-basin-monitor-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add Events/ Impacts/
+          if git diff --cached --quiet; then
+            echo "Sin cambios que publicar hoy."
+          else
+            git commit -m "Monitor diario (API directa): actualizacion automatica de eventos ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
