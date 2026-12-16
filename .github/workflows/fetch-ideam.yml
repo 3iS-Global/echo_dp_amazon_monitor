@@ -42,7 +42,7 @@ permissions:
 # rebuild-aggregates.yml -- evita que los tres compitan por el push a main
 # cuando un mismo push los dispara a la vez.
 concurrency:
-  group: amazon-monitor-main-writes
+  group: fetch-ideam
   cancel-in-progress: false
 
 jobs:
@@ -72,6 +72,10 @@ jobs:
             echo "Sin cambios en las alertas IDEAM hoy."
           else
             git commit -m "Actualizacion automatica de alertas IDEAM ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((i*15))
+            done
+            echo "::error::No se pudo publicar tras 5 intentos"; exit 1
           fi

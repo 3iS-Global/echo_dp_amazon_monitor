@@ -38,7 +38,7 @@ permissions:
   contents: write  # necesario para que el workflow pueda hacer commit y push
 
 concurrency:
-  group: amazon-monitor-main-writes
+  group: fetch-gdacs
   cancel-in-progress: false
 
 jobs:
@@ -68,6 +68,10 @@ jobs:
             echo "Sin cambios en los candidatos GDACS hoy."
           else
             git commit -m "Actualizacion automatica de candidatos GDACS ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((i*15))
+            done
+            echo "::error::No se pudo publicar tras 5 intentos"; exit 1
           fi

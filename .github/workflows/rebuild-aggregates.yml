@@ -50,7 +50,7 @@ permissions:
 # Evita que dos reconstrucciones simultaneas (p. ej. dos pushes seguidos) choquen al hacer push.
 # (01-11-2026): el grupo ahora es compartido con publish.yml y fetch-ideam.yml.
 concurrency:
-  group: amazon-monitor-main-writes
+  group: rebuild-aggregates
   cancel-in-progress: false
 
 jobs:
@@ -79,6 +79,10 @@ jobs:
             echo "Sin cambios que publicar hoy."
           else
             git commit -m "Reconstruccion automatica de agregados ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((i*15))
+            done
+            echo "::error::No se pudo publicar tras 5 intentos"; exit 1
           fi

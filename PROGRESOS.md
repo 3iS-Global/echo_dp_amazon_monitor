@@ -700,3 +700,13 @@ Respuesta al hallazgo del 30-11 (los runners de GitHub no alcanzan al SENAMHI). 
 **Limitación:** no se pudo comprobar el acceso desde fuera de Colombia y Perú; si el SENAMHI bloquea al usuario, la pestaña cae al respaldo.
 
 **Corrección en el Monitor (mismo día):** el recorte de GLOFAS/GWIS/CIIFEN a la cuenca (Progreso 14) calculaba el `clip-path` en coordenadas de contenedor (`latLngToContainerPoint`), pero el pane vive dentro de `mapPane`, que se traslada al arrastrar: tras un arrastre, el recorte quedaba desplazado tantos píxeles como se hubiera movido el mapa (comprobado: traslado de 250×80 px = desfase de 250×80 px). Ahora usa coordenadas de capa (`latLngToLayerPoint`). La pestaña SENAMHI usa el mismo método y además dibuja el límite de la cuenca.
+
+## 2026-12-15 — Concurrencia por workflow y reintento de push
+
+**Problema:** los cuatro workflows que escriben en `main` (agregados, FIRMS, IDEAM y GDACS) compartían el grupo de concurrencia `amazon-monitor-main-writes`. GitHub admite una ejecución en curso y una en espera por grupo; si llega una tercera, cancela la que esperaba. El 15-12, el push de la tarea diaria (`4a0ced0`) disparó tres workflows a la vez y la reconstrucción de agregados quedó cancelada, así que los eventos nuevos no aparecieron en el visor hasta que se ejecutó a mano.
+
+**Cambio:**
+- Cada workflow tiene ahora su propio grupo de concurrencia (`rebuild-aggregates`, `publish-firms`, `fetch-ideam`, `fetch-gdacs`; `fetch-senamhi` ya lo tenía), con `cancel-in-progress: false`. Así un workflow solo se encola detrás de sí mismo y nunca cancela a otro.
+- El paso de publicación de esos cuatro workflows reintenta `git pull --rebase` + `git push` hasta 5 veces, con espera creciente, como ya hacía SENAMHI. Como cada workflow escribe archivos distintos, el rebase no genera conflictos.
+
+**Operación nueva (mismo día):** la tarea diaria corre en Claude Desktop (Cowork) con la cuenta institucional, que no permite `git push` desde su entorno. La tarea deja su commit en la rama local `daily` del computador del monitor, y una tarea del Programador de tareas de Windows (`push_prisma.sh`, 10:15 y 13:15) lo publica a nombre de la cuenta de servicio `lab3is`.

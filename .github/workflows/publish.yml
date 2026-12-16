@@ -43,7 +43,7 @@ permissions:
 # fetch-ideam.yml -- evita que los tres compitan por el push a main cuando
 # un mismo push los dispara a la vez.
 concurrency:
-  group: amazon-monitor-main-writes
+  group: publish-firms
   cancel-in-progress: false
 
 jobs:
@@ -77,6 +77,10 @@ jobs:
             git commit -m "Actualizacion automatica de datos ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             # (01-11-2026): rebase antes de push, igual que rebuild-aggregates.yml
             # y fetch-ideam.yml, por si main avanzo mientras este job corria.
-            git pull --rebase origin main
-            git push origin HEAD:main
+            for i in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((i*15))
+            done
+            echo "::error::No se pudo publicar tras 5 intentos"; exit 1
           fi
