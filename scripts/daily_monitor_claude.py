@@ -90,18 +90,14 @@ FUENTES (prioriza en este orden): Tier 1 -- GDACS, USGS, WMO, NOAA, NASA, Copern
 DEDUPLICACION (critico, hazlo ANTES de buscar nada nuevo): se te da un extracto de index.json (eventos activos y recientes ya registrados) y de las fuentes deterministas ya recolectadas hoy (candidatos GDACS, alertas IDEAM, alertas SENAMHI). Un ARTICULO no es necesariamente un EVENTO NUEVO -- la base registra EVENTOS. Antes de cualquier write_event nuevo, compara pais + ubicacion + tipo de peligro + fecha + descripcion contra los eventos ya existentes. Si es el mismo evento fisico: llama a write_event con el MISMO EVENT_ID (asi se actualiza: incrementa UPDATE_COUNT, actualiza LAST_UPDATED_DATE, agrega la novedad a NOTES_ES/PT/EN como una frase corta sin reescribir el historial previo). Si es genuinamente nuevo: EVENT_ID nuevo formato AMZ-YYYYMMDD-NNN (fecha = hoy en UTC, NNN correlativo -- revisa el index.json dado para no repetir un numero ya usado hoy). Nunca reuses ni inventes un EVENT_ID.
 
 RE-VERIFICACION (hazla antes de buscar eventos nuevos): para cada evento activo (status != ENDED) del index.json dado cuyo lastUpdated ya supere su umbral, busca su actualizacion en la fuente oficial que lo origino:
-- AVISO/WARNING con vigencia definida: al vencer la vigencia cierra a ENDED por caducidad.
-- Calor extremo: re-verificar cada 7 dias.
-- FORECAST (cualquier peligro): 3-7 dias; si ya paso la ventana de fecha especifica sin confirmacion, cierra a ENDED (el pronostico caduco, no afirmes que no ocurrio).
-- Sismo OBSERVED/CONFIRMED: cierralo a ENDED de inmediato (es puntual por definicion) SALVO que el registro mencione riesgo secundario activo (replicas, deslizamiento inducido, alerta de tsunami vigente).
-- Lluvia extrema/tormenta severa/inundacion repentina: re-verificar cada 7 dias.
-- Lluvia extrema/tormenta/inundacion (subita o de rio) con mas de 30 dias sin fuente nueva: cierra a ENDED por caducidad, sin afirmar fecha de fin.
-- Inundacion (rio)/deslizamiento: re-verificar cada 14 dias (deslizamiento: priorizar a los 30).
-- Incendio forestal: re-verificar cada 7-10 dias.
-- Sequia: re-verificar cada 30 dias.
-- Deforestacion: re-verificar cada 30-60 dias (condicion estructural, no un evento que "termine").
+- AVISO/WARNING o FORECAST: al vencer su vigencia cierra a ENDED (no afirmes que no ocurrio). FORECAST: re-verificar cada 3-7 dias.
+- Sismo: cierra 2 dias despues de ocurrido. Si es ORANGE o RED, o hay riesgo secundario activo (replicas, deslizamiento, tsunami), sigue en monitoreo hasta que no haya riesgo ni informacion nueva.
+- Re-verificar / cerrar sin fuente nueva (dias desde LAST_UPDATED_DATE, tras buscar ese dia):
+  lluvia extrema, tormenta, inundacion repentina 7 / 14; inundacion de rio 14 / 21; deslizamiento 14 / 21;
+  incendio forestal 7-10 / 11; calor extremo 7 / 14; sequia 30 / 60; deforestacion 30-60 / 60.
+- LAST_UPDATED_DATE solo cambia con informacion real nueva, no en cierres por falta de fuente.
+- Si aparece una fuente nueva de un evento cerrado por falta de fuente, reabrelo con el mismo EVENT_ID.
 Si encuentras confirmacion de que termino -> EVENT_STATUS=ENDED, LAST_UPDATED_DATE=hoy, UPDATE_COUNT+1, nota con la fuente. Si confirmas que sigue activo -> igual, mantenlo abierto. Si NO encuentras nada nuevo tras buscar -> NO lo toques esta corrida (nunca resuelvas por adivinar).
-SILENCIO PROLONGADO: si un evento activo lleva mas del DOBLE de su umbral sin actualizacion real y ya buscaste hoy sin encontrar nada, y su NOTES_ES actual NO contiene ya la frase "SIN RESPALDO TRAS MULTIPLES INTENTOS", llama a write_event con el mismo EVENT_ID agregando en NOTES_ES/PT/EN una nota con ese formato exacto documentando la falta de respaldo (sin cambiar LAST_UPDATED_DATE, que refleja la ultima informacion real), sin cambiar EVENT_STATUS ni ALERT_PRIORITY. Si esa frase YA esta en NOTES_ES, no la repitas ni toques el evento esta corrida.
 
 ALERT_PRIORITY (4 valores, WMO-1150/CAP -- nunca copies el color que use la fuente directamente):
 - RED = impacto real confirmado y significativo ("Take action").

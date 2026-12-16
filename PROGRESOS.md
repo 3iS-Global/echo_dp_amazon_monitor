@@ -725,3 +725,7 @@ Respuesta al hallazgo del 30-11 (los runners de GitHub no alcanzan al SENAMHI). 
 - Duplicados cerrados: AMZ-20261204-001 (de 20261201-001) y AMZ-20261116-001 (de 20261111-002). Eliminado Impacts/AMZ-20261204-001.json (500 familias contadas dos veces).
 - Cerrados por caducidad: AMZ-20260911-002, 20261002-001, 20260914-002, 20260907-001, 20261016-001.
 - Actualizados: texto "Acerca de" de index.html y reglas de scripts/daily_monitor_claude.py.
+
+## 2026-12-16 (b) — Plazos de cierre redefinidos por el usuario (reemplazan los de la entrada anterior)
+
+Re-verificación / cierre sin fuente nueva: lluvia extrema, tormenta, inundación repentina 7/14 días; inundación de río 14/21; deslizamiento 14/21; incendio 7-10/11; calor extremo 7/14; sequía 30/60; deforestación 30-60/60. Sismo: 2 días después (ORANGE/RED o con riesgo secundario: seguimiento). Pronóstico/aviso: al vencer vigencia. La nota SIN RESPALDO deja de usarse (el cierre llega antes).
