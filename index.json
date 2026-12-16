@@ -51,7 +51,7 @@
     "lon": -50.95,
     "status": "ONGOING",
     "firstDetected": "2026-09-09",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "descEnPreview": "Amapá's state environment secretariat (Sema-AP), via the Painel do Fogo (using INPE and Ibama/ICMBio data), recorded 90 heat spots between August 1 an"
   },
   {
@@ -491,7 +491,7 @@
     "lon": -63.85,
     "status": "ONGOING",
     "firstDetected": "2026-12-04",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "descEnPreview": "Since November 25, 2026, intense rainfall caused extraordinary rises on the Yapacaní (4.33 m) and Ichilo (10.70 m) rivers according to Searpi bulletin"
   },
   {
@@ -579,7 +579,7 @@
     "lon": -76.5008,
     "status": "WARNING",
     "firstDetected": "2026-12-13",
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-16",
     "descEnPreview": "Colombia's IDEAM active hydrological alerts layer, checked on December 13, 2026, records seven active alerts in hydrographic sub-zones that IDEAM itse"
   },
   {
@@ -590,7 +590,7 @@
     "lon": -76.65208,
     "status": "FORECAST",
     "firstDetected": "2026-12-13",
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-16",
     "descEnPreview": "Colombia's IDEAM landslide-threat model, with a run date of December 12, 2026, classifies six municipalities within the Amazon basin at HIGH level: Mo"
   },
   {
@@ -614,5 +614,16 @@
     "firstDetected": "2026-12-15",
     "lastUpdated": "2026-12-15",
     "descEnPreview": "Early on 11 December a landslide swept away a camp in the mining area of Paquisha canton: two people killed and five injured. Ecuador risk service lis"
+  },
+  {
+    "id": "AMZ-20261216-001",
+    "country": "Bolivia",
+    "hazard": "Flood",
+    "lat": -15.55,
+    "lon": -68.03,
+    "status": "CONFIRMED",
+    "firstDetected": "2026-12-16",
+    "lastUpdated": "2026-12-16",
+    "descEnPreview": "A flash flood hit Tipuani in late November (at least 180 families, Los Tiempos, 27 Nov). On 5 Dec more than 230 families were reported affected by flo"
   }
 ]
