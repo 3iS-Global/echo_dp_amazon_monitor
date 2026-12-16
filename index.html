@@ -407,6 +407,21 @@ const DICT = {
 };
 
 let LAST_UPDATED = "";
+// Todas las horas visibles del visor se muestran en hora de Bogotá (UTC−5, sin
+// horario de verano). Los datos (meta.json, IDEAM, SENAMHI, FIRMS) siguen en UTC;
+// solo cambia la presentación.
+var BOGOTA_OFFSET_MS = 5 * 3600 * 1000;
+var BOGOTA_SUFFIX = ' (UTC\u22125, Bogotá)';
+function fmtBogota(ms, noSuffix){
+  var d = new Date(ms - BOGOTA_OFFSET_MS);
+  function p2(n){ return (n < 10 ? '0' : '') + n; }
+  return d.getUTCFullYear() + '-' + p2(d.getUTCMonth() + 1) + '-' + p2(d.getUTCDate()) + ' ' +
+    p2(d.getUTCHours()) + ':' + p2(d.getUTCMinutes()) + (noSuffix ? '' : BOGOTA_SUFFIX);
+}
+function fmtBogotaIso(s){
+  var ms = parseKnownTimestamp(s);
+  return ms == null ? String(s || '') : fmtBogota(ms);
+}
 let EVENTS = [];
 let FIRMS_HOTSPOTS = [];
 let AMAZON_BASIN_GEOJSON = null; // poligono real de la cuenca (amazon_basin.geojson), null si no cargo
@@ -1183,7 +1198,12 @@ function renderFirmsMarkers(){
       fillColor: k.fill, fillOpacity: 0.85
     });
     var frpVal = (p.frp_sum != null) ? p.frp_sum : p.frp;
-    var when = p.date + (p.time ? ' ' + String(p.time).padStart(4,'0').replace(/(\d\d)(\d\d)/, '$1:$2') + ' UTC' : '');
+    var when = p.date;
+    if (p.time != null && p.time !== '') {
+      var tt = String(p.time).padStart(4,'0');
+      var tms = Date.parse(p.date + 'T' + tt.slice(0,2) + ':' + tt.slice(2,4) + ':00Z');
+      if (!isNaN(tms)) when = fmtBogota(tms);
+    }
     var lines = [p.satellite + ' · ' + when + ' · ' + p.confidence];
     if (p.count) lines.push(p.count + ' ' + t('firmsCell'));
     lines.push(frpVal != null ? t('firmsFrp') + ': ' + (Math.round(frpVal * 10) / 10) + ' MW' : t('firmsNoFrp'));
@@ -1295,7 +1315,7 @@ function updateFirmsLegend(){
   } else if (FIRMS_WINDOW.mode === 'range') {
     win = t('firmsRange') + ': ' + (dateFrom || '…') + ' – ' + (dateTo || '…');
   } else {
-    var upTo = (FIRMS_WINDOW.maxT != null) ? new Date(FIRMS_WINDOW.maxT).toISOString().slice(0,16).replace('T',' ') + ' UTC' : (FIRMS_WINDOW.maxDate || '');
+    var upTo = (FIRMS_WINDOW.maxT != null) ? fmtBogota(FIRMS_WINDOW.maxT) : (FIRMS_WINDOW.maxDate || '');
     win = t('firms24h') + (upTo ? ' (' + t('firmsUpTo') + ' ' + upTo + ')' : '');
   }
   var none = (FIRMS_WINDOW.count === 0) ? '<div style="margin-top:4px;color:#b45309;font-size:10px">' + t('firmsNone') + '</div>' : '';
@@ -1495,7 +1515,7 @@ function daysSince(dateStr){
   if (!dateStr) return null;
   var d = new Date(dateStr + 'T00:00:00Z');
   if (isNaN(d.getTime())) return null;
-  var now = new Date();
+  var now = new Date(Date.now() - BOGOTA_OFFSET_MS); // "hoy" en Bogotá
   var diffMs = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()) -
                Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate());
   return Math.round(diffMs / 86400000);
@@ -1772,7 +1792,7 @@ function refreshIdeamI18n(){
   if (emptyEl) emptyEl.style.display = (totalFeatures === 0) ? 'block' : 'none';
   var updEl = document.getElementById('ideamUpdatedAt');
   if (updEl && ideamLastRunUtc) {
-    updEl.textContent = t('ideamUpdatedPrefix') + ideamLastRunUtc.replace('T',' ').replace('Z',' UTC');
+    updEl.textContent = t('ideamUpdatedPrefix') + fmtBogotaIso(ideamLastRunUtc);
   }
 }
 
@@ -1823,7 +1843,7 @@ function initIdeamTab(){
     if (meta && meta.last_run_utc) {
       ideamLastRunUtc = meta.last_run_utc;
       var el = document.getElementById('ideamUpdatedAt');
-      if (el) el.textContent = t('ideamUpdatedPrefix') + ideamLastRunUtc.replace('T',' ').replace('Z',' UTC');
+      if (el) el.textContent = t('ideamUpdatedPrefix') + fmtBogotaIso(ideamLastRunUtc);
     }
   }).catch(function(){});
 }
@@ -2073,10 +2093,10 @@ function renderSenamhiLegend(){
 }
 function senamhiStatusText(){
   if (senamhiMode === 'live' && senamhiLiveAt) {
-    var hh = String(senamhiLiveAt.getHours()).padStart(2, '0') + ':' + String(senamhiLiveAt.getMinutes()).padStart(2, '0');
+    var hh = fmtBogota(senamhiLiveAt.getTime(), true).slice(11) + ' (UTC\u22125)';
     return t('senamhiLiveStatus').replace('{t}', hh).replace('{n}', senamhiAvisoCounts.today).replace('{h}', (senamhiRawFeatures.hidro || []).length);
   }
-  if (senamhiLastRunUtc) return t('ideamUpdatedPrefix') + senamhiLastRunUtc.replace('T', ' ').replace('Z', ' UTC');
+  if (senamhiLastRunUtc) return t('ideamUpdatedPrefix') + fmtBogotaIso(senamhiLastRunUtc);
   return '';
 }
 function refreshSenamhiI18n(){
@@ -2517,7 +2537,7 @@ function parseKnownTimestamp(s){
 function formatUtcTimestamp(ms){
   var d = new Date(ms);
   function p2(n){ return (n < 10 ? '0' : '') + n; }
-  return d.getUTCFullYear() + '-' + p2(d.getUTCMonth() + 1) + '-' + p2(d.getUTCDate()) + ' ' + p2(d.getUTCHours()) + ':' + p2(d.getUTCMinutes()) + ' UTC';
+  return fmtBogota(ms);
 }
 function computeLastUpdated(eventsLastUpdated, firmsLastModified, ideamLastRun, senamhiLastRun){
   var candidates = [eventsLastUpdated, firmsLastModified, ideamLastRun, senamhiLastRun]

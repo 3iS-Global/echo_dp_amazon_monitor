@@ -85,7 +85,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sin cambios que publicar hoy."
           else
-            git commit -m "Monitor diario (API directa): actualizacion automatica de eventos ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git commit -m "Monitor diario (API directa): actualizacion automatica de eventos ($(TZ=America/Bogota date +'%Y-%m-%d %H:%M') hora Bogotá)"
             git pull --rebase origin main
             git push origin HEAD:main
           fi

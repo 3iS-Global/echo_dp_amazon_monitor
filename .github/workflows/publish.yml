@@ -28,7 +28,7 @@ on:
     # index.html ahora dibuja directamente una tesela publica y fija de NASA
     # GIBS; ver legacy/enso_gee_pipeline/README.md para el pipeline anterior
     # via Google Earth Engine (retirado, no borrado).
-    - cron: "0 15 * * *"
+    - cron: "0 15 * * *"   # 10:00 hora de Bogotá (GitHub interpreta el cron en UTC)
   push:
     # (01-11-2026): corre tambien de inmediato con cualquier push a main,
     # ademas del cron diario de arriba.
@@ -74,7 +74,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sin cambios que publicar hoy."
           else
-            git commit -m "Actualizacion automatica de datos ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git commit -m "Actualizacion automatica de datos ($(TZ=America/Bogota date +'%Y-%m-%d %H:%M') hora Bogotá)"
             # (01-11-2026): rebase antes de push, igual que rebuild-aggregates.yml
             # y fetch-ideam.yml, por si main avanzo mientras este job corria.
             for i in 1 2 3 4 5; do

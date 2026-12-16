@@ -25,7 +25,7 @@ name: Candidatos GDACS (inundacion, sequia, volcan)
 on:
   schedule:
     # 11:30 UTC = 06:30 America/Bogota (Bogota es UTC-5 todo el ano).
-    - cron: "30 11 * * *"
+    - cron: "30 11 * * *"   # 06:30 hora de Bogotá (GitHub interpreta el cron en UTC)
   push:
     branches:
       - main
@@ -67,7 +67,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "Sin cambios en los candidatos GDACS hoy."
           else
-            git commit -m "Actualizacion automatica de candidatos GDACS ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git commit -m "Actualizacion automatica de candidatos GDACS ($(TZ=America/Bogota date +'%Y-%m-%d %H:%M') hora Bogotá)"
             for i in 1 2 3 4 5; do
               if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
               git rebase --abort 2>/dev/null || true

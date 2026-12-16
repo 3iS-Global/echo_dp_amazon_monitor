@@ -26,7 +26,7 @@ name: Alertas SENAMHI (hidrologicos y meteorologicos)
 
 on:
   schedule:
-    - cron: "15 11 * * *"
+    - cron: "15 11 * * *"   # 06:15 hora de Bogotá (GitHub interpreta el cron en UTC)
   push:
     branches:
       - main
@@ -71,7 +71,7 @@ jobs:
             echo "Sin cambios en los avisos SENAMHI."
             exit 0
           fi
-          git commit -m "Actualizacion automatica de avisos SENAMHI ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+          git commit -m "Actualizacion automatica de avisos SENAMHI ($(TZ=America/Bogota date +'%Y-%m-%d %H:%M') hora Bogotá)"
           for i in 1 2 3; do
             if git pull --rebase origin main && git push origin HEAD:main; then
               exit 0

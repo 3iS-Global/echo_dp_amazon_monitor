@@ -710,3 +710,8 @@ Respuesta al hallazgo del 30-11 (los runners de GitHub no alcanzan al SENAMHI). 
 - El paso de publicación de esos cuatro workflows reintenta `git pull --rebase` + `git push` hasta 5 veces, con espera creciente, como ya hacía SENAMHI. Como cada workflow escribe archivos distintos, el rebase no genera conflictos.
 
 **Operación nueva (mismo día):** la tarea diaria corre en Claude Desktop (Cowork) con la cuenta institucional, que no permite `git push` desde su entorno. La tarea deja su commit en la rama local `daily` del computador del monitor, y una tarea del Programador de tareas de Windows (`push_prisma.sh`, 10:15 y 13:15) lo publica a nombre de la cuenta de servicio `lab3is`.
+
+## 2026-12-15 (continuación) — Horas en hora de Bogotá
+
+- **Visor:** todas las horas visibles se muestran en hora de Bogotá (UTC−5, sin horario de verano), con la etiqueta "(UTC−5, Bogotá)": "Última actualización", fecha de actualización de IDEAM y SENAMHI, hora de consulta en vivo del SENAMHI, ventana y popups de los focos FIRMS. El indicador de frescura de los eventos cuenta los días según la fecha de Bogotá. Los datos (`meta.json`, `IDEAM_Alerts/meta.json`, `SENAMHI_Alerts/meta.json`, `firms_hotspots.json`) se siguen guardando en UTC: solo cambia la presentación.
+- **GitHub Actions:** los mensajes de los commits automáticos usan la hora de Bogotá ("… hora Bogotá"). Los `cron` siguen en UTC, porque GitHub los interpreta así, pero cada uno lleva un comentario con su hora en Bogotá.
