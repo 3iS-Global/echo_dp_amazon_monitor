@@ -715,3 +715,13 @@ Respuesta al hallazgo del 30-11 (los runners de GitHub no alcanzan al SENAMHI). 
 
 - **Visor:** todas las horas visibles se muestran en hora de Bogotá (UTC−5, sin horario de verano), con la etiqueta "(UTC−5, Bogotá)": "Última actualización", fecha de actualización de IDEAM y SENAMHI, hora de consulta en vivo del SENAMHI, ventana y popups de los focos FIRMS. El indicador de frescura de los eventos cuenta los días según la fecha de Bogotá. Los datos (`meta.json`, `IDEAM_Alerts/meta.json`, `SENAMHI_Alerts/meta.json`, `firms_hotspots.json`) se siguen guardando en UTC: solo cambia la presentación.
 - **GitHub Actions:** los mensajes de los commits automáticos usan la hora de Bogotá ("… hora Bogotá"). Los `cron` siguen en UTC, porque GitHub los interpreta así, pero cada uno lleva un comentario con su hora en Bogotá.
+
+## 2026-12-16 — Reglas de cierre, duplicados y fecha de actualización (aprobado por el usuario)
+
+- Avisos/pronósticos: ENDED al vencer su vigencia.
+- Lluvia extrema, tormenta e inundación: ENDED tras 30 días sin fuente nueva, sin afirmar fecha de fin.
+- Calor extremo: re-verificación cada 7 días.
+- La nota SIN RESPALDO y los cierres administrativos NO cambian LAST_UPDATED_DATE (última información real).
+- Duplicados cerrados: AMZ-20261204-001 (de 20261201-001) y AMZ-20261116-001 (de 20261111-002). Eliminado Impacts/AMZ-20261204-001.json (500 familias contadas dos veces).
+- Cerrados por caducidad: AMZ-20260911-002, 20261002-001, 20260914-002, 20260907-001, 20261016-001.
+- Actualizados: texto "Acerca de" de index.html y reglas de scripts/daily_monitor_claude.py.
