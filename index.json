@@ -27,9 +27,9 @@
     "hazard": "Flood",
     "lat": -5.8942,
     "lon": -76.1122,
-    "status": "OBSERVED",
+    "status": "ENDED",
     "firstDetected": "2026-09-07",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-09-08",
     "descEnPreview": "Several hours of intense, sudden rainfall, following a preceding stretch of heat and low rainfall, caused rapid urban flooding in Yurimaguas. Streets,"
   },
   {
@@ -93,7 +93,7 @@
     "hazard": "Extreme Rain",
     "lat": -0.0892,
     "lon": -76.8869,
-    "status": "ONGOING",
+    "status": "ENDED",
     "firstDetected": "2026-09-11",
     "lastUpdated": "2026-12-07",
     "descEnPreview": "Ecuador's National Institute of Meteorology and Hydrology (INAMHI) issued a medium-to-high intensity rain alert for the night of September 5 through t"
@@ -126,9 +126,9 @@
     "hazard": "Drought",
     "lat": 5.6639,
     "lon": -67.6236,
-    "status": "ONGOING",
+    "status": "ENDED",
     "firstDetected": "2026-09-12",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-09-16",
     "descEnPreview": "Venezuela's National Institute of Meteorology and Hydrology (INAMEH) warned on 10 September 2026, in statements from its president Reidy Zambrano, tha"
   },
   {
@@ -148,9 +148,9 @@
     "hazard": "Landslide",
     "lat": -2.3072,
     "lon": -78.1113,
-    "status": "OBSERVED",
+    "status": "ENDED",
     "firstDetected": "2026-09-14",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-09-16",
     "descEnPreview": "ECU 911 reported multiple landslides and road damage in Ecuador's Amazonian provinces on the morning of September 14, 2026, as a direct consequence of"
   },
   {
@@ -159,9 +159,9 @@
     "hazard": "Extreme Rain",
     "lat": 5.6639,
     "lon": -67.6236,
-    "status": "OBSERVED",
+    "status": "ENDED",
     "firstDetected": "2026-09-14",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-09-16",
     "descEnPreview": "Venezuela's National Institute of Meteorology and Hydrology (INAMEH) issued an alert over the passage of Tropical Wave No. 49, combined with the Inter"
   },
   {
@@ -291,7 +291,7 @@
     "hazard": "Extreme Rain",
     "lat": -0.9938,
     "lon": -77.8129,
-    "status": "ONGOING",
+    "status": "ENDED",
     "firstDetected": "2026-10-02",
     "lastUpdated": "2026-12-07",
     "descEnPreview": "INAMHI issued Meteorological Advisory No. 77, valid from Oct 1 (15:00) to Oct 5 (10:00), for rain, thunderstorms and possible river rises, driven by u"
@@ -324,9 +324,9 @@
     "hazard": "Flood",
     "lat": -3.40352,
     "lon": -78.58148,
-    "status": "OBSERVED",
+    "status": "ENDED",
     "firstDetected": "2026-10-16",
-    "lastUpdated": "2026-11-19",
+    "lastUpdated": "2026-10-16",
     "descEnPreview": "Per the National Risk Management Secretariat (SNGR) monitoring report at 07:00 on 15 October 2026, the Tunim River had overflowed in the Gualaquiza, B"
   },
   {
@@ -456,7 +456,7 @@
     "hazard": "Flood",
     "lat": -12.6075,
     "lon": -73.7566,
-    "status": "OBSERVED",
+    "status": "ENDED",
     "firstDetected": "2026-11-26",
     "lastUpdated": "2026-11-26",
     "descEnPreview": "On October 26, 2026, at around 5:30 pm local time, intense rainfall linked to El Niño caused a sudden surge of the Kimbiri river in Kimbiri district, "
@@ -467,7 +467,7 @@
     "hazard": "Flood",
     "lat": -17.383,
     "lon": -65.05,
-    "status": "OBSERVED",
+    "status": "ONGOING",
     "firstDetected": "2026-12-01",
     "lastUpdated": "2026-12-01",
     "descEnPreview": "In the early hours of Wednesday, November 25, 2026, at around 3:00 am local time, a provisional vehicle bridge in the Sewenkas sector, the main access"
@@ -478,7 +478,7 @@
     "hazard": "Flood",
     "lat": -17.58,
     "lon": -65.14,
-    "status": "ONGOING",
+    "status": "ENDED",
     "firstDetected": "2026-12-04",
     "lastUpdated": "2026-12-04",
     "descEnPreview": "In the early hours of November 25, 2026 (around 3:00 am local time), a river surge in the Sewenkas sector, Yungas de Vandiola, Totora municipality (Ca"
