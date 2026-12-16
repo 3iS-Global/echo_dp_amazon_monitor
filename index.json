@@ -18,7 +18,7 @@
     "lon": -60.0224,
     "status": "ONGOING",
     "firstDetected": "2026-09-02",
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "SGB and INPA report the Rio Negro at Manaus has been falling without interruption since early August, with projections placing the 2026 minimum level "
   },
   {
@@ -40,7 +40,7 @@
     "lon": -73.2516,
     "status": "ONGOING",
     "firstDetected": "2026-09-08",
-    "lastUpdated": "2026-11-16",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "SENAMHI reports that the Huallaga and Amazonas rivers in Loreto are falling faster than normal due to reduced upstream rainfall combined with the dry-"
   },
   {
@@ -51,7 +51,7 @@
     "lon": -50.95,
     "status": "ONGOING",
     "firstDetected": "2026-09-09",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "Amapá's state environment secretariat (Sema-AP), via the Painel do Fogo (using INPE and Ibama/ICMBio data), recorded 90 heat spots between August 1 an"
   },
   {
@@ -84,7 +84,7 @@
     "lon": -69.9406,
     "status": "ONGOING",
     "firstDetected": "2026-09-11",
-    "lastUpdated": "2026-11-15",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "According to an Asocapitales/UNGRD report cited by Infobae Colombia (11 September 2026), the Amazon River's level has fallen at Leticia (Amazonas depa"
   },
   {
@@ -139,7 +139,7 @@
     "lon": -64.9014,
     "status": "ONGOING",
     "firstDetected": "2026-09-12",
-    "lastUpdated": "2026-11-06",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "Bolivia's National Meteorology and Hydrology Service (SENAMHI), which had maintained an orange river-overflow alert for Santa Cruz, Cochabamba and La "
   },
   {
@@ -359,7 +359,7 @@
     "lon": -75.52,
     "status": "ONGOING",
     "firstDetected": "2026-11-11",
-    "lastUpdated": "2026-11-25",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "In the early hours of November 1, 2026, a debris flow (huaico) struck the Federico Basadre highway in the Santa Rosa sector, Padre Abad province, Ucay"
   },
   {
@@ -370,7 +370,7 @@
     "lon": -52.21,
     "status": "ONGOING",
     "firstDetected": "2026-11-11",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "The municipality of Altamira, in southwestern Para (Xingu River region), declared a state of emergency over forest fires on October 22, 2026, valid fo"
   },
   {
@@ -381,7 +381,7 @@
     "lon": -49.12,
     "status": "ONGOING",
     "firstDetected": "2026-11-11",
-    "lastUpdated": "2026-12-08",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "The municipality of Jacunda, in southeastern Para (Tocantins River/Tucurui reservoir region), declared a state of emergency over forest fires on Octob"
   },
   {
@@ -491,7 +491,7 @@
     "lon": -63.85,
     "status": "ONGOING",
     "firstDetected": "2026-12-04",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-15",
     "descEnPreview": "Since November 25, 2026, intense rainfall caused extraordinary rises on the Yapacaní (4.33 m) and Ichilo (10.70 m) rivers according to Searpi bulletin"
   },
   {
@@ -592,5 +592,27 @@
     "firstDetected": "2026-12-13",
     "lastUpdated": "2026-12-13",
     "descEnPreview": "Colombia's IDEAM landslide-threat model, with a run date of December 12, 2026, classifies six municipalities within the Amazon basin at HIGH level: Mo"
+  },
+  {
+    "id": "AMZ-20261215-001",
+    "country": "Peru",
+    "hazard": "Flood",
+    "lat": -7.18,
+    "lon": -76.73,
+    "status": "CONFIRMED",
+    "firstDetected": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "descEnPreview": "On 5 December the Huallaga and Huayabamba rivers overflowed in Juanjuí (Mariscal Cáceres), damaging homes, transport and farm production, with no harm"
+  },
+  {
+    "id": "AMZ-20261215-002",
+    "country": "Ecuador",
+    "hazard": "Landslide",
+    "lat": -3.93,
+    "lon": -78.68,
+    "status": "CONFIRMED",
+    "firstDetected": "2026-12-15",
+    "lastUpdated": "2026-12-15",
+    "descEnPreview": "Early on 11 December a landslide swept away a camp in the mining area of Paquisha canton: two people killed and five injured. Ecuador risk service lis"
   }
 ]
