@@ -1,0 +1,14 @@
+{
+  "EVENT_ID": "AMZ-20261217-001",
+  "AS_OF_DATE": "2026-12-16",
+  "DEATHS": 13,
+  "INJURIES": 12,
+  "AFFECTED_PERSONS": 127,
+  "AFFECTED_FAMILIES": null,
+  "DISPLACED_PERSONS": null,
+  "EVACUATED_PERSONS": null,
+  "SCOPE": "PARTIAL",
+  "SOURCE": "INDECI COEN, Reporte Complementario N.° 17537",
+  "SOURCE_URL": "https://portal.indeci.gob.pe/wp-content/uploads/2026/12/REPORTE-COMPLEMENTARIO-N.o-17537-17DIC2026-DESLIZAMIENTO-EN-EL-DISTRITO-DE-ASCENSION-HUANCAVELICA-3docx.pdf",
+  "NOTES": "Balance preliminar (EDAN en proceso). Además 68 damnificados (categoría aparte, no sumada) y 4 desaparecidos. MINSA reporta 10 lesionados."
+}
