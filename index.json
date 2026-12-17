@@ -502,7 +502,7 @@
     "lon": -76.6703,
     "status": "OBSERVED",
     "firstDetected": "2026-12-07",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-17",
     "descEnPreview": "Heavy rainfall from Sunday Nov 29 through Monday Nov 30, 2026 caused the Pacota creek to overflow in Pólvora district, Tocache province, San Martín re"
   },
   {
@@ -625,5 +625,27 @@
     "firstDetected": "2026-12-16",
     "lastUpdated": "2026-12-16",
     "descEnPreview": "A flash flood hit Tipuani in late November (at least 180 families, Los Tiempos, 27 Nov). On 5 Dec more than 230 families were reported affected by flo"
+  },
+  {
+    "id": "AMZ-20261217-001",
+    "country": "Peru",
+    "hazard": "Landslide",
+    "lat": -12.785,
+    "lon": -74.971,
+    "status": "CONFIRMED",
+    "firstDetected": "2026-12-17",
+    "lastUpdated": "2026-12-17",
+    "descEnPreview": "On 16 December at about 18:30 a mass movement on Aparinacu hill struck the Quinta Boliviana sector, Ascensión district. INDECI reports 13 dead, 12 inj"
+  },
+  {
+    "id": "AMZ-20261217-002",
+    "country": "Bolivia",
+    "hazard": "Flood",
+    "lat": -16.994,
+    "lon": -65.153,
+    "status": "OBSERVED",
+    "firstDetected": "2026-12-17",
+    "lastUpdated": "2026-12-17",
+    "descEnPreview": "On 16 December, after persistent rain, the Chimoré river overflowed into populated areas, affecting homes, crops (bananas and plantains) and roads. No"
   }
 ]
