@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:36:46Z",
+  "generated_at": "2026-12-20T11:36:26Z",
   "source": "GDACS (gdacs.org), API publica",
   "lookback_days": 90,
   "event_types_queried": [
@@ -8,7 +8,7 @@
     "VO"
   ],
   "readme": "Lista de candidatos NO verificados generada automaticamente. Nunca se escribe directamente en Events/ ni en Impacts/ desde este archivo: cada entrada requiere revision humana antes de usarse (confirmar fuente, ubicacion real y evitar duplicados), tal como exige el monitor. match_type=POSSIBLE_UPDATE sugiere enriquecer un EVENT_ID existente; POSSIBLE_NEW_EVENT sugiere evaluar si amerita un AMZ-ID nuevo. geo_basin_match=UNCERTAIN significa que no se pudo confirmar la ubicacion por nombre de region -- verificar manualmente antes de usar.",
-  "count": 198,
+  "count": 183,
   "candidates": [
     {
       "gdacs_eventtype": "FL",
@@ -2183,7 +2183,7 @@
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2192,10 +2192,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2208,13 +2208,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2223,10 +2223,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2239,13 +2239,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2254,10 +2254,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2270,13 +2270,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2285,10 +2285,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2301,13 +2301,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2316,10 +2316,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -2332,13 +2332,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2347,10 +2347,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -2363,13 +2363,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2378,10 +2378,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2394,13 +2394,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2409,10 +2409,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2425,13 +2425,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2440,10 +2440,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2456,13 +2456,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2471,10 +2471,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2487,13 +2487,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2502,10 +2502,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2518,13 +2518,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2533,10 +2533,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2549,13 +2549,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2564,10 +2564,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2580,13 +2580,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2595,10 +2595,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2611,13 +2611,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2626,10 +2626,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -2642,13 +2642,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2657,10 +2657,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2673,13 +2673,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2688,10 +2688,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2704,13 +2704,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2719,10 +2719,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2735,13 +2735,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2750,10 +2750,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2766,13 +2766,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2781,10 +2781,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2797,13 +2797,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2812,10 +2812,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2828,13 +2828,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2843,10 +2843,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -2859,13 +2859,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2874,10 +2874,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -2890,13 +2890,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2905,10 +2905,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -2921,13 +2921,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2936,10 +2936,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2952,13 +2952,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2967,10 +2967,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -2983,13 +2983,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -2998,10 +2998,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3014,13 +3014,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3029,10 +3029,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -3045,13 +3045,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3060,10 +3060,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3076,13 +3076,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3091,10 +3091,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3107,13 +3107,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3122,10 +3122,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3138,13 +3138,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3153,10 +3153,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3169,13 +3169,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3184,10 +3184,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3200,13 +3200,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3215,10 +3215,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -3231,13 +3231,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3246,10 +3246,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3262,13 +3262,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3277,10 +3277,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3293,13 +3293,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3308,10 +3308,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3324,13 +3324,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3339,10 +3339,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3355,13 +3355,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3370,10 +3370,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3386,13 +3386,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3401,10 +3401,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3417,13 +3417,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3432,10 +3432,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3448,13 +3448,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3463,10 +3463,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3479,13 +3479,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3494,10 +3494,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3510,13 +3510,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3525,10 +3525,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3541,13 +3541,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3556,10 +3556,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3572,13 +3572,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3587,10 +3587,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3603,13 +3603,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3618,10 +3618,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3634,13 +3634,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3649,10 +3649,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -3665,13 +3665,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3680,10 +3680,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3696,13 +3696,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3711,10 +3711,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3727,13 +3727,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3742,10 +3742,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "A",
@@ -3758,13 +3758,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3773,10 +3773,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3789,13 +3789,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3804,10 +3804,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3820,13 +3820,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3835,10 +3835,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3851,13 +3851,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3866,10 +3866,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3882,13 +3882,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3897,10 +3897,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3913,13 +3913,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3928,10 +3928,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -3944,13 +3944,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3959,10 +3959,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -3975,13 +3975,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -3990,10 +3990,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4006,7 +4006,7 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
@@ -4167,7 +4167,7 @@
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4178,8 +4178,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4192,13 +4192,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4209,8 +4209,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4223,13 +4223,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4240,8 +4240,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4254,13 +4254,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4271,8 +4271,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4285,13 +4285,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4302,8 +4302,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4316,13 +4316,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4333,8 +4333,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4347,13 +4347,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4364,8 +4364,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4378,13 +4378,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4395,8 +4395,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4409,13 +4409,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4426,8 +4426,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4440,13 +4440,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4457,8 +4457,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4471,13 +4471,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4488,8 +4488,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4502,13 +4502,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4519,8 +4519,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4533,13 +4533,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4550,8 +4550,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4564,13 +4564,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4581,8 +4581,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "A",
@@ -4595,13 +4595,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4612,8 +4612,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4626,13 +4626,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4643,8 +4643,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4657,13 +4657,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4674,8 +4674,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4688,13 +4688,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4705,8 +4705,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4719,13 +4719,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104325,
-      "gdacs_episodeid": 10,
+      "gdacs_episodeid": 11,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -4736,8 +4736,8 @@
       "gdacs_fromdate": "2026-12-16T01:00:00",
       "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": 112.4331,
-        "lat": -7.4628
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4750,75 +4750,75 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=10&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104145,
-      "gdacs_episodeid": 4,
-      "country": "Peru",
-      "iso3": "PER",
+      "gdacs_eventid": 1104325,
+      "gdacs_episodeid": 11,
+      "country": "Ecuador",
+      "iso3": "ECU",
       "hazard_type_guess": "Flood",
-      "region_reported": "Yanahuanca",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
+      "region_reported": "Indonesia",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador, Indonesia",
       "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-05T01:00:00",
-      "gdacs_todate": "2026-09-20T01:00:00",
+      "gdacs_fromdate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": -74.4662,
-        "lat": -12.9155
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "B",
-        "sendainame": "rescued",
-        "value": 5,
-        "description": "5 [people] Rescued in Yanahuanca District, Daniel Alcides Carrión Province, Pasco, Peru",
-        "onset_date": "2026-09-09T01:00:00",
-        "expires_date": "2026-09-10T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
+        "sendainame": "affected",
+        "value": 20,
+        "description": "20 [households] Affected in Ogotion Village, Mepanga District, Parigi Moutong Regency, Central Sulawesi, Indonesia",
+        "onset_date": "2026-12-16T01:00:00",
+        "expires_date": "2026-12-18T01:00:00",
+        "suggested_impacts_field": "AFFECTED_FAMILIES"
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104145&episodeid=4&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104145,
-      "gdacs_episodeid": 4,
-      "country": "Peru",
-      "iso3": "PER",
+      "gdacs_eventid": 1104325,
+      "gdacs_episodeid": 11,
+      "country": "Ecuador",
+      "iso3": "ECU",
       "hazard_type_guess": "Flood",
-      "region_reported": "Yanahuanca",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
+      "region_reported": "Indonesia",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador, Indonesia",
       "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-05T01:00:00",
-      "gdacs_todate": "2026-09-20T01:00:00",
+      "gdacs_fromdate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-18T01:00:00",
       "coordinates": {
-        "lon": -74.4662,
-        "lat": -12.9155
+        "lon": 120.8089,
+        "lat": -1.6938
       },
       "impact_report": {
         "sendaitype": "C",
         "sendainame": "houses damaged",
-        "value": 1,
-        "description": "1 [buildings] Buildings damaged in Yanahuanca District, Daniel Alcides Carrión Province, Pasco, Peru",
-        "onset_date": "2026-09-09T01:00:00",
-        "expires_date": "2026-09-10T01:00:00",
+        "value": 20,
+        "description": "20 [buildings] Buildings damaged in Ogotion Village, Mepanga District, Parigi Moutong Regency, Central Sulawesi, Indonesia",
+        "onset_date": "2026-12-16T01:00:00",
+        "expires_date": "2026-12-16T01:00:00",
         "suggested_impacts_field": "NOTES_ONLY"
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104145&episodeid=4&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104325&episodeid=11&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -4829,8 +4829,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4843,13 +4843,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -4860,8 +4860,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4874,13 +4874,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -4891,8 +4891,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "C",
@@ -4905,13 +4905,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -4922,8 +4922,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -4936,255 +4936,7 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 120,
-        "description": "120 [people] Affected in Tahuania District, Atalaya Province, Ucayali Department, Peru",
-        "onset_date": "2026-12-04T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Irazola",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 72,
-        "description": "72 [people] Affected in Irazola, Peru",
-        "onset_date": "2026-12-05T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Irazola",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "displaced",
-        "value": 32,
-        "description": "32 [people] Evacuated in Irazola, Peru",
-        "onset_date": "2026-12-05T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "EVACUATED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 30,
-        "description": "30 [buildings] Buildings damaged in Tahuania District, Atalaya Province, Ucayali Department, Peru",
-        "onset_date": "2026-12-04T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Huánuco, La Libertad, Ucayali",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 80,
-        "description": "80 [people] Affected in Tournavista District, Puerto Inca Province, Huánuco Department, Peru",
-        "onset_date": "2026-12-05T01:00:00",
-        "expires_date": "2026-12-07T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 1,
-        "description": "unknown [people] Affected in Yuyapichis District, Puerto Inca Province, Huánuco Department, Peru",
-        "onset_date": "2026-12-04T01:00:00",
-        "expires_date": "2026-12-04T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 1,
-        "description": "unknown [buildings] Buildings damaged in Yuyapichis District, Puerto Inca Province, Huánuco Department, Peru",
-        "onset_date": "2026-12-04T01:00:00",
-        "expires_date": "2026-12-04T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Huánuco, La Libertad, Ucayali",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 60,
-        "description": "60 [buildings] Buildings damaged in Tournavista District, Puerto Inca Province, Huánuco Department, Peru",
-        "onset_date": "2026-12-05T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
@@ -5577,7 +5329,7 @@
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -5586,10 +5338,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5603,18 +5355,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261211-003",
-          "distance_km": 311.9,
+          "distance_km": 374.3,
           "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -5623,10 +5375,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -5640,18 +5392,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261211-003",
-          "distance_km": 311.9,
+          "distance_km": 374.3,
           "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -5660,10 +5412,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
@@ -5677,18 +5429,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261211-003",
-          "distance_km": 311.9,
+          "distance_km": 374.3,
           "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 35,
+      "gdacs_episodeid": 40,
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
@@ -5697,10 +5449,10 @@
       "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -79.5542,
-        "lat": -1.4941
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5714,92 +5466,92 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261211-003",
-          "distance_km": 311.9,
+          "distance_km": 374.3,
           "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=35&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104145,
-      "gdacs_episodeid": 4,
-      "country": "Peru",
-      "iso3": "PER",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 40,
+      "country": "Ecuador",
+      "iso3": "ECU",
       "hazard_type_guess": "Flood",
-      "region_reported": "Soritor",
+      "region_reported": "Ecuador",
       "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
+      "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-05T01:00:00",
-      "gdacs_todate": "2026-09-20T01:00:00",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -74.4662,
-        "lat": -12.9155
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "B",
         "sendainame": "affected",
-        "value": 15,
-        "description": "15 [people] Affected in Soritor, Moyobamba Province, San Martín, Peru",
-        "onset_date": "2026-09-14T01:00:00",
-        "expires_date": "2026-09-15T01:00:00",
+        "value": 45,
+        "description": "45 [people] Affected in Zurmi, Nangaritza Canton, Zamora Chinchipe Province, Ecuador",
+        "onset_date": "2026-12-08T01:00:00",
+        "expires_date": "2026-12-15T01:00:00",
         "suggested_impacts_field": "AFFECTED_PERSONS"
       },
       "possible_matches": [
         {
-          "event_id": "AMZ-20261126-001",
-          "distance_km": 84.2,
-          "event_status": "ENDED"
+          "event_id": "AMZ-20261211-003",
+          "distance_km": 374.3,
+          "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104145&episodeid=4&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104145,
-      "gdacs_episodeid": 4,
-      "country": "Peru",
-      "iso3": "PER",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 40,
+      "country": "Ecuador",
+      "iso3": "ECU",
       "hazard_type_guess": "Flood",
-      "region_reported": "Soritor",
+      "region_reported": "Ecuador",
       "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
+      "event_name": "Flood in Ecuador",
       "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-05T01:00:00",
-      "gdacs_todate": "2026-09-20T01:00:00",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-20T01:00:00",
       "coordinates": {
-        "lon": -74.4662,
-        "lat": -12.9155
+        "lon": -80.2631,
+        "lat": -1.1945
       },
       "impact_report": {
         "sendaitype": "C",
         "sendainame": "houses damaged",
-        "value": 4,
-        "description": "4 [buildings] Buildings damaged in Soritor, Moyobamba Province, San Martín, Peru",
-        "onset_date": "2026-09-14T01:00:00",
-        "expires_date": "2026-09-15T01:00:00",
+        "value": 12,
+        "description": "12 [buildings] Buildings damaged in Zurmi, Nangaritza Canton, Zamora Chinchipe Province, Ecuador",
+        "onset_date": "2026-12-08T01:00:00",
+        "expires_date": "2026-12-15T01:00:00",
         "suggested_impacts_field": "NOTES_ONLY"
       },
       "possible_matches": [
         {
-          "event_id": "AMZ-20261126-001",
-          "distance_km": 84.2,
-          "event_status": "ENDED"
+          "event_id": "AMZ-20261211-003",
+          "distance_km": 374.3,
+          "event_status": "ONGOING"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104145&episodeid=4&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=40&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5810,8 +5562,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5825,18 +5577,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261126-001",
-          "distance_km": 1112.2,
+          "distance_km": 763.8,
           "event_status": "ENDED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5847,8 +5599,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "C",
@@ -5862,18 +5614,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261126-001",
-          "distance_km": 1112.2,
+          "distance_km": 763.8,
           "event_status": "ENDED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5884,8 +5636,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5899,18 +5651,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261126-001",
-          "distance_km": 1112.2,
+          "distance_km": 763.8,
           "event_status": "ENDED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5921,8 +5673,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5936,18 +5688,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261126-001",
-          "distance_km": 1112.2,
+          "distance_km": 763.8,
           "event_status": "ENDED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5958,8 +5710,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5973,18 +5725,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
+          "distance_km": 352.3,
           "event_status": "OBSERVED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5995,8 +5747,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -6010,18 +5762,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
+          "distance_km": 352.3,
           "event_status": "OBSERVED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -6032,8 +5784,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "C",
@@ -6047,18 +5799,18 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
+          "distance_km": 352.3,
           "event_status": "OBSERVED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -6069,8 +5821,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "B",
@@ -6084,23 +5836,23 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261207-001",
-          "distance_km": 518.0,
+          "distance_km": 211.7,
           "event_status": "OBSERVED"
         },
         {
           "event_id": "AMZ-20261215-001",
-          "distance_km": 466.3,
+          "distance_km": 209.4,
           "event_status": "CONFIRMED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
+      "gdacs_episodeid": 16,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -6111,8 +5863,8 @@
       "gdacs_fromdate": "2026-10-26T01:00:00",
       "gdacs_todate": "2026-12-07T01:00:00",
       "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
+        "lon": -78.5726,
+        "lat": -7.6357
       },
       "impact_report": {
         "sendaitype": "C",
@@ -6126,311 +5878,17 @@
       "possible_matches": [
         {
           "event_id": "AMZ-20261207-001",
-          "distance_km": 518.0,
+          "distance_km": 211.7,
           "event_status": "OBSERVED"
         },
         {
           "event_id": "AMZ-20261215-001",
-          "distance_km": 466.3,
+          "distance_km": 209.4,
           "event_status": "CONFIRMED"
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 32,
-        "description": "32 [people] Affected in Pachiza District, Mariscal Cáceres Province, San Martín Department, Peru",
-        "onset_date": "2026-12-05T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [
-        {
-          "event_id": "AMZ-20261207-001",
-          "distance_km": 518.0,
-          "event_status": "OBSERVED"
-        },
-        {
-          "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
-          "event_status": "OBSERVED"
-        },
-        {
-          "event_id": "AMZ-20261215-001",
-          "distance_km": 466.3,
-          "event_status": "CONFIRMED"
-        }
-      ],
-      "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 1,
-        "description": "unknown [buildings] Buildings damaged in Juanjuí District, Mariscal Cáceres Province, San Martín Department, Peru",
-        "onset_date": "2026-12-05T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [
-        {
-          "event_id": "AMZ-20261207-001",
-          "distance_km": 518.0,
-          "event_status": "OBSERVED"
-        },
-        {
-          "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
-          "event_status": "OBSERVED"
-        },
-        {
-          "event_id": "AMZ-20261215-001",
-          "distance_km": 466.3,
-          "event_status": "CONFIRMED"
-        }
-      ],
-      "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 11,
-        "description": "11 [buildings] Buildings damaged in Pachiza District, Mariscal Cáceres Province, San Martín Department, Peru",
-        "onset_date": "2026-12-05T01:00:00",
-        "expires_date": "2026-12-06T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [
-        {
-          "event_id": "AMZ-20261207-001",
-          "distance_km": 518.0,
-          "event_status": "OBSERVED"
-        },
-        {
-          "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
-          "event_status": "OBSERVED"
-        },
-        {
-          "event_id": "AMZ-20261215-001",
-          "distance_km": 466.3,
-          "event_status": "CONFIRMED"
-        }
-      ],
-      "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 1,
-        "description": "unknown [buildings] Buildings damaged in Inkawasi District, La Convención Province, Cusco Department, Peru",
-        "onset_date": "2026-12-04T01:00:00",
-        "expires_date": "2026-12-07T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [
-        {
-          "event_id": "AMZ-20261126-001",
-          "distance_km": 1112.2,
-          "event_status": "ENDED"
-        }
-      ],
-      "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 19,
-        "description": "19 [buildings] Buildings damaged in Mariscal Benavides District, Rodríguez de Mendoza Province, Amazonas Department, Peru",
-        "onset_date": "2026-12-01T01:00:00",
-        "expires_date": "2026-12-02T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [
-        {
-          "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
-          "event_status": "OBSERVED"
-        },
-        {
-          "event_id": "AMZ-20261215-001",
-          "distance_km": 466.3,
-          "event_status": "CONFIRMED"
-        }
-      ],
-      "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 81,
-        "description": "81 [people] Affected in Nieva District, Condorcanqui Province, Amazonas Department, Peru",
-        "onset_date": "2026-12-02T01:00:00",
-        "expires_date": "2026-12-04T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [
-        {
-          "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
-          "event_status": "OBSERVED"
-        }
-      ],
-      "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104259,
-      "gdacs_episodeid": 23,
-      "country": "Peru",
-      "iso3": "PER",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Peru",
-      "geo_basin_match": "LIKELY_INSIDE",
-      "event_name": "Flood in Peru",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-26T01:00:00",
-      "gdacs_todate": "2026-12-07T01:00:00",
-      "coordinates": {
-        "lon": -80.3333,
-        "lat": -5.0
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 27,
-        "description": "27 [buildings] Buildings damaged in Nieva District, Condorcanqui Province, Amazonas Department, Peru",
-        "onset_date": "2026-12-02T01:00:00",
-        "expires_date": "2026-12-04T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [
-        {
-          "event_id": "AMZ-20261211-002",
-          "distance_km": 270.3,
-          "event_status": "OBSERVED"
-        }
-      ],
-      "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=23&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104259&episodeid=16&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     }
   ]
