@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T11:36:54Z",
+  "generated_at": "2026-12-24T11:36:58Z",
   "source": "GDACS (gdacs.org), API publica",
   "lookback_days": 90,
   "event_types_queried": [
@@ -8,7 +8,7 @@
     "VO"
   ],
   "readme": "Lista de candidatos NO verificados generada automaticamente. Nunca se escribe directamente en Events/ ni en Impacts/ desde este archivo: cada entrada requiere revision humana antes de usarse (confirmar fuente, ubicacion real y evitar duplicados), tal como exige el monitor. match_type=POSSIBLE_UPDATE sugiere enriquecer un EVENT_ID existente; POSSIBLE_NEW_EVENT sugiere evaluar si amerita un AMZ-ID nuevo. geo_basin_match=UNCERTAIN significa que no se pudo confirmar la ubicacion por nombre de region -- verificar manualmente antes de usar.",
-  "count": 175,
+  "count": 183,
   "candidates": [
     {
       "gdacs_eventtype": "FL",
@@ -3608,37 +3608,6 @@
     },
     {
       "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104245,
-      "gdacs_episodeid": 2,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Flavio Alfaro Canton",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-10-11T01:00:00",
-      "gdacs_todate": "2026-10-18T01:00:00",
-      "coordinates": {
-        "lon": -80.4251,
-        "lat": -1.5525
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 5,
-        "description": "5 [households] Affected in Flavio Alfaro Canton, Ecuador",
-        "onset_date": "2026-10-16T01:00:00",
-        "expires_date": "2026-10-18T01:00:00",
-        "suggested_impacts_field": "AFFECTED_FAMILIES"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104245&episodeid=2&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104315,
       "gdacs_episodeid": 4,
       "country": "Ecuador",
@@ -4724,6 +4693,99 @@
     },
     {
       "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104326,
+      "gdacs_episodeid": 2,
+      "country": "Peru",
+      "iso3": "PER",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Carabaya",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Peru",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -70.0296,
+        "lat": -15.8223
+      },
+      "impact_report": {
+        "sendaitype": "A",
+        "sendainame": "death",
+        "value": 32,
+        "description": "32 [people] Fatalities in Tunquini Urhuasi sector, Chacaneque, San Gabán District, Carabaya Province, Puno Department, Peru",
+        "onset_date": "2026-12-21T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "DEATHS"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104326,
+      "gdacs_episodeid": 2,
+      "country": "Peru",
+      "iso3": "PER",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Carabaya",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Peru",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -70.0296,
+        "lat": -15.8223
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "injured",
+        "value": 120,
+        "description": "120 [people] Injured in Chacaneque, San Gabán District, Carabaya Province, Puno Department, Peru",
+        "onset_date": "2026-12-21T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "INJURIES"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104326,
+      "gdacs_episodeid": 2,
+      "country": "Peru",
+      "iso3": "PER",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Carabaya",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Peru",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-16T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -70.0296,
+        "lat": -15.8223
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "rescued",
+        "value": 34,
+        "description": "34 [people] Rescued in Chacaneque, San Gabán District, Carabaya Province, Puno Department, Peru",
+        "onset_date": "2026-12-21T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=2&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104303,
       "gdacs_episodeid": 5,
       "country": "Bolivia",
@@ -4898,7 +4960,7 @@
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104324,
-      "gdacs_episodeid": 2,
+      "gdacs_episodeid": 3,
       "country": "Bolivia",
       "iso3": "BOL",
       "hazard_type_guess": "Flood",
@@ -4907,7 +4969,7 @@
       "event_name": "Flood in Bolivia",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-12-15T01:00:00",
-      "gdacs_todate": "2026-12-18T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
       "coordinates": {
         "lon": -66.1676,
         "lat": -17.4012
@@ -4944,13 +5006,320 @@
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=2&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104324,
-      "gdacs_episodeid": 2,
+      "gdacs_episodeid": 3,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "La Paz Department",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-15T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -66.1676,
+        "lat": -17.4012
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "affected",
+        "value": 850,
+        "description": "850 [households] Affected in La Paz Department, Bolivia",
+        "onset_date": "2026-12-21T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "AFFECTED_FAMILIES"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261201-001",
+          "distance_km": 118.6,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261204-001",
+          "distance_km": 110.8,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261217-002",
+          "distance_km": 116.9,
+          "event_status": "OBSERVED"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104324,
+      "gdacs_episodeid": 3,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "La Paz",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-15T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -66.1676,
+        "lat": -17.4012
+      },
+      "impact_report": {
+        "sendaitype": "A",
+        "sendainame": "missing",
+        "value": 1,
+        "description": "1 [people] Missing People in Sorata, Larecaja Province, La Paz Department, Bolivia",
+        "onset_date": "2026-12-22T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261201-001",
+          "distance_km": 118.6,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261204-001",
+          "distance_km": 110.8,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261216-001",
+          "distance_km": 286.0,
+          "event_status": "CONFIRMED"
+        },
+        {
+          "event_id": "AMZ-20261217-002",
+          "distance_km": 116.9,
+          "event_status": "OBSERVED"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104324,
+      "gdacs_episodeid": 3,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "La Paz",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-15T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -66.1676,
+        "lat": -17.4012
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "displaced",
+        "value": 10,
+        "description": "10 [households] Evacuated in Larecaja Province, La Paz Department, Bolivia",
+        "onset_date": "2026-12-21T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "EVACUATED_PERSONS"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261201-001",
+          "distance_km": 118.6,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261204-001",
+          "distance_km": 110.8,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261216-001",
+          "distance_km": 286.0,
+          "event_status": "CONFIRMED"
+        },
+        {
+          "event_id": "AMZ-20261217-002",
+          "distance_km": 116.9,
+          "event_status": "OBSERVED"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104324,
+      "gdacs_episodeid": 3,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "La Paz",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-15T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -66.1676,
+        "lat": -17.4012
+      },
+      "impact_report": {
+        "sendaitype": "C",
+        "sendainame": "houses destroyed",
+        "value": 3,
+        "description": "3 [buildings] Buildings destroyed in Sorata, Larecaja Province, La Paz Department, Bolivia",
+        "onset_date": "2026-12-22T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261201-001",
+          "distance_km": 118.6,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261204-001",
+          "distance_km": 110.8,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261216-001",
+          "distance_km": 286.0,
+          "event_status": "CONFIRMED"
+        },
+        {
+          "event_id": "AMZ-20261217-002",
+          "distance_km": 116.9,
+          "event_status": "OBSERVED"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104324,
+      "gdacs_episodeid": 3,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "La Paz",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-15T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -66.1676,
+        "lat": -17.4012
+      },
+      "impact_report": {
+        "sendaitype": "A",
+        "sendainame": "death",
+        "value": 2,
+        "description": "2 [people] Fatalities in Sorata, Larecaja Province, La Paz Department, Bolivia",
+        "onset_date": "2026-12-21T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "DEATHS"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261201-001",
+          "distance_km": 118.6,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261204-001",
+          "distance_km": 110.8,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261216-001",
+          "distance_km": 286.0,
+          "event_status": "CONFIRMED"
+        },
+        {
+          "event_id": "AMZ-20261217-002",
+          "distance_km": 116.9,
+          "event_status": "OBSERVED"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104324,
+      "gdacs_episodeid": 3,
+      "country": "Bolivia",
+      "iso3": "BOL",
+      "hazard_type_guess": "Flood",
+      "region_reported": "La Paz",
+      "geo_basin_match": "LIKELY_INSIDE",
+      "event_name": "Flood in Bolivia",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-12-15T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
+      "coordinates": {
+        "lon": -66.1676,
+        "lat": -17.4012
+      },
+      "impact_report": {
+        "sendaitype": "A",
+        "sendainame": "death",
+        "value": 4,
+        "description": "4 [people] Fatalities in Tipuani, Larecaja Province, La Paz Department, Bolivia",
+        "onset_date": "2026-12-21T01:00:00",
+        "expires_date": "2026-12-22T01:00:00",
+        "suggested_impacts_field": "DEATHS"
+      },
+      "possible_matches": [
+        {
+          "event_id": "AMZ-20261201-001",
+          "distance_km": 118.6,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261204-001",
+          "distance_km": 110.8,
+          "event_status": "ENDED"
+        },
+        {
+          "event_id": "AMZ-20261216-001",
+          "distance_km": 286.0,
+          "event_status": "CONFIRMED"
+        },
+        {
+          "event_id": "AMZ-20261217-002",
+          "distance_km": 116.9,
+          "event_status": "OBSERVED"
+        }
+      ],
+      "match_type": "POSSIBLE_UPDATE",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104324,
+      "gdacs_episodeid": 3,
       "country": "Bolivia",
       "iso3": "BOL",
       "hazard_type_guess": "Flood",
@@ -4959,7 +5328,7 @@
       "event_name": "Flood in Bolivia",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-12-15T01:00:00",
-      "gdacs_todate": "2026-12-18T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
       "coordinates": {
         "lon": -66.1676,
         "lat": -17.4012
@@ -4991,13 +5360,13 @@
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=2&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104324,
-      "gdacs_episodeid": 2,
+      "gdacs_episodeid": 3,
       "country": "Bolivia",
       "iso3": "BOL",
       "hazard_type_guess": "Flood",
@@ -5006,7 +5375,7 @@
       "event_name": "Flood in Bolivia",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-12-15T01:00:00",
-      "gdacs_todate": "2026-12-18T01:00:00",
+      "gdacs_todate": "2026-12-23T01:00:00",
       "coordinates": {
         "lon": -66.1676,
         "lat": -17.4012
@@ -5038,7 +5407,7 @@
         }
       ],
       "match_type": "POSSIBLE_UPDATE",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=2&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104324&episodeid=3&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
