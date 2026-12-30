@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T11:37:21Z",
+  "generated_at": "2026-12-30T11:36:43Z",
   "source": "GDACS (gdacs.org), API publica",
   "lookback_days": 90,
   "event_types_queried": [
@@ -2807,161 +2807,6 @@
       "country": "Ecuador",
       "iso3": "ECU",
       "hazard_type_guess": "Flood",
-      "region_reported": "Quinindé Canton",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
-      "coordinates": {
-        "lon": -79.6524,
-        "lat": 0.9668
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 940,
-        "description": "940 [people] Affected in Quinindé Canton, Ecuador",
-        "onset_date": "2026-12-25T01:00:00",
-        "expires_date": "2026-12-26T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 45,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Muisne Canton",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
-      "coordinates": {
-        "lon": -79.6524,
-        "lat": 0.9668
-      },
-      "impact_report": {
-        "sendaitype": "B",
-        "sendainame": "affected",
-        "value": 14900,
-        "description": "14,900 [people] Affected in Muisne Canton, Ecuador",
-        "onset_date": "2026-12-25T01:00:00",
-        "expires_date": "2026-12-26T01:00:00",
-        "suggested_impacts_field": "AFFECTED_PERSONS"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 45,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Quinindé Canton",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
-      "coordinates": {
-        "lon": -79.6524,
-        "lat": 0.9668
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 111,
-        "description": "111 [buildings] Buildings damaged in Quinindé Canton, Ecuador",
-        "onset_date": "2026-12-25T01:00:00",
-        "expires_date": "2026-12-26T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 45,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Atacames Cantón",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
-      "coordinates": {
-        "lon": -79.6524,
-        "lat": 0.9668
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 2327,
-        "description": "2,327 [buildings] Buildings damaged in Atacames Cantón, Ecuador",
-        "onset_date": "2026-12-25T01:00:00",
-        "expires_date": "2026-12-26T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 45,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
-      "region_reported": "Muisne Canton",
-      "geo_basin_match": "UNCERTAIN",
-      "event_name": "Flood in Ecuador",
-      "gdacs_alertlevel": "Green",
-      "gdacs_fromdate": "2026-09-15T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
-      "coordinates": {
-        "lon": -79.6524,
-        "lat": 0.9668
-      },
-      "impact_report": {
-        "sendaitype": "C",
-        "sendainame": "houses damaged",
-        "value": 3725,
-        "description": "3,725 [buildings] Buildings damaged in Muisne Canton, Ecuador",
-        "onset_date": "2026-12-25T01:00:00",
-        "expires_date": "2026-12-26T01:00:00",
-        "suggested_impacts_field": "NOTES_ONLY"
-      },
-      "possible_matches": [],
-      "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
-      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
-    },
-    {
-      "gdacs_eventtype": "FL",
-      "gdacs_eventid": 1104167,
-      "gdacs_episodeid": 45,
-      "country": "Ecuador",
-      "iso3": "ECU",
-      "hazard_type_guess": "Flood",
       "region_reported": "Palestina Canton",
       "geo_basin_match": "UNCERTAIN",
       "event_name": "Flood in Ecuador",
@@ -3786,6 +3631,161 @@
         "onset_date": "2026-12-07T01:00:00",
         "expires_date": "2026-12-07T01:00:00",
         "suggested_impacts_field": "EVACUATED_PERSONS"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 45,
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Quinindé Canton",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-27T01:00:00",
+      "coordinates": {
+        "lon": -79.6524,
+        "lat": 0.9668
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "affected",
+        "value": 940,
+        "description": "940 [people] Affected in Quinindé Canton, Ecuador",
+        "onset_date": "2026-12-25T01:00:00",
+        "expires_date": "2026-12-26T01:00:00",
+        "suggested_impacts_field": "AFFECTED_PERSONS"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 45,
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Muisne Canton",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-27T01:00:00",
+      "coordinates": {
+        "lon": -79.6524,
+        "lat": 0.9668
+      },
+      "impact_report": {
+        "sendaitype": "B",
+        "sendainame": "affected",
+        "value": 14900,
+        "description": "14,900 [people] Affected in Muisne Canton, Ecuador",
+        "onset_date": "2026-12-25T01:00:00",
+        "expires_date": "2026-12-26T01:00:00",
+        "suggested_impacts_field": "AFFECTED_PERSONS"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 45,
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Quinindé Canton",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-27T01:00:00",
+      "coordinates": {
+        "lon": -79.6524,
+        "lat": 0.9668
+      },
+      "impact_report": {
+        "sendaitype": "C",
+        "sendainame": "houses damaged",
+        "value": 111,
+        "description": "111 [buildings] Buildings damaged in Quinindé Canton, Ecuador",
+        "onset_date": "2026-12-25T01:00:00",
+        "expires_date": "2026-12-26T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 45,
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Atacames Cantón",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-27T01:00:00",
+      "coordinates": {
+        "lon": -79.6524,
+        "lat": 0.9668
+      },
+      "impact_report": {
+        "sendaitype": "C",
+        "sendainame": "houses damaged",
+        "value": 2327,
+        "description": "2,327 [buildings] Buildings damaged in Atacames Cantón, Ecuador",
+        "onset_date": "2026-12-25T01:00:00",
+        "expires_date": "2026-12-26T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
+      },
+      "possible_matches": [],
+      "match_type": "POSSIBLE_NEW_EVENT",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104167&episodeid=45&eventtype=FL",
+      "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
+    },
+    {
+      "gdacs_eventtype": "FL",
+      "gdacs_eventid": 1104167,
+      "gdacs_episodeid": 45,
+      "country": "Ecuador",
+      "iso3": "ECU",
+      "hazard_type_guess": "Flood",
+      "region_reported": "Muisne Canton",
+      "geo_basin_match": "UNCERTAIN",
+      "event_name": "Flood in Ecuador",
+      "gdacs_alertlevel": "Green",
+      "gdacs_fromdate": "2026-09-15T01:00:00",
+      "gdacs_todate": "2026-12-27T01:00:00",
+      "coordinates": {
+        "lon": -79.6524,
+        "lat": 0.9668
+      },
+      "impact_report": {
+        "sendaitype": "C",
+        "sendainame": "houses damaged",
+        "value": 3725,
+        "description": "3,725 [buildings] Buildings damaged in Muisne Canton, Ecuador",
+        "onset_date": "2026-12-25T01:00:00",
+        "expires_date": "2026-12-26T01:00:00",
+        "suggested_impacts_field": "NOTES_ONLY"
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
