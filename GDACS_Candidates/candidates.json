@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T11:36:43Z",
+  "generated_at": "2026-12-31T11:36:49Z",
   "source": "GDACS (gdacs.org), API publica",
   "lookback_days": 90,
   "event_types_queried": [
@@ -4973,7 +4973,7 @@
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104326,
-      "gdacs_episodeid": 3,
+      "gdacs_episodeid": 5,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -4982,10 +4982,10 @@
       "event_name": "Flood in Peru",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-12-16T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
+      "gdacs_todate": "2026-12-31T01:00:00",
       "coordinates": {
-        "lon": -80.3562,
-        "lat": -4.915
+        "lon": -72.7124,
+        "lat": -16.6308
       },
       "impact_report": {
         "sendaitype": "A",
@@ -4998,13 +4998,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=3&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=5&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104326,
-      "gdacs_episodeid": 3,
+      "gdacs_episodeid": 5,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5013,10 +5013,10 @@
       "event_name": "Flood in Peru",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-12-16T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
+      "gdacs_todate": "2026-12-31T01:00:00",
       "coordinates": {
-        "lon": -80.3562,
-        "lat": -4.915
+        "lon": -72.7124,
+        "lat": -16.6308
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5029,13 +5029,13 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=3&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=5&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
       "gdacs_eventtype": "FL",
       "gdacs_eventid": 1104326,
-      "gdacs_episodeid": 3,
+      "gdacs_episodeid": 5,
       "country": "Peru",
       "iso3": "PER",
       "hazard_type_guess": "Flood",
@@ -5044,10 +5044,10 @@
       "event_name": "Flood in Peru",
       "gdacs_alertlevel": "Green",
       "gdacs_fromdate": "2026-12-16T01:00:00",
-      "gdacs_todate": "2026-12-27T01:00:00",
+      "gdacs_todate": "2026-12-31T01:00:00",
       "coordinates": {
-        "lon": -80.3562,
-        "lat": -4.915
+        "lon": -72.7124,
+        "lat": -16.6308
       },
       "impact_report": {
         "sendaitype": "B",
@@ -5060,7 +5060,7 @@
       },
       "possible_matches": [],
       "match_type": "POSSIBLE_NEW_EVENT",
-      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=3&eventtype=FL",
+      "source_url": "https://www.gdacs.org/report.aspx?eventid=1104326&episodeid=5&eventtype=FL",
       "notes": "Cifra de GDACS/Sendai sin verificar. Nunca escribir directamente en Events/ o Impacts/ sin confirmar la fuente primaria y, si es posible, una segunda fuente independiente (ver reglas de verificacion del proyecto)."
     },
     {
